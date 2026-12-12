@@ -74,12 +74,12 @@
       "height": 1080
     },
     "informe.pdf": {
-      "sha256": "0586a70f135d4398bf3ec34a300ef7dc02c62d701b9e8e9e743989de9331c89d",
+      "sha256": "7fd221facbd490f6c9a7f06fded30f0ce29c1ad6b935f588138e52bf34bb129b",
       "pages": 4,
       "count_from_pdf_objects": 4
     },
     "decision.pdf": {
-      "sha256": "c32c1f98b42946908596a205a386b491303b14284b64fa2c5c7be06e6f1d53e4",
+      "sha256": "3f018419eccdc0c22d27a67e81a1449c09154dee06c708bcde13d7c5d1b7a8dc",
       "pages": 10,
       "count_from_pdf_objects": 10
     },
@@ -90,7 +90,7 @@
       "sha256": "b0a6a5af036a20db6ef106566c02c0735cc79ca630d810cf274de647185fc917"
     },
     "decision.pptx": {
-      "sha256": "bdd231ac5f04039efde9f2c1ba127c66e4a2071ee4e68c753076512902de2503"
+      "sha256": "41f067cc782f304b67822f5deaacb4244a93f21ee8b843a6eb9e9b408c8bb875"
     },
     "decision.json": {
       "sha256": "dc849a4c3b2d3174fa4ef87e891d2611db2b304a93f595d5293bccf129e3f366"
@@ -99,12 +99,12 @@
       "sha256": "2b760efc69b0630ee18512819d70ab0e6e79f96af025ce18816ae8602472c9c0"
     },
     "month25/pagina-1.png": {
-      "sha256": "fa22975de965137229465bb754cbaf92a004a4be8484f58f42c84e488cd481b4",
+      "sha256": "11870c39b82b65f6ef29ec9775de4d7bc3992682c13e7b3e534fd0615ad674ca",
       "width": 1224,
       "height": 1584
     },
     "month25/pagina-2.png": {
-      "sha256": "d97a23caef850f1e08688b072e09b8e05d80ed73423055e757f757915afc3b21",
+      "sha256": "8d7b304c112fe5d7fab0334b4950ef6a80a6b29eecc825de5d2796238c9ab42c",
       "width": 1224,
       "height": 1584
     },
@@ -169,26 +169,26 @@
       "height": 1080
     },
     "month25/informe.pdf": {
-      "sha256": "1b4b246ab9fcdf900209923de6f099ea0b44d1066859de73c39bef7f33f7270b",
+      "sha256": "652ab0af82b6c52d358dd7776259dbcb3d84406a49324eb13ad9b6f4e2858798",
       "pages": 4,
       "count_from_pdf_objects": 4
     },
     "month25/decision.pdf": {
-      "sha256": "b075212dbb5de1cf5466bf671d9a7a46d41201c3716fac34d47970642d2c0e81",
+      "sha256": "09f0814739e6a5a68eab0467ec8cc591cb7e052e67d39f3546832d1950f5f566",
       "pages": 10,
       "count_from_pdf_objects": 10
     },
     "month25/informe.typ": {
-      "sha256": "3931a3853955268d09737effe69b70758e1f95f5bd5d8ad8e6f645c141abf637"
+      "sha256": "8ddaaad32265976898e77fcc069fd0718e4268af88f290d9eb51bc98b827d2f3"
     },
     "month25/speaker-notes.md": {
-      "sha256": "daa80f08a03a4aa15a0337e91df32235033f0eac91571b7138276822115a9b00"
+      "sha256": "320bdf0aed25e076f605f5a36ffc92d3d7e57c40d5cb910f35f3e2cbf678aeef"
     },
     "month25/decision.pptx": {
-      "sha256": "3c004a647ded577b83040f06b917e8b2ad30b5fd831fb439e538c19e8cb6d22c"
+      "sha256": "46d217e0d15cf6a0614a8f97094af4e5edd809f77d707aa9ec9378128254fd89"
     },
     "month25/decision.json": {
-      "sha256": "cf45284882cb823e88f5f24ed7db7bef40fbaa6d002c3e44c3260c907adb2097"
+      "sha256": "b9a11fa3b3d887585830d12bea167a2358b76d8ecfb11a79a1c4aae45d205557"
     },
     "month25/claims.json": {
       "sha256": "11966894640a5fcbe5a72b349186940e98b3a4dd3bb1cb207926df23e39db30f"

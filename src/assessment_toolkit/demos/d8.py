@@ -17,6 +17,13 @@ OBJECTION = (
     "field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick "
     "at the next committee. Finance must confirm the Low case meets both criteria."
 )
+OBJECTION_MONTH25 = (
+    "Celia Orwick asks why the document evaluation continues when delayed field access makes Plan negative as well. "
+    "The evaluation has its own cap and acceptance criteria; the program waits for evidence. Review the Low row in "
+    "the scenario workbook and Imani Celwick's rights register. Bring signed document results, "
+    "field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick "
+    "at the next committee. Finance must confirm the Low case meets both criteria."
+)
 
 
 def money(value):
@@ -41,6 +48,7 @@ def delivery_data(variant):
     scenarios = sensitivity["scenarios"]
     plan = scenarios["Plan"] if not variant else sensitivity["variants"]["ramp_by_field_use_year"]
     low, stress = scenarios["Low"], scenarios["Stress"]
+    objection = OBJECTION_MONTH25 if variant else OBJECTION
     evidence_plan = "inversion.xlsx / Metrics!B6" if variant else "inversion.xlsx / Metrics!B2"
     verdict = ("The delayed access case makes Plan fail as well. Field starts at 54% in its first year of use."
                if variant else "Plan meets the numerical screen. The Low scenario fails both criteria.")
@@ -84,7 +92,7 @@ def delivery_data(variant):
         f"{status} Scope: {scope}\n"
         f"{'With field access in month 25, Plan also fails.' if variant else 'Plan meets the numerical screen, conditional on evidence.'} "
         f"Plan NPV {plan_value}; Low NPV {money(low['npv_usd'])}; Low payback {low_cross}.\n"
-        f"{finance_rule}\n{OBJECTION}\nSource: {evidence_plan}; sensibilidad.xlsx / Metrics!B3:C3; IT-RIGHTS-27. "
+        f"{finance_rule}\n{objection}\nSource: {evidence_plan}; sensibilidad.xlsx / Metrics!B3:C3; IT-RIGHTS-27. "
         f"Celia and Imani return with the evidence on {governance['handoff']['next_check']}."
     )
     notes_scope = f"{scope_text} Sources: D2/discovery.json; AP-2611-1842. The two account groups have different populations."
@@ -112,7 +120,7 @@ def delivery_data(variant):
          "notes": f"{scenario_text} {finance_rule} Source: {evidence_plan}; sensibilidad.xlsx / Metrics!B3:C4."},
         {"section": "Next committee", "title": "Return with rights and reducible hours",
          "body": "Service brings quality and paired timing.\nIT brings rights, rollback and coverage.\nFinance confirms which payment can change.",
-         "notes": f"{OBJECTION} Return date {governance['handoff']['next_check']}."}
+         "notes": f"{objection} Return date {governance['handoff']['next_check']}."}
     ]
     version = f"{'month25-field-ramp' if variant else 'baseline'}-{frozen['sha256'][:8]}"
     doc = {
@@ -129,7 +137,7 @@ def delivery_data(variant):
              ("Permissions and architecture", "Approve access by actor, asset, version and purpose before retrieval. "
               "Use the service app in read mode. Route conflicts and revoked assets to the supervisor.")],
             [("Evaluation contract", notes_poc), ("Economics", scenario_text), ("Finance criterion", finance_rule)],
-            [("The next decision", OBJECTION),
+            [("The next decision", objection),
              ("Commitments and handoff", f"{governance['handoff']['primary']} takes intake. "
               f"{governance['handoff']['alternate']} covers the alternate route. "
               f"Exercise the permission alert and manual path by {governance['handoff']['next_check']}.")]
@@ -137,7 +145,7 @@ def delivery_data(variant):
     }
     from ..executive_evidence import briefing, slides
     doc["brief"] = briefing(discovered, ranked, base, sensitivity, doc, {
-        "objection": OBJECTION, "scope_text": scope_text, "scenario_text": scenario_text,
+        "objection": objection, "scope_text": scope_text, "scenario_text": scenario_text,
         "finance_rule": finance_rule,
     }, variant)
     doc["slides"] = slides(doc, variant)

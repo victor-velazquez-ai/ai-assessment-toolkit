@@ -23,7 +23,7 @@
 #grid(columns: (1fr, 1fr, 1fr), gutter: 9pt, metric("Evaluation cap", "$26,291.65", "Authorized spending"), metric("Baseline Low NPV", "-$26,093.45", "Criterion: at least $0"), metric("Baseline Low payback", "35.64 months", "Criterion: within 30 months"))
 
 == What would change the decision
-#text("Celia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria.")
+#text("Celia Orwick asks why the document evaluation continues when delayed field access makes Plan negative as well. The evaluation has its own cap and acceptance criteria; the program waits for evidence. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria.")
 
 == Scale and source boundaries
 #text("Field has 14,004 eligible closed orders. The portal resolved 36.40% of single-site and 47.33% of multi-site requests without tickets. Shared channel spend leaves portal cash at $0.")

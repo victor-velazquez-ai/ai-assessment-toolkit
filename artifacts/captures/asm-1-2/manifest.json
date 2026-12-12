@@ -1,10 +1,10 @@
 {
   "lesson": "asm-1-2",
-  "sha256": "1574c0b7e0e954619e434f770c0db546bd1efe543acc138a9b6fb64420f8bf73",
+  "sha256": "2c377a4adf0e71ef7b315efea4be8b4aa9e5d8e2172139c444311b5588a6b968",
   "files": {
     "agenda.json": "af88b0dbc1a45ca6cc29b7d10df43930da9dcecaca8857c4ffe6005ef5c94cc9",
     "command.txt": "7d88e3a81b0d5af7592ea6fc76883d0e6507eaac7dfe2dc8a90aa651ba046a84",
-    "run.json": "8b6adaadc4b0750944a644a266156f893d02f54b4d4dffe2d508ee9795faceb0",
+    "run.json": "38a775ab9aa2181ccfa5a5b1666607b45137ddbf593764b899428703fa1efc89",
     "s1-card.json": "3c07b4eabcef57ff33262df4e8ca18ee6a8b13379e720f18f78075bd495fb68c",
     "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "stdout.ansi": "8a635785a9b345462ebb4ce2bdd25aefd0a97dc3807e4b219c48affa716c974c",

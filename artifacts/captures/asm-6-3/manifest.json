@@ -1,6 +1,6 @@
 {
   "lesson": "asm-6-3",
-  "sha256": "16b0458d6a4d3bbaca5079b2f2b08eff56ad2371416cff32f5c8786aa2a85944",
+  "sha256": "f75572051c0abd51c4bb76ef30922d296e202fd6f9b95d289f481cfcb8a0d7e2",
   "files": {
     "case_months.csv": "79a3918e6d2f7ad332924079c7cd2960bbd7ba6611318cd5b7904ce66987608c",
     "command.txt": "8e88f89da5230a1ca36c807344c7847e8b7e0727f54e104274d9bd1e04bda2e3",
@@ -10,12 +10,12 @@
     "month-25-field-ramp.csv": "6e1abd0c2305bd7d4a3fb0d05a2fe5f117ab97da4ffa84ee230d68aba9986950",
     "month-25-program-ramp-cases.csv": "90b8a0e3608ea6c6f7d33508bc000195c3a6d35dda1b9e2fc09f3d476b60ad63",
     "month-25-program-ramp.csv": "e8a1f9f81f22731b0217606a12e7a2b7c504f224bb06ac92374751d33fe33a11",
-    "office-check.json": "59afb204f049dec19e1a457b16b0d42d0ccec91d2d5fe59baac47f3fee94280e",
-    "run.json": "82d2aa52bfe72580ac417ef85effcc39f1bffa3a4e0d5fadee247e8e7484908c",
+    "office-check.json": "3cdea1b83124ee13e7c00833e57488766bcca2eb26af8b08050b79506fc6ffb0",
+    "run.json": "2f4c968e504468e1fb3030c4e08b86786d6d99d412ae2c529f0720055e83f20f",
     "scenario-cash.png": "400463012bf8ddc10973a0d0f5368e1d2840dbf57841ee98b4741083c680672b",
     "scenario-flows.csv": "5e9106ecd2a7a13d9ee6671e0f643f0cd4c947eefea019344085aa32e0716942",
     "scenarios.csv": "d08e9d759c87a0637243e0fe2b656bdbea7de97aef23e62c17a5363329ec6138",
-    "sensibilidad-recalculated.xlsx": "156e246964cd1886199845a9764ce0a47aec76a0689f1a6f570f0b6bfca5262f",
+    "sensibilidad-recalculated.xlsx": "fd2b81e109f2a8e6e7a363501f875465f613bc8753c37846b4b4f95d4255edf8",
     "sensibilidad.xlsx": "6091e9375b4cb145bf92cd52dcbd320d9ed1c16e35726f60500b8dd0a59bd2a3",
     "sensitivity.json": "0233386546e9a79beb59db939b0b1b40bfb2325601ffde08c8dab56e25b820b7",
     "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",

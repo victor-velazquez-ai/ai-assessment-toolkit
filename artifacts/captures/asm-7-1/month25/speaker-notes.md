@@ -7,7 +7,7 @@ Document POC spending authorized. Program investment pending. Cap $26,291.65.
 Document POC spending authorized. Program investment pending. Cap $26,291.65. Scope: 120 documents in one family and one queue, six weeks in parallel, without order writeback.
 With field access in month 25, Plan also fails. Plan NPV -$50,529.78; Low NPV -$26,093.45; Low payback 35.64 months.
 Nominal USD, 36 months. Working effective annual discount 10.65%. Low must have nonnegative NPV and simple payback within 30 months.
-Celia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria.
+Celia Orwick asks why the document evaluation continues when delayed field access makes Plan negative as well. The evaluation has its own cap and acceptance criteria; the program waits for evidence. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria.
 Source: inversion.xlsx / Metrics!B6; sensibilidad.xlsx / Metrics!B3:C3; IT-RIGHTS-27. Celia and Imani return with the evidence on 2026-12-16.
 
 ## Slide 3 — Field is the strategic question
@@ -36,7 +36,7 @@ See sensibilidad.xlsx / One lever. Explain one isolated change first. The scenar
 
 ## Slide 9 — Return with rights and reducible hours
 
-Celia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria. Return date 2026-12-16.
+Celia Orwick asks why the document evaluation continues when delayed field access makes Plan negative as well. The evaluation has its own cap and acceptance criteria; the program waits for evidence. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria. Return date 2026-12-16.
 
 ## Slide 10 — Technical concurrence preceded ratification
 

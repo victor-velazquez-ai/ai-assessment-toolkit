@@ -1,9 +1,9 @@
 {
-  "utc": "2026-12-12T07:37:44.8413013Z",
-  "total_seconds": 8.412458,
-  "start_free_mb": 3052.0,
-  "start_used_percent": 80.99,
-  "end_used_percent": 83.82,
+  "utc": "2026-12-12T07:55:11.8595178Z",
+  "total_seconds": 8.9602526,
+  "start_free_mb": 2872.0,
+  "start_used_percent": 82.11,
+  "end_used_percent": 83.71,
   "versions": {
     "excel": "16.0",
     "powerpoint": "16.0",
@@ -19,12 +19,12 @@
     "typst": "PDF and PNG"
   },
   "export_seconds": {
-    "D3": 0.3212464,
-    "D4": 0.1216111,
-    "D6": 0.8201646,
-    "D7": 1.6695238,
-    "artifacts/D8": 1.2516956,
-    "artifacts/D8/month25": 0.680619,
-    "typst": 0.7175455
+    "D3": 0.3367311,
+    "D4": 0.1910127,
+    "D6": 0.9514542,
+    "D7": 1.6007777,
+    "artifacts/D8": 1.2159605,
+    "artifacts/D8/month25": 0.7024682,
+    "typst": 0.766678
   }
 }

@@ -4,30 +4,30 @@ Los rótulos forman parte de la evidencia. Pronunciación del caso en voz [Briar
 
 | Lección | Captura | Estado | SHA-256 del paquete |
 |---|---|---|---|
-| asm-1-1 · El trabajo de quien lidera un assessment | [asm-1-1](asm-1-1/run.json) | final | `3873ea13d843519efd4a7dd414495db574d3f3c5c1cb75375a2bddebcd10c370` |
-| asm-1-2 · Cinco sesiones con una decisión por sesión | [asm-1-2](asm-1-2/run.json) | final | `1574c0b7e0e954619e434f770c0db546bd1efe543acc138a9b6fb64420f8bf73` |
-| asm-2-1 · La última excepción que de verdad ocurrió | [asm-2-1](asm-2-1/run.json) | final | `a660e06a2ce5f0efd2cda26b735ad2bc83dfcdabd3cec4bf6ef3583c39c7ff8d` |
-| asm-2-2 · De conversación a catálogo con evidencia | [asm-2-2](asm-2-2/run.json) | final | `aa84fa42ba104858308fe89396969bf8c46bc4e3ebc68f6efcce766952d0ce49` |
-| asm-2-3 · Medir el volumen en los datos operativos | [asm-2-3](asm-2-3/run.json) | final | `2cadad4414fa83bc052be2b91bb6aa9edfc33dd759ee83d54aadf5668c8b55df` |
-| asm-3-1 · Priorizar el problema y conservar el desacuerdo | [asm-3-1](asm-3-1/run.json) | final | `ddebc6456eccf4f8d20c75844d858c7b8ac05de0b0a63b1285e47dd644305d70` |
-| asm-3-2 · Elegir reglas, IA asistiva o un agente | [asm-3-2](asm-3-2/run.json) | final | `434c5d4a0bfdb63744c6714023ba420313142119d7544f070c85dba7947dcfa4` |
-| asm-4-1 · La preparación se demuestra con evidencia | [asm-4-1](asm-4-1/run.json) | final | `aa4b9f240b845bd581a601cce11380070e8f0300e3d8f2c98dcf07f6fcb169dc` |
-| asm-4-2 · Convertir brechas en acciones con dueño | [asm-4-2](asm-4-2/run.json) | final | `31322af28e77649a957c371125565227e56650ab6da28301062d7d523c17ad2c` |
-| asm-5-1 · Diseñar para el trabajo y sus límites | [asm-5-1](asm-5-1/run.json) | final | `e6ca26700810687769211c13f0fb22435c741bebda8bc5f49f7641d70062a36a` |
-| asm-5-2 · Firmar la prueba más pequeña que decide algo | [asm-5-2](asm-5-2/run.json) | final | `9f26e950e6f553832cd96c3e626c5be4bbd35b2df778f942462cac018b683a1e` |
-| asm-6-1 · Reconstruir el costo de hoy | [asm-6-1](asm-6-1/run.json) | final | `eaee833b221bda88eafea62a2c7b4b0971d21b5bb18d3d429eaccb38f904ed65` |
-| asm-6-2 · Modelar el retorno a tres años | [asm-6-2](asm-6-2/run.json) | final | `ad0c98feec7235186bfe90107a809560b8d9acd30e6d0eefe42549d226dba082` |
-| asm-6-3 · Llevar el escenario bajo a la decisión | [asm-6-3](asm-6-3/run.json) | final | `16b0458d6a4d3bbaca5079b2f2b08eff56ad2371416cff32f5c8786aa2a85944` |
-| asm-7-1 · Entregar un informe que pide una decisión | [asm-7-1](asm-7-1/run.json) | final | `111b0a50e6c7d252e206781aba7a83ac45aaf69f2b0a0e86c76880f9567cc6e9` |
-| asm-7-2 · Cerrar la sala y dirigir el paso a producción | [asm-7-2](asm-7-2/run.json) | final | `0129fc0c2f2e47f04d2a8089a7988d0a0bc05811d9360b1d18fa23589a4490f4` |
+| asm-1-1 · El trabajo de quien lidera un assessment | [asm-1-1](asm-1-1/run.json) | final | `0cc468bd9fece97ef517ca8fd7151497d2550dff1d64f03ee7e9df411604cf01` |
+| asm-1-2 · Cinco sesiones con una decisión por sesión | [asm-1-2](asm-1-2/run.json) | final | `2c377a4adf0e71ef7b315efea4be8b4aa9e5d8e2172139c444311b5588a6b968` |
+| asm-2-1 · La última excepción que de verdad ocurrió | [asm-2-1](asm-2-1/run.json) | final | `f18a27489b2f7404c46b149f5a98703b4303e2b330babbe8f2c6e65afa1ae691` |
+| asm-2-2 · De conversación a catálogo con evidencia | [asm-2-2](asm-2-2/run.json) | final | `022a54aaf81d35105620eef24c37bb737a8403750fa141a03ff16a9983da8ba2` |
+| asm-2-3 · Medir el volumen en los datos operativos | [asm-2-3](asm-2-3/run.json) | final | `d80e27537be527be4ed8ef082a2f7edce31f501e3d08fcb9aa467933fc6f9064` |
+| asm-3-1 · Priorizar el problema y conservar el desacuerdo | [asm-3-1](asm-3-1/run.json) | final | `d0ff6180cc752df6a4fc050be64ef434a37aeedc8a3327a3124ab5f7671ead2f` |
+| asm-3-2 · Elegir reglas, IA asistiva o un agente | [asm-3-2](asm-3-2/run.json) | final | `04fc13363f8a01aa5c070976af664cbfb25e336217e0b34a256ec59cfb43cb2c` |
+| asm-4-1 · La preparación se demuestra con evidencia | [asm-4-1](asm-4-1/run.json) | final | `4c82bc20ad5ccb9e49569183f304a143af232b6b17ef98b376085ba0457853a3` |
+| asm-4-2 · Convertir brechas en acciones con dueño | [asm-4-2](asm-4-2/run.json) | final | `16638e8950b238b8130316f26c94fac2418688213d20c85cb2a8d4e284988883` |
+| asm-5-1 · Diseñar para el trabajo y sus límites | [asm-5-1](asm-5-1/run.json) | final | `7aaf074719c23efcf43845c6d2f2c49e896dea267519c7c591cc89161a63c247` |
+| asm-5-2 · Firmar la prueba más pequeña que decide algo | [asm-5-2](asm-5-2/run.json) | final | `8dc3e11de4f6a5ca184ae3e664fa244b17249735475496e35edffd553e4b0fe7` |
+| asm-6-1 · Reconstruir el costo de hoy | [asm-6-1](asm-6-1/run.json) | final | `cf7feb216e6d19665e23294b6785c46627a0d4aaa079b19bc8f44ef8e3b10b3f` |
+| asm-6-2 · Modelar el retorno a tres años | [asm-6-2](asm-6-2/run.json) | final | `bfb1e190b441ea509e6208abf3e69c5c46baf87892993ef6f7db62edaf86dd97` |
+| asm-6-3 · Llevar el escenario bajo a la decisión | [asm-6-3](asm-6-3/run.json) | final | `f75572051c0abd51c4bb76ef30922d296e202fd6f9b95d289f481cfcb8a0d7e2` |
+| asm-7-1 · Entregar un informe que pide una decisión | [asm-7-1](asm-7-1/run.json) | final | `59d32d8ccaa64ccdd8a98a6c05159698323e756ddea5af905f29b00bea72d2b0` |
+| asm-7-2 · Cerrar la sala y dirigir el paso a producción | [asm-7-2](asm-7-2/run.json) | final | `51a385e5852798131475fa79b7ee8dc515d88262c3e1afcf009b3a0f1501219a` |
 
 ## asm-1-1 · El trabajo de quien lidera un assessment
 
-Demo D6 · UTC 2026-12-12T07:38:22Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D6 · UTC 2026-12-12T07:57:11Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-1-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0
 
 | Indicador | Pantalla | Voz aproximada | Unidad |
 |---|---:|---:|---|
@@ -40,11 +40,11 @@ python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 ·
 
 ## asm-1-2 · Cinco sesiones con una decisión por sesión
 
-Demo D8 · UTC 2026-12-12T07:38:22Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D8 · UTC 2026-12-12T07:57:12Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-1-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0
 
 | Indicador | Pantalla | Voz aproximada | Unidad |
 |---|---:|---:|---|
@@ -56,11 +56,11 @@ python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 ·
 
 ## asm-2-1 · La última excepción que de verdad ocurrió
 
-Demo D1 · UTC 2026-12-12T07:38:23Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D1 · UTC 2026-12-12T07:57:12Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-2-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0
 
 Rótulos en escena «transcripción ficticia».
 
@@ -74,11 +74,11 @@ Rótulos en escena «transcripción ficticia».
 
 ## asm-2-2 · De conversación a catálogo con evidencia
 
-Demo D1 · UTC 2026-12-12T07:38:23Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D1 · UTC 2026-12-12T07:57:13Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-2-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · claude_cli 2.1.332 (Claude Code)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · claude_cli 2.1.332 (Claude Code)
 
 Claude Code, suscripción · `claude-haiku-5-5` · [respuesta guardada](asm-2-2/saved-response.json).
 
@@ -95,11 +95,11 @@ Rótulos en escena «transcripción ficticia», «Claude Code, suscripción», �
 
 ## asm-2-3 · Medir el volumen en los datos operativos
 
-Demo D2 · UTC 2026-12-12T07:38:23Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D2 · UTC 2026-12-12T07:57:13Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-2-3`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0
 
 Rótulos en escena «simulación».
 
@@ -116,11 +116,11 @@ Rótulos en escena «simulación».
 
 ## asm-3-1 · Priorizar el problema y conservar el desacuerdo
 
-Demo D3 · UTC 2026-12-12T07:38:24Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D3 · UTC 2026-12-12T07:57:14Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-3-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 
@@ -136,11 +136,11 @@ Rótulos en escena «simulación».
 
 ## asm-3-2 · Elegir reglas, IA asistiva o un agente
 
-Demo D3 · UTC 2026-12-12T07:38:25Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D3 · UTC 2026-12-12T07:57:15Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-3-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 
@@ -158,11 +158,11 @@ Rótulos en escena «simulación».
 
 ## asm-4-1 · La preparación se demuestra con evidencia
 
-Demo D4 · UTC 2026-12-12T07:38:25Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D4 · UTC 2026-12-12T07:57:15Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-4-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 
@@ -178,11 +178,11 @@ Rótulos en escena «simulación».
 
 ## asm-4-2 · Convertir brechas en acciones con dueño
 
-Demo D4 · UTC 2026-12-12T07:38:25Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D4 · UTC 2026-12-12T07:57:15Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-4-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 
@@ -197,11 +197,11 @@ Rótulos en escena «simulación».
 
 ## asm-5-1 · Diseñar para el trabajo y sus límites
 
-Demo D5 · UTC 2026-12-12T07:38:26Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D5 · UTC 2026-12-12T07:57:16Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-5-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «arquitectura propuesta», «simulación».
 
@@ -216,11 +216,11 @@ Rótulos en escena «arquitectura propuesta», «simulación».
 
 ## asm-5-2 · Firmar la prueba más pequeña que decide algo
 
-Demo D5 · UTC 2026-12-12T07:38:26Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D5 · UTC 2026-12-12T07:57:16Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-5-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0
 
 Rótulos en escena «simulación», «control didáctico».
 
@@ -236,11 +236,11 @@ Rótulos en escena «simulación», «control didáctico».
 
 ## asm-6-1 · Reconstruir el costo de hoy
 
-Demo D6 · UTC 2026-12-12T07:38:27Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D6 · UTC 2026-12-12T07:57:17Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-6-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación», «supuesto».
 
@@ -257,11 +257,11 @@ Rótulos en escena «simulación», «supuesto».
 
 ## asm-6-2 · Modelar el retorno a tres años
 
-Demo D6 · UTC 2026-12-12T07:38:27Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D6 · UTC 2026-12-12T07:57:17Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-6-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación», «supuesto de descuento».
 
@@ -278,11 +278,11 @@ Rótulos en escena «simulación», «supuesto de descuento».
 
 ## asm-6-3 · Llevar el escenario bajo a la decisión
 
-Demo D7 · UTC 2026-12-12T07:38:28Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D7 · UTC 2026-12-12T07:57:18Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-6-3`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 
@@ -299,11 +299,11 @@ Rótulos en escena «simulación».
 
 ## asm-7-1 · Entregar un informe que pide una decisión
 
-Demo D8 · UTC 2026-12-12T07:38:28Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D8 · UTC 2026-12-12T07:57:18Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-7-1`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 
@@ -328,11 +328,11 @@ Rótulos en escena «simulación».
 
 ## asm-7-2 · Cerrar la sala y dirigir el paso a producción
 
-Demo D8 · UTC 2026-12-12T07:38:28Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
+Demo D8 · UTC 2026-12-12T07:57:19Z · caso briarwell-2026.12-v2 · `26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355`.
 
 `uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-7-2`
 
-python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · uv uv 0.10.5 (5fa874f03 2026-02-24) · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
+python 3.12.12 · sqlite 3.50.4 · assessment-toolkit 1.0.0 · openpyxl 3.1.5 · python-pptx 1.0.2 · lxml 6.2.1 · Pillow 13.0.0 · pytest 9.2.0 · excel 16.0 · powerpoint 16.0 · typst typst 0.15.1 (9dfd3a08)
 
 Rótulos en escena «simulación».
 

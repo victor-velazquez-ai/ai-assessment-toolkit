@@ -7,8 +7,8 @@
   "labels": [
     "simulación"
   ],
-  "utc": "2026-12-12T07:38:28Z",
-  "duration_seconds": 0.1776,
+  "utc": "2026-12-12T07:57:18Z",
+  "duration_seconds": 0.1667,
   "duration_basis": "local lesson replay or view generation",
   "case_version": "briarwell-2026.12-v2",
   "case_sha256": "26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355",
@@ -163,7 +163,7 @@
     "src/assessment_toolkit/poc.py": "a2fef255ab6b12638f4243a2db90f567a0003f57210100b2eb0410dc32007a0a"
   },
   "git": {
-    "commit": "uncommitted",
+    "commit": "4e4eb7d8a8fa51bcbf9d9f48d8de8eb67e75d0ba",
     "dirty": true
   },
   "versions": {
@@ -175,7 +175,6 @@
     "lxml": "6.2.1",
     "Pillow": "13.0.0",
     "pytest": "9.2.0",
-    "uv": "uv 0.10.5 (5fa874f03 2026-02-24)",
     "excel": "16.0",
     "powerpoint": "16.0",
     "typst": "typst 0.15.1 (9dfd3a08)"
@@ -212,5 +211,5 @@
       "unit": "USD"
     }
   ],
-  "peak_rss_mib": 21.62
+  "peak_rss_mib": 21.68
 }

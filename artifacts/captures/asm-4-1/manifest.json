@@ -1,16 +1,16 @@
 {
   "lesson": "asm-4-1",
-  "sha256": "aa4b9f240b845bd581a601cce11380070e8f0300e3d8f2c98dcf07f6fcb169dc",
+  "sha256": "4c82bc20ad5ccb9e49569183f304a143af232b6b17ef98b376085ba0457853a3",
   "files": {
     "command.txt": "8975290247ecdcfadd8a7d815764f6f044410d7fa189234408d4e51e5eabceaa",
     "inventory.csv": "8c3e332f93954db65af7ce8f37f7ffb92fe09c28a1777023f9341b8645b3d027",
     "mapa.png": "284c6f832d7114e25685e9278f93c76ef8d554205dfe7757766aa39d8ddd798d",
     "mapa.typ": "e1c9047c52d66cf253ae0cb68da78f37c0f63d7f866b7d0411eca84a96c15576",
-    "office-check.json": "91807672705f7dc5726741ba2ce3f83e07a0b1fd3f4f3952c7edee9d717776e3",
-    "preparacion-recalculated.xlsx": "51ef45bbb962242bbd2b96d1a02857e48e231c7fffee12f18b2b7eb00a7c4789",
+    "office-check.json": "14212f7c4e9f090f2adace7dc4e8f48d193cef35efc9e26c7cb85b3799412745",
+    "preparacion-recalculated.xlsx": "8b1db6466d2230dd84ff1ee3e8db1743d3d543a4f31a4c9333be970dff3495ed",
     "preparacion.xlsx": "040760f49a0f6d91a157fe8daf104678d8e361ee03e19f39bc8bf2e536e399a4",
     "readiness.json": "0f6be74ada7a9d8d97ee03f3f26ae8cbd3ccd4ece6a939c375c9c62e13132371",
-    "run.json": "443fcd687e28c70189460c5357e608e76771fc75df2a7b08e23aa2a38c6f2223",
+    "run.json": "9266f4e18bd5b8f3e6e27e689fc50bc24c6da12f6a2653700524931f5c760987",
     "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "stdout.ansi": "4ab8e8f6d53a1b35e16cdc6b06d8b7baa1c102ecfbc94958097364d57c6b7c25",
     "stdout.txt": "4ab8e8f6d53a1b35e16cdc6b06d8b7baa1c102ecfbc94958097364d57c6b7c25"

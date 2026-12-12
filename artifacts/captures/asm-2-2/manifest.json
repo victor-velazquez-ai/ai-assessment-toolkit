@@ -1,12 +1,12 @@
 {
   "lesson": "asm-2-2",
-  "sha256": "aa84fa42ba104858308fe89396969bf8c46bc4e3ebc68f6efcce766952d0ce49",
+  "sha256": "022a54aaf81d35105620eef24c37bb737a8403750fa141a03ff16a9983da8ba2",
   "files": {
     "candidates.json": "c2211d3dcaa6212b9da803a4612fb27f79a86fbb21005e286282bac8a8be18af",
     "command.txt": "dad4f450f2e0871ae3f94beaa610652a29cb775b517a1a86a6d4aeeb80d00133",
     "didactic-control.json": "10b4b8bcf115fe41fe962bf31b318311592257222d612d2970d7a9d626c94340",
     "reviewed-catalog.json": "95cd928d15b14595038993e61d7e70434938a1dfc84257f6a314f77ef98a6c96",
-    "run.json": "f451baaa69eaa0b9e3ad7e851e3db2174129e71b81a04d4a3ef7148faf8c18b3",
+    "run.json": "2f79e54d7c40f6eef81371cca13d07d42d761ee5d7cf8bbb20e0648fe6b1e391",
     "saved-response.json": "0f15ffb1df65935881bb9869d524c22250c63f81a427b60b8c7e191651ab7c8f",
     "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "stdout.ansi": "aa5a2fd11ca121a455f5a5966d7572645b4af037404daed3a46e6ff2c86f96b9",
