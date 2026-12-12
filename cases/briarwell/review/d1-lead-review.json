@@ -1,0 +1,42 @@
+{
+  "reviewed_transcript": "cases/briarwell/transcripts/02-02.txt",
+  "request_hash": "ad79531f93f28373f62b91f20e2d8e00c5020a356a68e55c5e1fd684a22acef8",
+  "dispositions": [
+    {
+      "candidate_id": "intake",
+      "disposition": "accept",
+      "corrected_value": null,
+      "reason": "The span supports 1,463 packets per month as Elisa's reading of the intake list. It is an intake count, not a count of second passes; the open issue on duplicate sends stays open.",
+      "author": "equipo del curso (lead)",
+      "date": "2026-12-12"
+    },
+    {
+      "candidate_id": "document_scope",
+      "disposition": "accept",
+      "corrected_value": null,
+      "reason": "The span supports 873 packets per month, and the proposal keeps the scope from the preceding sentence: certificate family, East intake queue. The 120-certificate sample is correctly left out.",
+      "author": "equipo del curso (lead)",
+      "date": "2026-12-12"
+    },
+    {
+      "candidate_id": "field_estimate",
+      "disposition": "accept",
+      "corrected_value": null,
+      "reason": "The span supports 16,764 distinct orders per year as Mateo's estimate from branch rollups. It stays an estimate: he says the same order may appear in two branches' numbers, so D2 must measure it against the order key.",
+      "author": "equipo del curso (lead)",
+      "date": "2026-12-12"
+    },
+    {
+      "candidate_id": "field_minutes",
+      "disposition": "correct",
+      "corrected_value": {
+        "value": 16.75,
+        "unit": "minutes per order",
+        "open_issue": "Mateo's working number, not a measurement. No timing source for field lookups has been offered yet; the paired timings Elisa promises at 00:02:54 are for the certificate queue, not for field orders."
+      },
+      "reason": "The value is supported, but the proposed open issue attributes Elisa's paired timings to the field minutes. In the transcript those timings belong to the document queue. Corrected the open issue; the value and unit stand.",
+      "author": "equipo del curso (lead)",
+      "date": "2026-12-12"
+    }
+  ]
+}

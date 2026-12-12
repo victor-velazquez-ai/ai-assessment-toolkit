@@ -1,0 +1,4 @@
+simulación · WO-FINCH · permitted · 1 recuperaciones → technician
+simulación · WO-FINCH · revoked · 0 recuperaciones → supervisor
+simulación · WO-FINCH · contradiction · 1 recuperaciones → supervisor
+arquitectura propuesta · el conector descartado filtra después de recuperar

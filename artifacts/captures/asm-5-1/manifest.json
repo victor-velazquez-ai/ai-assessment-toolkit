@@ -1,0 +1,21 @@
+{
+  "lesson": "asm-5-1",
+  "sha256": "e6ca26700810687769211c13f0fb22435c741bebda8bc5f49f7641d70062a36a",
+  "files": {
+    "architecture-decision.json": "d5f105229efd1daa32a2de1992766716e793898f7e0736a5cce8a3d0f4586b0d",
+    "arquitectura.png": "18ea20fdee1140a98ec5c4275d1d33cf6a8dac1a90a2ef409512a008828e6a6d",
+    "arquitectura.typ": "191921c3a63a4e3cb0b66784b8a1aa79784965e3e4748fc85673afc680dd9b74",
+    "command.txt": "7781bd802953cdcd6e0d94d728cf48d424707b6c96e7e27a006ee8c1feebd066",
+    "contract.json": "d61c91a8c754f58cfb56b441ebd54c349bb433cc46e799ee25d3abd01ebd0242",
+    "control-boundary.json": "029bfb699d43be44d8e9dbda5a542b5eb8532608874076204bbbb3f96c232e69",
+    "control-escape.json": "beef00887d2c7f66bd1977d338ddaa9b9e82ee06437f59007f1a229c2b292a6d",
+    "control-first_output.json": "8041a2feff2ef150dabf4b65dd820b3fd0ce0de5421976629d29577750b33bd9",
+    "control-time.json": "4e506eb1d6590904924359c0e88fa67825aaca6a0542d0a7564c311e51ef6137",
+    "field-traces.json": "2a36c41448cf069cbd568f58b9fe23fd5ba97e037dacc4b15634fc15b8ee75c9",
+    "poc-results.json": "468970bb2cea1deb70242529ee920c10bd10f5cb8a37c3d0877d96e08cb6ba90",
+    "run.json": "ff1c649794fdb038269bf5122dabf511c252bf41c8674928d333504541466e00",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.ansi": "f92c8a417b0d237c79712f543ce999c3b68fa73c1548648e0cab7ab080d74121",
+    "stdout.txt": "f92c8a417b0d237c79712f543ce999c3b68fa73c1548648e0cab7ab080d74121"
+  }
+}

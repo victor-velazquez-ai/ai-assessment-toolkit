@@ -1,0 +1,30 @@
+[
+  {
+    "version": "v1",
+    "date": "2026-12-03",
+    "status": "Technical concurrence; spending pending ratification.",
+    "present": [
+      "Elisa Ternlow",
+      "Imani Celwick",
+      "Celia Orwick"
+    ],
+    "absent": [
+      "Nora Vennick"
+    ],
+    "authority": "Service and IT concur with the technical scope."
+  },
+  {
+    "version": "v2",
+    "date": "2026-12-04",
+    "status": "Document POC spending authorized. Program investment pending.",
+    "signed_by": "Nora Vennick",
+    "authority": "Written ratification BW-RAT-261204",
+    "scope": "120 documents, one family, one queue, parallel mode",
+    "conditions": [
+      "Six weeks",
+      "No writeback to orders",
+      "Review by Service",
+      "A new signing decision before scope expansion"
+    ]
+  }
+]

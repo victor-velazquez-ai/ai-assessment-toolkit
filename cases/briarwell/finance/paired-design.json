@@ -1,0 +1,21 @@
+{
+  "source_id": "ELT-261130",
+  "document_prefix": "EC-2611",
+  "format_assignment": "Rotate the per-format counts with a fixed seed",
+  "groups": {
+    "Standard": {
+      "count": 73,
+      "manual": 12.5,
+      "assisted": 5.75,
+      "correction": 1.25
+    },
+    "Marked": {
+      "count": 47,
+      "manual": 17.75,
+      "assisted": 8.25,
+      "correction": 2.75
+    }
+  },
+  "wait_separate": true,
+  "timing_method": "Alternating mode first. Active intake, reading, comparison, correction and close."
+}

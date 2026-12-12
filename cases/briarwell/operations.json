@@ -1,0 +1,58 @@
+{
+  "sources": {
+    "orders": {
+      "id": "OPS-CLOSE-261101",
+      "owner": "Imani Celwick",
+      "date": "2026-11-25"
+    },
+    "field_estimate": {
+      "id": "S2-0143",
+      "owner": "Mateo Darvick",
+      "date": "2026-11-25",
+      "distinct_orders_annual": 16764,
+      "minutes_per_order": 16.75
+    },
+    "portal_contract": {
+      "id": "AP-2611-1842",
+      "owner": "Celia Orwick",
+      "date": "2026-11-23",
+      "invoice": {
+        "description": "Managed account inquiry and evening service desk coverage",
+        "period": "2025-11-01 to 2026-11-01",
+        "amount_usd": 118460
+      },
+      "channel_schedule": "Held by contract custodian",
+      "portal_allocated_usd": null,
+      "portal_cash_usd": 0
+    }
+  },
+  "volume": {
+    "procedure_orders": 14004,
+    "conditional_orders": 9756,
+    "portal": [
+      {
+        "id": "single_site_accounts",
+        "valid": 1717,
+        "resolved": 625
+      },
+      {
+        "id": "multi_site_accounts",
+        "valid": 1931,
+        "resolved": 914
+      }
+    ],
+    "attribution_hours": 48
+  },
+  "field": {
+    "current_permission": "No access to the field corpus",
+    "candidate_families": [
+      "Hinge assemblies",
+      "Ignition modules",
+      "Drain thermostats"
+    ],
+    "outside_families": [
+      "Gas interlocks",
+      "Control board kits"
+    ]
+  }
+}

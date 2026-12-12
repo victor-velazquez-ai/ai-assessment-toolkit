@@ -1,0 +1,20 @@
+{
+  "lesson": "asm-2-3",
+  "sha256": "2cadad4414fa83bc052be2b91bb6aa9edfc33dd759ee83d54aadf5668c8b55df",
+  "files": {
+    "briarwell.sqlite": "69b42ba9d7bfe9800ff9828594a38a53f7598b38c64500a7e84fc43dc471ff4c",
+    "command.txt": "87791c282e01bff1a5debc19ecefaaf283288220abb17e040bfd8f25b616a68f",
+    "discover.sql": "9c0acb1806d3f6966a757091b877aced55e750865cfc6321e154baccc5eb27a1",
+    "discovery.json": "ac1b64a58d482e24280055b6bc769ee7ba72250bd160d621676d33c61d673cbb",
+    "field_comparison.csv": "7f457fd91a7ffbd5f0c551fceba812b5554ef8d42966fe43cf421e5a0ce1467b",
+    "portal.sql": "1b735e39d9406840a989f0bff643366a9953dbd4ddf8ec498948b748d49b2692",
+    "portal_cohorts.csv": "566cf83ecd57c6aa7d05d5d6a30606a78af0f681e025553740c1e61ed5c45cbc",
+    "reconcile_rollup.sql": "4c62b8197245ede66abe33e7414064f1074ea9d1d0cce113365408675034b834",
+    "rollup_waterfall.csv": "83df82d13e036f96c41bf33b45f53af6e085c6d2fecbf77957ea93f4bc317856",
+    "rollup_waterfall.json": "a3ac93e7055c535d3394eddd8fd7fd77c15b54154c75e389f01c7a0dd72adbc3",
+    "run.json": "685e0926f7bfc68e1ccf5354a424813e2a9fecf76da398aceac47c7292e5e4c4",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.ansi": "5ea4893b858e21ea9009e51a21ffb81b356e31fc5baabd6dd9c5e90ede974cf6",
+    "stdout.txt": "5ea4893b858e21ea9009e51a21ffb81b356e31fc5baabd6dd9c5e90ede974cf6"
+  }
+}

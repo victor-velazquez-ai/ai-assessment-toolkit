@@ -1,0 +1,69 @@
+{
+  "permitted": {
+    "order": "WO-FINCH",
+    "actor": "TECH-062",
+    "asset": "ASSET-FINCH-LATCH",
+    "version": "2026.08-r3",
+    "purpose": "service_read",
+    "simulation": true,
+    "entitlement": "allow",
+    "steps": [
+      "authenticate technician",
+      "resolve assigned order and asset",
+      "check entitlement before retrieval",
+      "retrieve authorized revision",
+      "show cited procedure in read-only mode"
+    ],
+    "retrievals": 1,
+    "destination": "technician",
+    "procedure": "Run the two-cycle latch return check and log the clearance in the existing service app.",
+    "citations": [
+      {
+        "manual_id": "BR-MN-140",
+        "version": "2026.08-r3",
+        "section": "4.2"
+      }
+    ]
+  },
+  "revoked": {
+    "order": "WO-FINCH",
+    "actor": "TECH-062",
+    "asset": "ASSET-FINCH-LATCH",
+    "version": "2026.08-r3",
+    "purpose": "service_read",
+    "simulation": true,
+    "entitlement": "deny",
+    "steps": [
+      "authenticate technician",
+      "resolve assigned order and asset",
+      "check entitlement before retrieval",
+      "abstain",
+      "route manual to supervisor"
+    ],
+    "retrievals": 0,
+    "destination": "supervisor",
+    "cause": "asset access revoked",
+    "citations": []
+  },
+  "contradiction": {
+    "order": "WO-FINCH",
+    "actor": "TECH-062",
+    "asset": "ASSET-FINCH-LATCH",
+    "version": "2026.08-r3",
+    "purpose": "service_read",
+    "simulation": true,
+    "entitlement": "allow",
+    "steps": [
+      "authenticate technician",
+      "resolve assigned order and asset",
+      "check entitlement before retrieval",
+      "retrieve authorized revision",
+      "abstain on conflicting source",
+      "route manual to supervisor"
+    ],
+    "retrievals": 1,
+    "destination": "supervisor",
+    "cause": "conflicting procedures",
+    "citations": []
+  }
+}

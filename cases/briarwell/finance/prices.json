@@ -1,0 +1,10 @@
+{
+  "source_id": "PUBLIC-RATE-20261212",
+  "provider": "OpenAI",
+  "model_id": "gpt-6.1-terra",
+  "observed_on": "2026-12-12",
+  "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+  "basis": "Standard text USD per million tokens (uncached input)",
+  "input": 1,
+  "output": 5
+}

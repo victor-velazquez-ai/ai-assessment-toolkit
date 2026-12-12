@@ -1,0 +1,6 @@
+BR-03 / EAST INTAKE · REPLACEMENT SLIP EC-2611-067
+Ignition module  |  BRQ-422541
+Observed 252 Fahrenheit during final hold on 2026-11-20.
+Previous box crossed out: 2027-11-19. Correct expiry in margin: 2027-11-20.
+Pilot stayed on through restart; branch retained old insulator.
+Closeout: WO-880787. Copy retained by branch.

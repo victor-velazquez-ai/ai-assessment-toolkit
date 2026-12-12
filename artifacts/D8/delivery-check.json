@@ -1,0 +1,208 @@
+{
+  "passed": true,
+  "claims_checked": 14,
+  "presentations": 2,
+  "assets": {
+    "pagina-1.png": {
+      "sha256": "dbb23ec0488c7877120794c0c5fe1fd7d88a3469d0a18bd4b4d59ddf5ddf4d59",
+      "width": 1224,
+      "height": 1584
+    },
+    "pagina-2.png": {
+      "sha256": "d97a23caef850f1e08688b072e09b8e05d80ed73423055e757f757915afc3b21",
+      "width": 1224,
+      "height": 1584
+    },
+    "pagina-3.png": {
+      "sha256": "245aa1ab5d77109b257676f5a1e320b3342f065a6f8b2ac897304a04a5bf2efd",
+      "width": 1224,
+      "height": 1584
+    },
+    "pagina-4.png": {
+      "sha256": "443a986e27b7e6a6b9d9925dc4aec2b9c8911ae6cd689abb0046f54cfc82dee5",
+      "width": 1224,
+      "height": 1584
+    },
+    "laminas/Slide1.PNG": {
+      "sha256": "235fb2ff972dab19e041d2d84bfa2adf8840e6773005ffcaaef5b2c46c535bf4",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide10.PNG": {
+      "sha256": "f33e54daf5fab968df889f2da50380b59adc82539862e3bb22702f8dcbfc6e9b",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide2.PNG": {
+      "sha256": "6e948ff1c0bf28c10a4919929f4bb7f092696f6a72dde3fc25dff262d5705cb2",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide3.PNG": {
+      "sha256": "99cc8e1008ed96db9d6091d9d9f5080c4d3d6145d95af6ed1f588548c9876142",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide4.PNG": {
+      "sha256": "75e8f59e5378f5198a2f9f60afc9c767933e253dea550ef25344ee6cc22c5005",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide5.PNG": {
+      "sha256": "ea22ee22b7283b763231ae31c5a9acd5275bd1f67283c8a9d9a2cc4d94f3b248",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide6.PNG": {
+      "sha256": "fb44f8e50eac0f35f9091de6244354b45078688ce43902f7a0b081d13748d0e6",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide7.PNG": {
+      "sha256": "fce1be2301ba27b8fafab4f895c277251c6c8f932a4262ecde709a981527e9b5",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide8.PNG": {
+      "sha256": "a6ee8770adfaf595707fd2c7f569659ced7265da9e5e93d1b0186e05e3e728ee",
+      "width": 1920,
+      "height": 1080
+    },
+    "laminas/Slide9.PNG": {
+      "sha256": "59fd09adeea43dd839296dcebff6825db8289ce7966df482ce3af7fcefa68b55",
+      "width": 1920,
+      "height": 1080
+    },
+    "informe.pdf": {
+      "sha256": "0586a70f135d4398bf3ec34a300ef7dc02c62d701b9e8e9e743989de9331c89d",
+      "pages": 4,
+      "count_from_pdf_objects": 4
+    },
+    "decision.pdf": {
+      "sha256": "c32c1f98b42946908596a205a386b491303b14284b64fa2c5c7be06e6f1d53e4",
+      "pages": 10,
+      "count_from_pdf_objects": 10
+    },
+    "informe.typ": {
+      "sha256": "5a6799d8b90882b70ad072c11910c235eec1540ac1a97fc59e1f27d660cb3152"
+    },
+    "speaker-notes.md": {
+      "sha256": "b0a6a5af036a20db6ef106566c02c0735cc79ca630d810cf274de647185fc917"
+    },
+    "decision.pptx": {
+      "sha256": "bdd231ac5f04039efde9f2c1ba127c66e4a2071ee4e68c753076512902de2503"
+    },
+    "decision.json": {
+      "sha256": "dc849a4c3b2d3174fa4ef87e891d2611db2b304a93f595d5293bccf129e3f366"
+    },
+    "claims.json": {
+      "sha256": "2b760efc69b0630ee18512819d70ab0e6e79f96af025ce18816ae8602472c9c0"
+    },
+    "month25/pagina-1.png": {
+      "sha256": "fa22975de965137229465bb754cbaf92a004a4be8484f58f42c84e488cd481b4",
+      "width": 1224,
+      "height": 1584
+    },
+    "month25/pagina-2.png": {
+      "sha256": "d97a23caef850f1e08688b072e09b8e05d80ed73423055e757f757915afc3b21",
+      "width": 1224,
+      "height": 1584
+    },
+    "month25/pagina-3.png": {
+      "sha256": "cd150fc0a20cc7352066e1593d70cd9989b5f90473706336435db924ce7ae09d",
+      "width": 1224,
+      "height": 1584
+    },
+    "month25/pagina-4.png": {
+      "sha256": "d1b29ab8b65ebf974c4bc1b4e334f94830df24b382427c3de10fe63cf1a07bfb",
+      "width": 1224,
+      "height": 1584
+    },
+    "month25/laminas/Slide1.PNG": {
+      "sha256": "793f6ee6f4db5a3738edd8455a3a0cdaf4dc3013fba7bbe2462d6070d924056a",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide10.PNG": {
+      "sha256": "1e02e747f238c2eb54bf8b81a0dc4b5a97a1957276e0e86a248c0020419200d2",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide2.PNG": {
+      "sha256": "75012663ab65020ddab1ce7494673cb58bab05209ba311e00c6e4cd8d42cab19",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide3.PNG": {
+      "sha256": "9b0ad08b3cf94e20ec7a6f7f3c7d3b05d1ebec4ffba0b1f53a3aea7cafa91afc",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide4.PNG": {
+      "sha256": "24d39b74d34b6742e856923be0cfad202821af68ae03ce1edbc7c5aaac0a2957",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide5.PNG": {
+      "sha256": "d0919393b12d391b3154b69897744ba089530c02e3772d0c0a2bbeac9ecfc74e",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide6.PNG": {
+      "sha256": "a0264fb4a451a71dcd6f51d6dc6f090e8d806c7d3ea7993690e6185d86c4ec8d",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide7.PNG": {
+      "sha256": "d27ca3d78a70812c4d86b44f61c260cb6e885f17dbabb254c8eb62cecc35ca30",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide8.PNG": {
+      "sha256": "9762c6221931713c633b0e6f8a80375ef4f9cc4a943c3b55fadae9e7789face8",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/laminas/Slide9.PNG": {
+      "sha256": "2b0095f6ac16b5c9ee749c5240062d39a3cbbfb0926d95eca60edfc6bb35c8ed",
+      "width": 1920,
+      "height": 1080
+    },
+    "month25/informe.pdf": {
+      "sha256": "1b4b246ab9fcdf900209923de6f099ea0b44d1066859de73c39bef7f33f7270b",
+      "pages": 4,
+      "count_from_pdf_objects": 4
+    },
+    "month25/decision.pdf": {
+      "sha256": "b075212dbb5de1cf5466bf671d9a7a46d41201c3716fac34d47970642d2c0e81",
+      "pages": 10,
+      "count_from_pdf_objects": 10
+    },
+    "month25/informe.typ": {
+      "sha256": "3931a3853955268d09737effe69b70758e1f95f5bd5d8ad8e6f645c141abf637"
+    },
+    "month25/speaker-notes.md": {
+      "sha256": "daa80f08a03a4aa15a0337e91df32235033f0eac91571b7138276822115a9b00"
+    },
+    "month25/decision.pptx": {
+      "sha256": "3c004a647ded577b83040f06b917e8b2ad30b5fd831fb439e538c19e8cb6d22c"
+    },
+    "month25/decision.json": {
+      "sha256": "cf45284882cb823e88f5f24ed7db7bef40fbaa6d002c3e44c3260c907adb2097"
+    },
+    "month25/claims.json": {
+      "sha256": "11966894640a5fcbe5a72b349186940e98b3a4dd3bb1cb207926df23e39db30f"
+    }
+  },
+  "stale_note_control": {
+    "label": "control didáctico",
+    "detected": [
+      "screen",
+      "criterion_passed",
+      "source"
+    ]
+  },
+  "voice_state": "voice-ready",
+  "version": "baseline-26a16cab",
+  "month25_version": "month25-field-ramp-26a16cab"
+}

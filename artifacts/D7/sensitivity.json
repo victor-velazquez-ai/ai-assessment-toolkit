@@ -1,0 +1,136 @@
+{
+  "impacts": [
+    {
+      "lever": "Construction",
+      "relative_change": 0.03,
+      "npv_delta_usd": -4229.760000000009
+    },
+    {
+      "lever": "Fixed operations",
+      "relative_change": 0.03,
+      "npv_delta_usd": -1414.4801254735285
+    },
+    {
+      "lever": "Adoption",
+      "relative_change": 0.03,
+      "npv_delta_usd": 7433.249173445089
+    },
+    {
+      "lever": "Effectiveness",
+      "relative_change": 0.03,
+      "npv_delta_usd": 7472.140993415436
+    }
+  ],
+  "grid": [
+    {
+      "construction": 0.88,
+      "effectiveness": 0.83,
+      "npv_usd": 34206.598572602285
+    },
+    {
+      "construction": 0.88,
+      "effectiveness": 1,
+      "npv_usd": 76548.73086862301
+    },
+    {
+      "construction": 0.88,
+      "effectiveness": 1.17,
+      "npv_usd": 112912.22478722416
+    },
+    {
+      "construction": 1,
+      "effectiveness": 0.83,
+      "npv_usd": 17287.558572602295
+    },
+    {
+      "construction": 1,
+      "effectiveness": 1,
+      "npv_usd": 59629.690868623016
+    },
+    {
+      "construction": 1,
+      "effectiveness": 1.17,
+      "npv_usd": 95993.18478722416
+    },
+    {
+      "construction": 1.12,
+      "effectiveness": 0.83,
+      "npv_usd": 368.5185726022859
+    },
+    {
+      "construction": 1.12,
+      "effectiveness": 1,
+      "npv_usd": 42710.65086862301
+    },
+    {
+      "construction": 1.12,
+      "effectiveness": 1.17,
+      "npv_usd": 79074.14478722416
+    }
+  ],
+  "scenarios": {
+    "Plan": {
+      "npv_usd": 59629.690868623016,
+      "payback_months": 25.208236605867818,
+      "net_roi": 0.5116562955078408,
+      "annual_irr": 0.3471709986789544,
+      "benefit": 299590.68297375,
+      "cost": 198187.0375323,
+      "end_cash": 101403.64544144989,
+      "passes": true
+    },
+    "Low": {
+      "npv_usd": -26093.44860512175,
+      "payback_months": 35.644459185114,
+      "net_roi": 0.010987026532796878,
+      "annual_irr": 0.007626847792549185,
+      "benefit": 217270.15005945624,
+      "cost": 214908.93983535,
+      "end_cash": 2361.2102241062294,
+      "passes": false
+    },
+    "Stress": {
+      "npv_usd": -110813.13380966839,
+      "payback_months": null,
+      "net_roi": -0.3802221606062134,
+      "annual_irr": -0.29425480058126985,
+      "benefit": 154466.74081975003,
+      "cost": 249229.2092451,
+      "end_cash": -94762.4684253503,
+      "passes": false
+    }
+  },
+  "regressions": {
+    "no_change_when_only_universe_grows": true,
+    "field_without_permission_is_zero": true,
+    "parallel_inference_with_zero_cash": true,
+    "delay_blocks_cash": true,
+    "month_6_flow_before": 4547.918740816667,
+    "month_6_flow_after": 837.0630448666668,
+    "payback_before": 25.208236605867818,
+    "payback_after": 26.393006931020956
+  },
+  "variants": {
+    "ramp_by_program_year": {
+      "npv_usd": -23739.025879283556,
+      "payback_months": 35.34460494328912,
+      "net_roi": 0.03114117187702664,
+      "annual_irr": 0.019099273276415252,
+      "benefit": 203914.20987,
+      "cost": 197755.8606246,
+      "end_cash": 6158.349245399997,
+      "passes": false
+    },
+    "ramp_by_field_use_year": {
+      "npv_usd": -50529.78485373792,
+      "payback_months": null,
+      "net_roi": -0.14411152875248795,
+      "annual_irr": -0.09752397074125274,
+      "benefit": 169122.76510500003,
+      "cost": 197599.0690218,
+      "end_cash": -28476.30391679998,
+      "passes": false
+    }
+  },
+  "model_sha256": "d02deaefa2a9556d992688077a00c2db5867e4b9e86607ea7a7baf992074b9dd"
+}

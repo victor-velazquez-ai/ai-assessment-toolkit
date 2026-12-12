@@ -1,0 +1,83 @@
+[
+  {
+    "case_id": "field_diagnosis",
+    "universe": 14004,
+    "period": "year",
+    "authorized": 0,
+    "conditional_monthly": 813,
+    "condition": "Field rights by asset, measured time and signed contract reduction",
+    "owner": "Mateo Darvick"
+  },
+  {
+    "case_id": "document_capture",
+    "universe": 1463,
+    "period": "month",
+    "authorized": 120,
+    "conditional_monthly": 873,
+    "condition": "POC acceptance and next-family authorization",
+    "owner": "Elisa Ternlow"
+  },
+  {
+    "case_id": "order_status",
+    "universe": 3648,
+    "period": "year",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Channel schedule, comparable cohorts and avoidable cost",
+    "owner": "Celia Orwick"
+  },
+  {
+    "case_id": "warranty_batches",
+    "universe": 731,
+    "period": "month",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Reopen when intake needs documented judgment",
+    "owner": "Imani Celwick"
+  },
+  {
+    "case_id": "compliance_review",
+    "universe": 13,
+    "period": "quarter",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Sources, control owner and 6.35 active hours per review",
+    "owner": "Elisa Ternlow"
+  },
+  {
+    "case_id": "dispatch_support",
+    "universe": 1163,
+    "period": "month",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Separate 187 exceptions from configuration errors",
+    "owner": "Mateo Darvick"
+  },
+  {
+    "case_id": "recertification_notice",
+    "universe": 2927,
+    "period": "year",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Check delivery cohorts for 248 late notices",
+    "owner": "Elisa Ternlow"
+  },
+  {
+    "case_id": "parts_catalog",
+    "universe": 4263,
+    "period": "inventory",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Map the 793 references without a shared key",
+    "owner": "Imani Celwick"
+  },
+  {
+    "case_id": "escalation_summary",
+    "universe": 827,
+    "period": "month",
+    "authorized": 0,
+    "conditional_monthly": 0,
+    "condition": "Authorize text and verify assumed 4.25 active minutes",
+    "owner": "Elisa Ternlow"
+  }
+]

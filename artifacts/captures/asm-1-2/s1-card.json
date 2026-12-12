@@ -1,0 +1,9 @@
+{
+  "session": "S1",
+  "date": "2026-11-23",
+  "owner": "Nora Vennick",
+  "question": "Walk me through the last repair from intake to certification. Where did someone have to step in a second time?",
+  "evidence": "WO-FINCH or a dated account identified as an estimate",
+  "fallback": "Record the hypothesis; ask Imani to verify the order and join S2.",
+  "decision": "Find procedure lookup and certificate rekeying in the actual work. Determine when the warranty rules should remain, shrink or retire."
+}

@@ -1,0 +1,7 @@
+HEAT-CYCLE CERTIFICATE EC-2611-108                         Page 1 of 1
+Order WO-881156 / Branch 14 / Inspected 2026-11-13
+Serial         BRQ-423074
+Equipment      Oven seal
+Final reading  162 Fahrenheit
+Valid through  2028-01-12
+Service remarks: Upper corner seated after final adjustment.

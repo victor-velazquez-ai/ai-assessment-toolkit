@@ -1,0 +1,6 @@
+BR-23 / EAST INTAKE · REPLACEMENT SLIP EC-2611-014
+Fan switch  |  BRQ-421852
+Observed 129 Celsius during final hold on 2026-11-15.
+Previous box crossed out: 2027-12-14. Correct expiry in margin: 2027-12-15.
+Switch opened on release; wiring was dry.
+Closeout: WO-880310. Copy retained by branch.

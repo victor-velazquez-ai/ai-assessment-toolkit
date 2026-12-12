@@ -1,0 +1,10 @@
+Claude Code, suscripción · claude-haiku-5-5
+reproducción guardada · 4 propuestas
+comprobación automática · intake [665, 713)
+comprobación automática · document_scope [847, 881)
+comprobación automática · field_estimate [1336, 1380)
+comprobación automática · field_minutes [1559, 1633)
+revisión del equipo del curso · 4 disposiciones
+Cotejo de field_minutes · The value is supported, but the proposed open issue attributes Elisa's paired timings to the field minutes. In the transcript those timings belong to the document queue. Corrected the open issue; the value and unit stand.
+Antes: It is a working number, not a measured one. Elisa will bring paired timings. It covers repeated lookups on the same order.
+Después: Mateo's working number, not a measurement. No timing source for field lookups has been offered yet; the paired timings Elisa promises at 00:02:54 are for the certificate queue, not for field orders.

@@ -1,0 +1,325 @@
+scenario,case_id,month,permission_state,execution,authorized_population,active_population,parallel_processed,adopted_fraction,adopted_cases,net_minutes_per_case,net_hours,contract_share,annual_cap_hours,cap_remaining_hours,avoidable_hours,capacity_hours,marginal_rate,earliest_cash_month,inference_cost,cash_benefit,source_id,ramp
+Plan,document_capture,1,authorized sample,parallel,58,58,58,0,0,7.865120274914089,0.0,0.79,1133,1133.0,0,0.0,52,4,1.93082,0,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,1,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,1,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,2,authorized sample,parallel,62,62,62,0,0,7.865120274914089,0.0,0.79,1133,1133.0,0,0.0,52,4,2.06398,0,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,2,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,2,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,3,pending,inactive,0,0,0,0,0,7.865120274914089,0.0,0.79,1133,1133.0,0,0.0,52,4,0.0,0,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,3,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,3,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,4,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,1084.1809625,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,4,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,4,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,5,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,1035.3619250000002,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,5,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,5,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,6,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,986.5428874999999,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,6,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,6,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,7,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,937.72385,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,7,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,7,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,8,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,888.9048124999999,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,8,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,8,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,9,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,840.0857749999999,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,9,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,9,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,10,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,791.2667375,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,10,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,10,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,11,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,742.4477,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,11,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,11,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,12,conditional,operation,873,873,0,0.54,471.42,7.865120274914089,61.79625,0.79,1133,693.6286625,48.8190375,12.9772125,52,4,15.6935718,2538.58995,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,12,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,12,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,13,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,1057.059275,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,13,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,13,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,14,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,981.11855,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,14,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,14,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,15,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,905.177825,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,15,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,15,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,16,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,829.2370999999999,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,16,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,16,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,17,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,753.296375,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,17,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,17,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,18,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,677.35565,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,18,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,18,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,19,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,601.4149249999999,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,19,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,19,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,20,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,525.4742,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,20,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,20,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,21,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,449.533475,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,21,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,21,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,22,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,373.59274999999997,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,22,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,22,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,23,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,297.6520249999999,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,23,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,23,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,24,conditional,operation,873,873,0,0.84,733.3199999999999,7.865120274914089,96.1275,0.79,1133,221.71129999999988,75.940725,20.186774999999997,52,4,24.4122228,3948.9177,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,24,pending,inactive,0,0,0,0,0,9.2125,0.0,0.79,1277,1277.0,0,0.0,70,25,0.0,0,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,24,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,25,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,1046.2106,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,25,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,1223.7477886249999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,25,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,26,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,959.4212000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,26,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,1170.4955772499998,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,26,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,27,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,872.6318,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,27,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,1117.2433658749999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,27,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,28,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,785.8424000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,28,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,1063.9911544999998,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,28,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,29,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,699.053,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,29,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,1010.738943125,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,29,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,30,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,612.2636000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,30,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,957.4867317499999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,30,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,31,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,525.4742000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,31,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,904.234520375,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,31,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,32,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,438.6848000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,32,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,850.9823089999999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,32,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,33,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,351.8954000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,33,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,797.730097625,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,33,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,34,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,265.1060000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,34,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,744.4778862499999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,34,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,35,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,178.3166000000001,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,35,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,691.2256748749999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,35,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year
+Plan,document_capture,36,conditional,operation,873,873,0,0.96,838.0799999999999,7.865120274914089,109.85999999999999,0.79,1133,91.52720000000012,86.78939999999999,23.0706,52,4,27.8996832,4513.0488,ELT-261130/FIN-EAST-41,ramp by program year
+Plan,field_diagnosis,36,conditional,operation,813,813,0,0.54,439.02000000000004,9.2125,67.40786250000001,0.79,1277,637.9734634999999,53.25221137500001,14.155651124999999,70,25,16.799100300000003,3727.654796250001,S2-0202/FIN-FIELD-38,ramp by first year of field use
+Plan,order_status,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,order_status,ramp by program year
+Plan,warranty_batches,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,warranty_batches,ramp by program year
+Plan,compliance_review,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,compliance_review,ramp by program year
+Plan,dispatch_support,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,dispatch_support,ramp by program year
+Plan,recertification_notice,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,recertification_notice,ramp by program year
+Plan,parts_catalog,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,parts_catalog,ramp by program year
+Plan,escalation_summary,36,pending,inactive,0,0,0,0,0,0,0.0,0,0,0.0,0,0.0,0,,0,0,escalation_summary,ramp by program year

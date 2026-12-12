@@ -1,0 +1,21 @@
+{
+  "lesson": "asm-6-2",
+  "sha256": "ad0c98feec7235186bfe90107a809560b8d9acd30e6d0eefe42549d226dba082",
+  "files": {
+    "build_cost.csv": "c4135864f209bf4c31f0df0bc5517fb0311c2d9534c7706f1bcb51b9799597af",
+    "case_months.csv": "f4cd845badd6c103eaa1b55262ac829d5847accd1220a774f0b68b87b0d663aa",
+    "command.txt": "824ef05474564d65d2af6aa9e79327621601334ca9912c5c91c018b44c6eadcc",
+    "flows.csv": "693f7428200d0a7c33edf4a1f7880e61d30ba8fe7fce755e73ecb259d4458fad",
+    "inversion-recalculated.xlsx": "45a3070b1fe835262d7ad39c466f7cfad2b198037572782c0d45ba1d04e054f0",
+    "inversion.xlsx": "736c2a448c0660fa483fe711498be6749af76a70a8808cfa33e9e6692fa5ca75",
+    "model.json": "d02deaefa2a9556d992688077a00c2db5867e4b9e86607ea7a7baf992074b9dd",
+    "office-check.json": "0f2c29c1cd547fc32145fde0af3570e7d788627d7642b0bd63987fcf40b18620",
+    "plan-cash.png": "1e33b0346e4711fc6ee2492983d0cfe7ba57fe457fb914b677d7224d5c633f4e",
+    "portal_cohorts.csv": "566cf83ecd57c6aa7d05d5d6a30606a78af0f681e025553740c1e61ed5c45cbc",
+    "run.json": "f134dbae82b0a4e80d259f332f874fc362e7c0020c600284c2dfcf553a975bd0",
+    "scopes.csv": "e4c61773ac103245ba7507d64897f7c49010a795df25e902d7116ea1acbec62a",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.ansi": "04b1938878156501cfd5d34cc3735a1bbe02e9a37ea1636736c5c8586f3e5763",
+    "stdout.txt": "04b1938878156501cfd5d34cc3735a1bbe02e9a37ea1636736c5c8586f3e5763"
+  }
+}

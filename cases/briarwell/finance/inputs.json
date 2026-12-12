@@ -1,0 +1,117 @@
+{
+  "horizon_months": 36,
+  "annual_discount": 0.1065,
+  "payback_limit": 30,
+  "rates": {
+    "engineering": 2840,
+    "specialist": 3175
+  },
+  "build": [
+    {
+      "phase": "POC",
+      "engineering": 6,
+      "specialist": 2,
+      "preparation": 2897
+    },
+    {
+      "phase": "MVP",
+      "engineering": 12,
+      "specialist": 3,
+      "preparation": 3615
+    },
+    {
+      "phase": "Production",
+      "engineering": 15,
+      "specialist": 6,
+      "preparation": 5835
+    }
+  ],
+  "fixed": {
+    "start": 4,
+    "support": 7435,
+    "infrastructure": 4625,
+    "evaluation_and_security": 3785,
+    "licenses_and_maintenance": 4385
+  },
+  "poc_reserve": 4.65,
+  "documents": {
+    "loaded_rate": 47,
+    "marginal_rate": 52,
+    "earliest_authorized_month": 4,
+    "earliest_cash_month": 4,
+    "contract_share": 0.79,
+    "annual_cap_hours": 1133,
+    "calls": 2,
+    "input_tokens": 12470,
+    "output_tokens": 835,
+    "parallel": [
+      58,
+      62
+    ],
+    "source_id": "ELT-261130/FIN-EAST-41",
+    "mix": {
+      "Standard": 519,
+      "Marked": 354
+    }
+  },
+  "field": {
+    "loaded_rate": 63,
+    "marginal_rate": 70,
+    "earliest_authorized_month": 6,
+    "earliest_cash_month": 6,
+    "contract_share": 0.79,
+    "annual_cap_hours": 1277,
+    "calls": 3,
+    "input_tokens": 9280,
+    "output_tokens": 695,
+    "effectiveness": 0.55,
+    "source_id": "S2-0202/FIN-FIELD-38"
+  },
+  "scenarios": {
+    "Plan": {
+      "adoption": [
+        0.54,
+        0.84,
+        0.96
+      ],
+      "effectiveness": 1,
+      "build": 1,
+      "fixed": 1
+    },
+    "Low": {
+      "adoption": [
+        0.43,
+        0.73,
+        0.87
+      ],
+      "effectiveness": 0.83,
+      "build": 1.12,
+      "fixed": 1
+    },
+    "Stress": {
+      "adoption": [
+        0.34,
+        0.63,
+        0.78
+      ],
+      "effectiveness": 0.68,
+      "build": 1.27,
+      "fixed": 1.24
+    }
+  },
+  "sensitivity": {
+    "relative": 0.03,
+    "build_grid": [
+      0.88,
+      1,
+      1.12
+    ],
+    "effectiveness_grid": [
+      0.83,
+      1,
+      1.17
+    ],
+    "field_delay_month": 9,
+    "variant_field_month": 25
+  }
+}

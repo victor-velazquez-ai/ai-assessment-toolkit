@@ -1,0 +1,99 @@
+{
+  "scenario": "Plan",
+  "units": "USD nominal, month-end",
+  "ramp": "ramp by program year",
+  "discovery_sha256": "ac1b64a58d482e24280055b6bc769ee7ba72250bd160d621676d33c61d673cbb",
+  "financials": {
+    "npv_usd": 59629.690868623016,
+    "payback_months": 25.208236605867818,
+    "net_roi": 0.5116562955078408,
+    "annual_irr": 0.3471709986789544,
+    "benefit": 299590.68297375,
+    "cost": 198187.0375323,
+    "end_cash": 101403.64544144989,
+    "passes": true
+  },
+  "build": [
+    {
+      "phase": "POC",
+      "engineering": 6,
+      "specialist": 2,
+      "preparation": 2897,
+      "cost": 26287
+    },
+    {
+      "phase": "MVP",
+      "engineering": 12,
+      "specialist": 3,
+      "preparation": 3615,
+      "cost": 47220
+    },
+    {
+      "phase": "Production",
+      "engineering": 15,
+      "specialist": 6,
+      "preparation": 5835,
+      "cost": 67485
+    }
+  ],
+  "poc": {
+    "construction": 26287,
+    "inference_reserve": 4.65,
+    "inference_expected": 3.9948,
+    "spending_cap": 26291.65,
+    "cash": 0
+  },
+  "baseline": {
+    "field_total": 246295.34999999998,
+    "field_addressable": 171583.65000000002,
+    "document_annual_addressable_count": 10476,
+    "document_addressable": 120047.4,
+    "document_total": null,
+    "portal_allocated_cost": null,
+    "portal_cost_per_query": null,
+    "portal_cash": 0,
+    "new_revenue": 0,
+    "monetized_risk": 0
+  },
+  "portal": [
+    {
+      "cohort": "single_site_accounts",
+      "valid_requests": 1717,
+      "resolved_without_ticket": 625,
+      "rate": 0.36400698893418754
+    },
+    {
+      "cohort": "multi_site_accounts",
+      "valid_requests": 1931,
+      "resolved_without_ticket": 914,
+      "rate": 0.4733298808907302
+    }
+  ],
+  "timing": {
+    "minutes": 7.865120274914089,
+    "manual_hours_month": 212.85,
+    "pairs": 120,
+    "saved_total": 939.25,
+    "median_reduction": 0.54,
+    "correction_minutes": 220.5
+  },
+  "teaching_example": {
+    "monthly_hours": 200,
+    "rate": 40,
+    "monthly_value": 8000,
+    "annual_value": 96000
+  },
+  "price": {
+    "source_id": "PUBLIC-RATE-20261212",
+    "provider": "OpenAI",
+    "model_id": "gpt-6.1-terra",
+    "observed_on": "2026-12-12",
+    "url": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+    "basis": "Standard text USD per million tokens (uncached input)",
+    "input": 1,
+    "output": 5
+  },
+  "month_25_cumulative": -1956.6728974834182,
+  "month_26_cumulative": 7439.719678783247,
+  "discount_annual": 0.1065
+}

@@ -1,0 +1,110 @@
+{
+  "weights": {
+    "value": 3,
+    "evidence": 2,
+    "feasibility": 1
+  },
+  "scale": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tie_order": [
+    "evidence",
+    "value",
+    "case_id"
+  ],
+  "date": "2026-11-25",
+  "votes": [
+    {
+      "case_id": "field_diagnosis",
+      "person": "Mateo Darvick",
+      "value": 4,
+      "evidence": 2,
+      "feasibility": 2,
+      "reason": "Counted orders and time burden; identified a read path.",
+      "source": "OPS-CLOSE-261101 / S2-0202"
+    },
+    {
+      "case_id": "field_diagnosis",
+      "person": "Imani Celwick",
+      "value": 3,
+      "evidence": 2,
+      "feasibility": 1,
+      "reason": "Asset links and rights remain incomplete.",
+      "source": "IT-RIGHTS-27"
+    }
+  ],
+  "decisions": [
+    {
+      "case_id": "field_diagnosis",
+      "value": 4,
+      "evidence": 2,
+      "feasibility": 1,
+      "decision": "Investigate strategically; no spend",
+      "person": "Nora Vennick",
+      "reason": "Order burden warrants attention. Bring rights and timed field evidence.",
+      "queue": "conditional_field",
+      "source": "OPS-CLOSE-261101 / IT-RIGHTS-27"
+    },
+    {
+      "case_id": "document_capture",
+      "value": 3,
+      "evidence": 3,
+      "feasibility": 2,
+      "decision": "First reversible investment",
+      "person": "Nora Vennick",
+      "reason": "Review process and planned sample documented; integration remains conditional.",
+      "queue": "document_poc",
+      "source": "ELT-261130 / AUTH-EAST-27"
+    },
+    {
+      "case_id": "warranty_batches",
+      "value": 2,
+      "evidence": 3,
+      "feasibility": 4,
+      "decision": "Deliver to existing rules owner",
+      "person": "Imani Celwick",
+      "reason": "Item-level trace and owner confirmed.",
+      "queue": "existing_rules",
+      "source": "WR-2611"
+    },
+    {
+      "case_id": "order_status",
+      "value": 2,
+      "evidence": 2,
+      "feasibility": 3,
+      "decision": "Await marginal contract and comparable measurement",
+      "person": "Celia Orwick",
+      "reason": "Shared invoice cannot establish avoidable portal spend.",
+      "queue": "measure_marginal",
+      "source": "AP-2611-1842"
+    }
+  ],
+  "routing": {
+    "field_diagnosis": {
+      "variable_input": true,
+      "step_selection": false,
+      "permission": "pending",
+      "annual_cash_usd": 0
+    },
+    "document_capture": {
+      "variable_input": true,
+      "step_selection": false
+    },
+    "warranty_batches": {
+      "variable_input": false,
+      "step_selection": false
+    },
+    "order_status": {
+      "variable_input": false,
+      "step_selection": false
+    },
+    "recertification_notice": {
+      "variable_input": false,
+      "step_selection": false
+    }
+  }
+}

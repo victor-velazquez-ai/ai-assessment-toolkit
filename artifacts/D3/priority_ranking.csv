@@ -1,0 +1,5 @@
+case_id,value,evidence,feasibility,decision,person,reason,queue,source,score,rank
+document_capture,3,3,2,First reversible investment,Nora Vennick,Review process and planned sample documented; integration remains conditional.,document_poc,ELT-261130 / AUTH-EAST-27,17,1
+field_diagnosis,4,2,1,Investigate strategically; no spend,Nora Vennick,Order burden warrants attention. Bring rights and timed field evidence.,conditional_field,OPS-CLOSE-261101 / IT-RIGHTS-27,17,2
+warranty_batches,2,3,4,Deliver to existing rules owner,Imani Celwick,Item-level trace and owner confirmed.,existing_rules,WR-2611,16,3
+order_status,2,2,3,Await marginal contract and comparable measurement,Celia Orwick,Shared invoice cannot establish avoidable portal spend.,measure_marginal,AP-2611-1842,13,4

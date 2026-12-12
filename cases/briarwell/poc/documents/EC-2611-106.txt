@@ -1,0 +1,7 @@
+HEAT-CYCLE CERTIFICATE EC-2611-106                         Page 1 of 1
+Order WO-881138 / Branch 23 / Inspected 2026-11-11
+Serial         BRQ-423048
+Equipment      Pan latch
+Final reading  258 Fahrenheit
+Valid through  2027-11-11
+Service remarks: Lever cleared guard at operating temperature.

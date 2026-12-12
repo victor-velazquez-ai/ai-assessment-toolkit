@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "cells_checked": 17,
+  "original": "6098d5612376e594d4c4955abb80ad81aa84c14e74cd71545a00f5e85b1ca6e9",
+  "recalculated": "1f67a1d6e0de9433cd3705c0a0fdc9f58d14562b75a54242a4de918d6a871d8c",
+  "key_values_before_and_after": {
+    "Business priority": {
+      "E2": {
+        "before": null,
+        "after": 17,
+        "python": 17
+      },
+      "F2": {
+        "before": null,
+        "after": 1,
+        "python": 1
+      },
+      "E3": {
+        "before": null,
+        "after": 17,
+        "python": 17
+      },
+      "F3": {
+        "before": null,
+        "after": 2,
+        "python": 2
+      },
+      "E4": {
+        "before": null,
+        "after": 16,
+        "python": 16
+      },
+      "F4": {
+        "before": null,
+        "after": 3,
+        "python": 3
+      },
+      "E5": {
+        "before": null,
+        "after": 13,
+        "python": 13
+      },
+      "F5": {
+        "before": null,
+        "after": 4,
+        "python": 4
+      }
+    },
+    "Technical route": {
+      "D2": {
+        "before": null,
+        "after": "Assistive AI",
+        "python": "Assistive AI"
+      },
+      "D3": {
+        "before": null,
+        "after": "Assistive AI",
+        "python": "Assistive AI"
+      },
+      "D4": {
+        "before": null,
+        "after": "Rules",
+        "python": "Rules"
+      },
+      "D5": {
+        "before": null,
+        "after": "Rules",
+        "python": "Rules"
+      },
+      "D6": {
+        "before": null,
+        "after": "Rules",
+        "python": "Rules"
+      }
+    },
+    "Autonomy control": {
+      "C2": {
+        "before": null,
+        "after": "Assistive AI",
+        "python": "Assistive AI"
+      },
+      "C3": {
+        "before": null,
+        "after": "Agent",
+        "python": "Agent"
+      }
+    },
+    "Warranty": {
+      "E2": {
+        "before": null,
+        "after": 0.0784382694336968,
+        "python": 0.0784382694336968
+      },
+      "F2": {
+        "before": null,
+        "after": 0.2421340629274966,
+        "python": 0.2421340629274966
+      }
+    }
+  },
+  "visuals": {},
+  "tolerances": {
+    "money_usd": 0.01,
+    "fraction_and_months": 1e-06
+  }
+}

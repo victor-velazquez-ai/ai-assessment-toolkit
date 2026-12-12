@@ -1,0 +1,17 @@
+{
+  "id": "order_status",
+  "source": "transcripts/02-01.txt",
+  "quote": "[00:01:10] Celia Orwick: No, I can't trace a reducible hour to that channel from what I have. Keep it off the savings line until we have the schedule.",
+  "start": 1167,
+  "end": 1317,
+  "owner": "Celia Orwick",
+  "shared_commitment": {
+    "description": "Managed account inquiry and evening service desk coverage",
+    "period": "2025-11-01 to 2026-11-01",
+    "amount_usd": 118460
+  },
+  "portal_allocated_usd": null,
+  "cash_usd": 0,
+  "next_evidence": "Channel schedule from the contract custodian, with removable hours.",
+  "label": "comprobación automática"
+}

@@ -1,0 +1,4562 @@
+[
+  {
+    "id": "EC-2611-001",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421683",
+          "type": "Hinge assembly",
+          "unit": "Celsius",
+          "expiry": "2027-11-02"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421683",
+          "type": "Hinge assembly",
+          "unit": "Celsius",
+          "expiry": "2027-11-02"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421683",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "C",
+      "expiry": "2027-11-02"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-002",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421696",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421696",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421696",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-003",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421709",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421709",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421709",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-004",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421722",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421722",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421722",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-005",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421735",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421735",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421735",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-006",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421748",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421748",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421748",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-007",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421761",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421761",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421761",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-008",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421774",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421774",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421774",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-009",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421787",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421787",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421787",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-010",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421800",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421800",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421800",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-011",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421813",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421813",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421813",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-012",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421826",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421826",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421826",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-013",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421839",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421839",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421839",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-014",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421852",
+          "type": "Fan switch",
+          "unit": "Celsius",
+          "expiry": "2027-12-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421852",
+          "type": "Fan switch",
+          "unit": "Celsius",
+          "expiry": "2027-12-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421852",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-12-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-015",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421865",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421865",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421865",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-016",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421878",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421878",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421878",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-017",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421891",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421891",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421891",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-018",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421904",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421904",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421904",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-019",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421917",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421917",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421917",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-020",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421930",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421930",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421930",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-021",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421943",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421943",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421943",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-022",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421956",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421956",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421956",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-023",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421969",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421969",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421969",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-024",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421982",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421982",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421982",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-025",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-421995",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-421995",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ421995",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-026",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422008",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422008",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422008",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-027",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422021",
+          "type": "Oven seal",
+          "unit": "Celsius",
+          "expiry": "2028-01-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422021",
+          "type": "Oven seal",
+          "unit": "Celsius",
+          "expiry": "2028-01-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422021",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-028",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422034",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422034",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422034",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-029",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422047",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422047",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422047",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-030",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422060",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422060",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422060",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-031",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422073",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422073",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422073",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-032",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422086",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422086",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422086",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-033",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422099",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422099",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422099",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-034",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422112",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422112",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422112",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-035",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422125",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422125",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422125",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-036",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422138",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422138",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422138",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-037",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422151",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422151",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-13"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422151",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Use the signed margin correction."
+  },
+  {
+    "id": "EC-2611-038",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422164",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422164",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422164",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-039",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422177",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422177",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422177",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-040",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422190",
+          "type": "Pan latch",
+          "unit": "Celsius",
+          "expiry": "2027-11-17"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422190",
+          "type": "Pan latch",
+          "unit": "Celsius",
+          "expiry": "2027-11-17"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422190",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-11-17"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-041",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422203",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422203",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422203",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-042",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422216",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422216",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422216",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-043",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422229",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422229",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422229",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-044",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422242",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422242",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422242",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-045",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422255",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422255",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422255",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-046",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422268",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422268",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422268",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-047",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422281",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422281",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422281",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-048",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422294",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422294",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422294",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-049",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422307",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422307",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-01"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422307",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Use the signed margin correction."
+  },
+  {
+    "id": "EC-2611-050",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422320",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422320",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422320",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-051",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422333",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422333",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422333",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-052",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422346",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422346",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422346",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-053",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422359",
+          "type": "Drain thermostat",
+          "unit": "Celsius",
+          "expiry": "2027-12-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422359",
+          "type": "Drain thermostat",
+          "unit": "Celsius",
+          "expiry": "2027-12-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422359",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2027-12-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-054",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422372",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422372",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422372",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-055",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422385",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422385",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422385",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-056",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422398",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422398",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422398",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-057",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422411",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422411",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422411",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-058",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422424",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422424",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422424",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-059",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422437",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422437",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422437",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-060",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422450",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422450",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422450",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-061",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422463",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422463",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-13"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422463",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Use the signed margin correction."
+  },
+  {
+    "id": "EC-2611-062",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422476",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422476",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422476",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-063",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422489",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422489",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422489",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-064",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422502",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422502",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422502",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-065",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422515",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422515",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422515",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-066",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422528",
+          "type": "Oven seal",
+          "unit": "Celsius",
+          "expiry": "2028-01-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422528",
+          "type": "Oven seal",
+          "unit": "Celsius",
+          "expiry": "2028-01-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422528",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-067",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422541",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422541",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-19"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422541",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Use the signed margin correction."
+  },
+  {
+    "id": "EC-2611-068",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422554",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422554",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422554",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-069",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422567",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422567",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422567",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-070",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422580",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422580",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422580",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-071",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422593",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422593",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422593",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-072",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422606",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422606",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422606",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-073",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422619",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422619",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422619",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-074",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422632",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422632",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422632",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-075",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422645",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422645",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422645",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-076",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422658",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422658",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422658",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-077",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422671",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422671",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422671",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-078",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422684",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422684",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422684",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-079",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422697",
+          "type": "Fan switch",
+          "unit": "Celsius",
+          "expiry": "2027-11-08"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422697",
+          "type": "Fan switch",
+          "unit": "Celsius",
+          "expiry": "2027-11-08"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422697",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-11-08"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-080",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422710",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422710",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422710",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-081",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422723",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422723",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422723",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-082",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422736",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422736",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422736",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-083",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422749",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422749",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422749",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-084",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422762",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422762",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422762",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-085",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422775",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422775",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422775",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-086",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422788",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422788",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422788",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-087",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422801",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422801",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422801",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-088",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422814",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422814",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422814",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-089",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422827",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422827",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422827",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-090",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422840",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422840",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422840",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-091",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422853",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422853",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422853",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-092",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422866",
+          "type": "Pan latch",
+          "unit": "Celsius",
+          "expiry": "2027-12-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422866",
+          "type": "Pan latch",
+          "unit": "Celsius",
+          "expiry": "2027-12-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422866",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-12-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-093",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422879",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422879",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422879",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-094",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422892",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422892",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-23"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422892",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-095",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422905",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422905",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422905",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-096",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422918",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422918",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422918",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-097",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422931",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422931",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-02"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422931",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-098",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422944",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422944",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422944",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-099",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422957",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422957",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-03"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422957",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-100",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422970",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422970",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-05"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422970",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-101",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422983",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422983",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422983",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-102",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-422996",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-422996",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-06"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ422996",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-103",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423009",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-08"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423009",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-07"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423009",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Use the signed margin correction."
+  },
+  {
+    "id": "EC-2611-104",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423022",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423022",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423022",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-105",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423035",
+          "type": "Drain thermostat",
+          "unit": "Celsius",
+          "expiry": "2028-01-09"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423035",
+          "type": "Drain thermostat",
+          "unit": "Celsius",
+          "expiry": "2028-01-09"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423035",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2028-01-09"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-106",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423048",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423048",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-11"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423048",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-107",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423061",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423061",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423061",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-108",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423074",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423074",
+          "type": "Oven seal",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-12"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423074",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-109",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423087",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423087",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-14"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423087",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-110",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423100",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423100",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423100",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-111",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423113",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423113",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-15"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423113",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-112",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423126",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423126",
+          "type": "Ignition module",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-17"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423126",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-113",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423139",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423139",
+          "type": "Drain thermostat",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423139",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-114",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423152",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423152",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-18"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423152",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-115",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423165",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423165",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-11-20"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423165",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-116",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423178",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423178",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423178",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-117",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423191",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423191",
+          "type": "Fan switch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-21"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423191",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-118",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423204",
+          "type": "Ignition module",
+          "unit": "Celsius",
+          "expiry": "2027-11-23"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423204",
+          "type": "Ignition module",
+          "unit": "Celsius",
+          "expiry": "2027-11-23"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423204",
+      "type": "IGNITION_MODULE",
+      "unit": "C",
+      "expiry": "2027-11-23"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-119",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423217",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423217",
+          "type": "Hinge assembly",
+          "unit": "Fahrenheit",
+          "expiry": "2027-12-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423217",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  },
+  {
+    "id": "EC-2611-120",
+    "version": "reference-v1",
+    "adjudicator": "Elisa Ternlow",
+    "independent_reads": [
+      {
+        "reviewer": "Intake reviewer A",
+        "fields": {
+          "serial": "BRQ-423230",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      },
+      {
+        "reviewer": "Intake reviewer B",
+        "fields": {
+          "serial": "BRQ-423230",
+          "type": "Pan latch",
+          "unit": "Fahrenheit",
+          "expiry": "2028-01-24"
+        }
+      }
+    ],
+    "fields": {
+      "serial": "BRQ423230",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    },
+    "reason": "Both readings agree with the page."
+  }
+]

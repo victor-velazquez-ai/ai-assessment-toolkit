@@ -1,0 +1,8 @@
+measurement,value,unit
+closed_orders,31836,distinct closed order
+eligible_orders,14004,distinct closed order
+conditionally_covered_orders,9756,distinct closed order
+live_permission_orders,0,distinct closed order
+eligible_unlinked_orders,115,distinct closed order
+interview_estimate,16764,distinct closed order
+difference_orders,-2760,distinct closed order

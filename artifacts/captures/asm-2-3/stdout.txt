@@ -1,0 +1,7 @@
+Cierre anual UTC: 31,836 órdenes
+Procedimiento: 14,006 eventos → 14,005 intervenciones → 14,004 órdenes elegibles
+Con posible cobertura: 9,756 · permiso de campo vigente: 0
+Estimación de Mateo (suma de rollups por sucursal): 16,764 → 14,882 → 14,098 → 14,004 órdenes cerradas distintas
+−1,882 · transferencias repetidas
+−784 · abiertas o cierres fuera de ventana
+−94 · eventos no elegibles o capacitación

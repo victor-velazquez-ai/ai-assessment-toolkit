@@ -1,0 +1,51 @@
+{
+  "label": "arquitectura propuesta",
+  "options": [
+    {
+      "option": "Managed suite",
+      "commercial_basis": "Per assigned seat",
+      "permission": "Connector filters after retrieval",
+      "traces": "Restricted export",
+      "integration": "Configured connector",
+      "maintenance": "Vendor cycles",
+      "portability": "Limited",
+      "decision": "Discard; cannot authorize before retrieval."
+    },
+    {
+      "option": "Custom workflow platform",
+      "commercial_basis": "Use and platform operation",
+      "permission": "Must prove prior entitlement per asset",
+      "traces": "Export evidence needed",
+      "integration": "Service-app adapter",
+      "maintenance": "IT workflow owner",
+      "portability": "Export data and configuration needed",
+      "decision": "Revisit after prior entitlement, exportable traces and data exit are demonstrated."
+    },
+    {
+      "option": "Read-only service in the technician app",
+      "commercial_basis": "Usage and fixed support",
+      "permission": "Check actor, order, asset, purpose and revision before retrieval",
+      "traces": "Retain decision and citation IDs",
+      "integration": "Approved adapters to assigned work and revision index",
+      "maintenance": "Service and IT handoff",
+      "portability": "Detached interfaces and exportable traces",
+      "decision": "Proposed for investigation."
+    }
+  ],
+  "document_offer_review": [
+    {
+      "option": "Purchased extraction",
+      "decision": "Review field trace, retention, per-use price and data exit on paper."
+    },
+    {
+      "option": "In-house extraction",
+      "decision": "Review field trace, operations, paid calls and review load on paper."
+    }
+  ],
+  "supervised_draft": [
+    "Write authorization",
+    "Human confirmation",
+    "Idempotency key",
+    "Trace"
+  ]
+}

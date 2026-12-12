@@ -1,0 +1,26 @@
+[
+  {
+    "stage": "branch_order_pairs",
+    "reason": "Branch-order pairs by lookup date",
+    "count": 16764,
+    "removed": 0
+  },
+  {
+    "stage": "distinct_order_keys",
+    "reason": "Remove transfers counted across branches",
+    "count": 14882,
+    "removed": 1882
+  },
+  {
+    "stage": "closed_in_window",
+    "reason": "Exclude open orders and closures outside the window",
+    "count": 14098,
+    "removed": 784
+  },
+  {
+    "stage": "closed_eligible",
+    "reason": "Exclude other event classes and training orders",
+    "count": 14004,
+    "removed": 94
+  }
+]

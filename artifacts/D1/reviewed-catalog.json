@@ -1,0 +1,105 @@
+{
+  "version": "ad79531f93f2-a09883e8b9ba",
+  "rows": [
+    {
+      "candidate_id": "intake",
+      "quote": "We take in about 1,463 document packets a month.",
+      "start": 665,
+      "end": 713,
+      "value": 1463,
+      "unit": "document packets per month",
+      "kind": "approximate monthly intake",
+      "open_issue": "Stated as 'about'. Elisa says it is the intake list, not a count of second passes. Whether duplicate sends are fully excluded is not confirmed.",
+      "offsets_as_proposed_match": false,
+      "source": "transcripts/02-02.txt",
+      "verification": "comprobación automática",
+      "proposed_value": 1463,
+      "proposed_open_issue": "Stated as 'about'. Elisa says it is the intake list, not a count of second passes. Whether duplicate sends are fully excluded is not confirmed.",
+      "review": {
+        "candidate_id": "intake",
+        "disposition": "accept",
+        "corrected_value": null,
+        "reason": "The span supports 1,463 packets per month as Elisa's reading of the intake list. It is an intake count, not a count of second passes; the open issue on duplicate sends stays open.",
+        "author": "equipo del curso (lead)",
+        "date": "2026-12-12"
+      },
+      "review_label": "revisión del equipo del curso"
+    },
+    {
+      "candidate_id": "document_scope",
+      "quote": "it's closer to 873 packets a month",
+      "start": 847,
+      "end": 881,
+      "value": 873,
+      "unit": "packets per month",
+      "kind": "approximate monthly in-scope intake (certificate family, East intake queue)",
+      "open_issue": "Elisa still needs to pull the clean and handwritten/stamped groups before promising a time. The 120-certificate evaluation sample is a separate figure and was not used.",
+      "offsets_as_proposed_match": false,
+      "source": "transcripts/02-02.txt",
+      "verification": "comprobación automática",
+      "proposed_value": 873,
+      "proposed_open_issue": "Elisa still needs to pull the clean and handwritten/stamped groups before promising a time. The 120-certificate evaluation sample is a separate figure and was not used.",
+      "review": {
+        "candidate_id": "document_scope",
+        "disposition": "accept",
+        "corrected_value": null,
+        "reason": "The span supports 873 packets per month, and the proposal keeps the scope from the preceding sentence: certificate family, East intake queue. The 120-certificate sample is correctly left out.",
+        "author": "equipo del curso (lead)",
+        "date": "2026-12-12"
+      },
+      "review_label": "revisión del equipo del curso"
+    },
+    {
+      "candidate_id": "field_estimate",
+      "quote": "an estimate of 16,764 distinct orders a year",
+      "start": 1336,
+      "end": 1380,
+      "value": 16764,
+      "unit": "distinct orders per year",
+      "kind": "estimate of orders with at least one procedure lookup intervention",
+      "open_issue": "Taken from branch rollups. Mateo does not know whether the same order is counted in two branches. Imani proposed to check closed orders against the event key.",
+      "offsets_as_proposed_match": false,
+      "source": "transcripts/02-02.txt",
+      "verification": "comprobación automática",
+      "proposed_value": 16764,
+      "proposed_open_issue": "Taken from branch rollups. Mateo does not know whether the same order is counted in two branches. Imani proposed to check closed orders against the event key.",
+      "review": {
+        "candidate_id": "field_estimate",
+        "disposition": "accept",
+        "corrected_value": null,
+        "reason": "The span supports 16,764 distinct orders per year as Mateo's estimate from branch rollups. It stays an estimate: he says the same order may appear in two branches' numbers, so D2 must measure it against the order key.",
+        "author": "equipo del curso (lead)",
+        "date": "2026-12-12"
+      },
+      "review_label": "revisión del equipo del curso"
+    },
+    {
+      "candidate_id": "field_minutes",
+      "quote": "the 16.75 minutes is my working number for the total lookup work per order",
+      "start": 1559,
+      "end": 1633,
+      "value": 16.75,
+      "unit": "minutes per order",
+      "kind": "working estimate of total lookup time per order",
+      "open_issue": "Mateo's working number, not a measurement. No timing source for field lookups has been offered yet; the paired timings Elisa promises at 00:02:54 are for the certificate queue, not for field orders.",
+      "offsets_as_proposed_match": false,
+      "source": "transcripts/02-02.txt",
+      "verification": "comprobación automática",
+      "proposed_value": 16.75,
+      "proposed_open_issue": "It is a working number, not a measured one. Elisa will bring paired timings. It covers repeated lookups on the same order.",
+      "review": {
+        "candidate_id": "field_minutes",
+        "disposition": "correct",
+        "corrected_value": {
+          "value": 16.75,
+          "unit": "minutes per order",
+          "open_issue": "Mateo's working number, not a measurement. No timing source for field lookups has been offered yet; the paired timings Elisa promises at 00:02:54 are for the certificate queue, not for field orders."
+        },
+        "reason": "The value is supported, but the proposed open issue attributes Elisa's paired timings to the field minutes. In the transcript those timings belong to the document queue. Corrected the open issue; the value and unit stand.",
+        "author": "equipo del curso (lead)",
+        "date": "2026-12-12"
+      },
+      "review_label": "revisión del equipo del curso"
+    }
+  ]
+}

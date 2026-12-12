@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-27",
+  "dimensions": [
+    "Data",
+    "Integration",
+    "Governance",
+    "Organization"
+  ],
+  "assets": [
+    {
+      "asset": "East intake / second certificate family",
+      "levels": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "observations": [
+        [
+          "Intake reconciles serial and expiry against the source packet every shift.",
+          "ELT-INTAKE-1127",
+          "A new packet type with no reconciliation trail would move the rating to 3."
+        ],
+        [
+          "A mirrored intake feed was demonstrated against the queue identifier and review log.",
+          "IT-MIRROR-1127",
+          "A feed without verified queue matching would move the rating to 3."
+        ],
+        [
+          "People and expiry dates are recorded for working copies.",
+          "IT-RETENTION-1127",
+          "A copy is demonstrably revoked when the permission expires. That would move the rating to 4."
+        ],
+        [
+          "The intake queue has a named owner and a scheduled alternate for daytime review.",
+          "OPS-ROSTER-1127",
+          "An unassigned intake shift would move the rating to 3."
+        ]
+      ],
+      "permission": {
+        "sample": null,
+        "reversal": null,
+        "write_owner": null,
+        "on_call": null,
+        "alarm": null,
+        "backup": null
+      },
+      "pending": "Imani Celwick · 2026-11-30 · supply second-family permission or keep manual",
+      "actions": {
+        "shadow": false,
+        "supervised_write": false,
+        "operate": false
+      }
+    },
+    {
+      "asset": "East intake / POC family",
+      "levels": [
+        4,
+        4,
+        3,
+        4
+      ],
+      "observations": [],
+      "permission": {
+        "sample": "AUTH-EAST-27",
+        "reversal": null,
+        "write_owner": null,
+        "on_call": null,
+        "alarm": null,
+        "backup": null
+      },
+      "pending": "Imani Celwick · 2026-12-08 · demonstrate reversal before considering draft write",
+      "actions": {
+        "shadow": true,
+        "supervised_write": false,
+        "operate": false
+      }
+    },
+    {
+      "asset": "Field / Hinge assemblies",
+      "levels": [
+        2,
+        2,
+        1,
+        null
+      ],
+      "observations": [],
+      "permission": {
+        "sample": null,
+        "reversal": null,
+        "write_owner": null,
+        "on_call": null,
+        "alarm": null,
+        "backup": null
+      },
+      "pending": "Imani Celwick · 2026-12-10 · reconcile entitlement, manual revision and asset",
+      "actions": {
+        "shadow": false,
+        "supervised_write": false,
+        "operate": false
+      }
+    },
+    {
+      "asset": "Account portal",
+      "levels": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "observations": [],
+      "permission": {
+        "sample": null,
+        "reversal": null,
+        "write_owner": null,
+        "on_call": null,
+        "alarm": null,
+        "backup": null
+      },
+      "pending": "Imani Celwick · 2026-12-09 · demonstrate isolation by account and incident routing",
+      "actions": {
+        "shadow": false,
+        "supervised_write": false,
+        "operate": false
+      }
+    }
+  ],
+  "inventory": [
+    {
+      "flow": "Informal intake helper",
+      "file": "Certificate and service closeout attachments",
+      "owner": "Elisa Ternlow",
+      "use": "Exit checklist from the approved intake location; stop ad hoc upload until treatment is documented",
+      "expiration": "2026-12-01",
+      "replacement": "Day shift lead; Tuesday alternate remains unconfirmed",
+      "classification": "Internal service record",
+      "integration": "No connection to orders",
+      "retention": "Confirm deletion of exports",
+      "evidence": "Elisa walks one certificate through approved intake; Imani checks copy access and revocation",
+      "due": "2026-11-30",
+      "session": "S4"
+    },
+    {
+      "flow": "Tuesday intake handoff",
+      "file": "Queue alert and pending packet list",
+      "owner": "Elisa Ternlow",
+      "use": "Review and escalate held packets",
+      "expiration": "2026-12-08",
+      "replacement": "Name an alternate and show receipt",
+      "classification": "Restricted intake",
+      "integration": "Queue alert only",
+      "retention": "Triage log stays in intake",
+      "evidence": "Page alternate, receive acknowledgement and route next packet manually",
+      "due": "2026-12-08",
+      "session": "Follow-up to S5"
+    },
+    {
+      "flow": "Warranty intake rules",
+      "file": "Warranty claim lines and delivery receipts",
+      "owner": "Imani Celwick",
+      "use": "Identify bad lines, retain approval on isolated items",
+      "expiration": "2027-01-05",
+      "replacement": "Service queue lead",
+      "classification": "Internal service record",
+      "integration": "Claim queue",
+      "retention": "Retain trace by item and attempt",
+      "evidence": "Replay WB-RAVEN and inspect the release and isolation log",
+      "due": "2026-12-03",
+      "session": "S5"
+    }
+  ],
+  "controls": {
+    "only_maturity_changes": {
+      "shadow": false,
+      "supervised_write": false,
+      "operate": false
+    },
+    "specific_simulated_sample_grant": {
+      "shadow": true,
+      "supervised_write": false,
+      "operate": false
+    },
+    "write_without_reversal": {
+      "shadow": true,
+      "supervised_write": false,
+      "operate": false
+    },
+    "operation_without_on_call": {
+      "shadow": true,
+      "supervised_write": true,
+      "operate": false
+    }
+  }
+}

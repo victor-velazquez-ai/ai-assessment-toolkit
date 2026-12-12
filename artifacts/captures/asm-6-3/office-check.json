@@ -1,0 +1,1747 @@
+{
+  "passed": true,
+  "cells_checked": 87287,
+  "original": "6091e9375b4cb145bf92cd52dcbd320d9ed1c16e35726f60500b8dd0a59bd2a3",
+  "recalculated": "156e246964cd1886199845a9764ce0a47aec76a0689f1a6f570f0b6bfca5262f",
+  "key_values_before_and_after": {
+    "Today and POC": {
+      "B7": {
+        "before": null,
+        "after": 246295.34999999998,
+        "python": 246295.34999999998
+      },
+      "B8": {
+        "before": null,
+        "after": 171583.65000000002,
+        "python": 171583.65000000002
+      },
+      "B10": {
+        "before": null,
+        "after": 120047.4,
+        "python": 120047.4
+      },
+      "B11": {
+        "before": null,
+        "after": null,
+        "python": null
+      },
+      "B14": {
+        "before": null,
+        "after": null,
+        "python": null
+      },
+      "B15": {
+        "before": 0,
+        "after": 0,
+        "python": 0
+      },
+      "B16": {
+        "before": null,
+        "after": 26287,
+        "python": 26287
+      },
+      "B17": {
+        "before": null,
+        "after": 3.9948,
+        "python": 3.9948
+      },
+      "B18": {
+        "before": null,
+        "after": 26291.65,
+        "python": 26291.65
+      },
+      "B19": {
+        "before": 0,
+        "after": 0,
+        "python": 0
+      },
+      "B22": {
+        "before": null,
+        "after": 939.25,
+        "python": 939.25
+      },
+      "B23": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      }
+    },
+    "Document mix": {
+      "D4": {
+        "before": null,
+        "after": 7.865120274914089,
+        "python": 7.865120274914089
+      }
+    },
+    "Build": {
+      "E5": {
+        "before": null,
+        "after": 140992,
+        "python": 140992
+      },
+      "E2": {
+        "before": null,
+        "after": 26287,
+        "python": 26287
+      },
+      "E3": {
+        "before": null,
+        "after": 47220,
+        "python": 47220
+      },
+      "E4": {
+        "before": null,
+        "after": 67485,
+        "python": 67485
+      }
+    },
+    "Portal cohort": {
+      "D2": {
+        "before": null,
+        "after": 0.36400698893418754,
+        "python": 0.36400698893418754
+      },
+      "D3": {
+        "before": null,
+        "after": 0.4733298808907302,
+        "python": 0.4733298808907302
+      }
+    },
+    "Metrics": {
+      "B2": {
+        "before": null,
+        "after": 59629.69086862303,
+        "python": 59629.690868623016
+      },
+      "C2": {
+        "before": null,
+        "after": 25.208236605867818,
+        "python": 25.208236605867818
+      },
+      "D2": {
+        "before": null,
+        "after": 0.5116562955078416,
+        "python": 0.5116562955078408
+      },
+      "E2": {
+        "before": null,
+        "after": 0.34717099867922396,
+        "python": 0.3471709986789544
+      },
+      "F2": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G2": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H2": {
+        "before": null,
+        "after": 101403.64544144999,
+        "python": 101403.64544144989
+      },
+      "I2": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B3": {
+        "before": null,
+        "after": -26093.448605121754,
+        "python": -26093.44860512175
+      },
+      "C3": {
+        "before": null,
+        "after": 35.644459185114,
+        "python": 35.644459185114
+      },
+      "D3": {
+        "before": null,
+        "after": 0.010987026532798105,
+        "python": 0.010987026532796878
+      },
+      "E3": {
+        "before": null,
+        "after": 0.00762684779255185,
+        "python": 0.007626847792549185
+      },
+      "F3": {
+        "before": null,
+        "after": 217270.15005945635,
+        "python": 217270.15005945624
+      },
+      "G3": {
+        "before": null,
+        "after": 214908.93983534985,
+        "python": 214908.93983535
+      },
+      "H3": {
+        "before": null,
+        "after": 2361.2102241062294,
+        "python": 2361.2102241062294
+      },
+      "I3": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B4": {
+        "before": null,
+        "after": -110813.13380966839,
+        "python": -110813.13380966839
+      },
+      "C4": {
+        "before": null,
+        "after": "No crossing",
+        "python": "No crossing"
+      },
+      "D4": {
+        "before": null,
+        "after": -0.3802221606062138,
+        "python": -0.3802221606062134
+      },
+      "E4": {
+        "before": null,
+        "after": -0.29425480058126996,
+        "python": -0.29425480058126985
+      },
+      "F4": {
+        "before": null,
+        "after": 154466.74081975003,
+        "python": 154466.74081975003
+      },
+      "G4": {
+        "before": null,
+        "after": 249229.20924510018,
+        "python": 249229.2092451
+      },
+      "H4": {
+        "before": null,
+        "after": -94762.46842535009,
+        "python": -94762.4684253503
+      },
+      "I4": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B5": {
+        "before": null,
+        "after": -23739.025879283567,
+        "python": -23739.025879283556
+      },
+      "C5": {
+        "before": null,
+        "after": 35.34460494328912,
+        "python": 35.34460494328912
+      },
+      "D5": {
+        "before": null,
+        "after": 0.031141171877027845,
+        "python": 0.03114117187702664
+      },
+      "E5": {
+        "before": null,
+        "after": 0.019099273276415918,
+        "python": 0.019099273276415252
+      },
+      "F5": {
+        "before": null,
+        "after": 203914.20987000005,
+        "python": 203914.20987
+      },
+      "G5": {
+        "before": null,
+        "after": 197755.86062459982,
+        "python": 197755.8606246
+      },
+      "H5": {
+        "before": null,
+        "after": 6158.349245399968,
+        "python": 6158.349245399997
+      },
+      "I5": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B6": {
+        "before": null,
+        "after": -50529.78485373789,
+        "python": -50529.78485373792
+      },
+      "C6": {
+        "before": null,
+        "after": "No crossing",
+        "python": "No crossing"
+      },
+      "D6": {
+        "before": null,
+        "after": -0.14411152875248828,
+        "python": -0.14411152875248795
+      },
+      "E6": {
+        "before": null,
+        "after": -0.09752397074125407,
+        "python": -0.09752397074125274
+      },
+      "F6": {
+        "before": null,
+        "after": 169122.7651050001,
+        "python": 169122.76510500003
+      },
+      "G6": {
+        "before": null,
+        "after": 197599.06902180015,
+        "python": 197599.0690218
+      },
+      "H6": {
+        "before": null,
+        "after": -28476.30391680001,
+        "python": -28476.30391679998
+      },
+      "I6": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B7": {
+        "before": null,
+        "after": 55399.93086862302,
+        "python": 55399.93086862301
+      },
+      "C7": {
+        "before": null,
+        "after": 25.658383826268494,
+        "python": 25.658383826268494
+      },
+      "D7": {
+        "before": null,
+        "after": 0.4800682879391172,
+        "python": 0.48006828793911627
+      },
+      "E7": {
+        "before": null,
+        "after": 0.324550082248942,
+        "python": 0.32455008224894266
+      },
+      "F7": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G7": {
+        "before": null,
+        "after": 202416.7975322999,
+        "python": 202416.7975323
+      },
+      "H7": {
+        "before": null,
+        "after": 97173.88544145,
+        "python": 97173.88544144991
+      },
+      "I7": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B8": {
+        "before": null,
+        "after": 58215.21074314954,
+        "python": 58215.21074314949
+      },
+      "C8": {
+        "before": null,
+        "after": 25.328416735340276,
+        "python": 25.328416735340276
+      },
+      "D8": {
+        "before": null,
+        "after": 0.4990326244267067,
+        "python": 0.49903262442670443
+      },
+      "E8": {
+        "before": null,
+        "after": 0.3414410974526949,
+        "python": 0.34144109745269113
+      },
+      "F8": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G8": {
+        "before": null,
+        "after": 199856.01253229973,
+        "python": 199856.0125323
+      },
+      "H8": {
+        "before": null,
+        "after": 99734.67044145004,
+        "python": 99734.67044145
+      },
+      "I8": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B9": {
+        "before": null,
+        "after": 67062.9400420681,
+        "python": 67062.9400420681
+      },
+      "C9": {
+        "before": null,
+        "after": 24.65801162924855,
+        "python": 24.65801162924855
+      },
+      "D9": {
+        "before": null,
+        "after": 0.5566387421918508,
+        "python": 0.5566387421918515
+      },
+      "E9": {
+        "before": null,
+        "after": 0.3760116584116322,
+        "python": 0.37601165841162887
+      },
+      "F9": {
+        "before": null,
+        "after": 308578.4034629626,
+        "python": 308578.40346296254
+      },
+      "G9": {
+        "before": null,
+        "after": 198233.79381426913,
+        "python": 198233.793814269
+      },
+      "H9": {
+        "before": null,
+        "after": 110344.60964869351,
+        "python": 110344.60964869353
+      },
+      "I9": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B10": {
+        "before": null,
+        "after": 67101.8318620385,
+        "python": 67101.83186203845
+      },
+      "C10": {
+        "before": null,
+        "after": 24.65522646804498,
+        "python": 24.65522646804498
+      },
+      "D10": {
+        "before": null,
+        "after": 0.5570059843730771,
+        "python": 0.5570059843730761
+      },
+      "E10": {
+        "before": null,
+        "after": 0.3761622257705408,
+        "python": 0.37616222577053837
+      },
+      "F10": {
+        "before": null,
+        "after": 308578.4034629626,
+        "python": 308578.40346296254
+      },
+      "G10": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H10": {
+        "before": null,
+        "after": 110391.36593066255,
+        "python": 110391.36593066252
+      },
+      "I10": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B11": {
+        "before": null,
+        "after": 49135.05704632847,
+        "python": 49135.05704632843
+      },
+      "C11": {
+        "before": null,
+        "after": 26.393006931020956,
+        "python": 26.393006931020956
+      },
+      "D11": {
+        "before": null,
+        "after": 0.4556001264994419,
+        "python": 0.45560012649944076
+      },
+      "E11": {
+        "before": null,
+        "after": 0.2976041384936976,
+        "python": 0.2976041384937014
+      },
+      "F11": {
+        "before": null,
+        "after": 288407.7185850001,
+        "python": 288407.718585
+      },
+      "G11": {
+        "before": null,
+        "after": 198136.64023139988,
+        "python": 198136.6402314
+      },
+      "H11": {
+        "before": null,
+        "after": 90271.0783536,
+        "python": 90271.07835359989
+      },
+      "I11": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B12": {
+        "before": null,
+        "after": -84975.04639232214,
+        "python": -84975.04639232214
+      },
+      "C12": {
+        "before": null,
+        "after": "No crossing",
+        "python": "No crossing"
+      },
+      "D12": {
+        "before": null,
+        "after": -0.3698455134049225,
+        "python": -0.3698455134049225
+      },
+      "E12": {
+        "before": null,
+        "after": -0.30237482272080474,
+        "python": -0.30237482272080585
+      },
+      "F12": {
+        "before": null,
+        "after": 124390.90755000005,
+        "python": 124390.90754999999
+      },
+      "G12": {
+        "before": null,
+        "after": 197397.47981820008,
+        "python": 197397.4798182
+      },
+      "H12": {
+        "before": null,
+        "after": -73006.57226820003,
+        "python": -73006.57226819984
+      },
+      "I12": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B13": {
+        "before": null,
+        "after": 59629.69086862303,
+        "python": 59629.690868623016
+      },
+      "C13": {
+        "before": null,
+        "after": 25.208236605867818,
+        "python": 25.208236605867818
+      },
+      "D13": {
+        "before": null,
+        "after": 0.5116562955078416,
+        "python": 0.5116562955078408
+      },
+      "E13": {
+        "before": null,
+        "after": 0.34717099867922396,
+        "python": 0.3471709986789544
+      },
+      "F13": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G13": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H13": {
+        "before": null,
+        "after": 101403.64544144999,
+        "python": 101403.64544144989
+      },
+      "I13": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B14": {
+        "before": null,
+        "after": 34206.598572602335,
+        "python": 34206.598572602285
+      },
+      "C14": {
+        "before": null,
+        "after": 27.017471042391616,
+        "python": 27.017471042391616
+      },
+      "D14": {
+        "before": null,
+        "after": 0.3717825002392059,
+        "python": 0.37178250023920484
+      },
+      "E14": {
+        "before": null,
+        "after": 0.2647631559637893,
+        "python": 0.26476315596378575
+      },
+      "F14": {
+        "before": null,
+        "after": 248660.26686821255,
+        "python": 248660.26686821252
+      },
+      "G14": {
+        "before": null,
+        "after": 181267.9975322999,
+        "python": 181267.9975323
+      },
+      "H14": {
+        "before": null,
+        "after": 67392.26933591253,
+        "python": 67392.2693359125
+      },
+      "I14": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B15": {
+        "before": null,
+        "after": 76548.73086862302,
+        "python": 76548.73086862301
+      },
+      "C15": {
+        "before": null,
+        "after": 23.305218438819505,
+        "python": 23.305218438819505
+      },
+      "D15": {
+        "before": null,
+        "after": 0.6527500002881998,
+        "python": 0.6527500002881984
+      },
+      "E15": {
+        "before": null,
+        "after": 0.45099598107552596,
+        "python": 0.4509959810755817
+      },
+      "F15": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G15": {
+        "before": null,
+        "after": 181267.9975322999,
+        "python": 181267.9975323
+      },
+      "H15": {
+        "before": null,
+        "after": 118322.68544144997,
+        "python": 118322.68544144992
+      },
+      "I15": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B16": {
+        "before": null,
+        "after": 112912.22478722424,
+        "python": 112912.22478722416
+      },
+      "C16": {
+        "before": null,
+        "after": 20.507017668028542,
+        "python": 20.507017668028542
+      },
+      "D16": {
+        "before": null,
+        "after": 0.8890352123621371,
+        "python": 0.8890352123621359
+      },
+      "E16": {
+        "before": null,
+        "after": 0.6151800421390923,
+        "python": 0.6151800421390876
+      },
+      "F16": {
+        "before": null,
+        "after": 342421.6302128875,
+        "python": 342421.6302128875
+      },
+      "G16": {
+        "before": null,
+        "after": 181267.9975322999,
+        "python": 181267.9975323
+      },
+      "H16": {
+        "before": null,
+        "after": 161153.63268058756,
+        "python": 161153.63268058756
+      },
+      "I16": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B17": {
+        "before": null,
+        "after": 17287.558572602342,
+        "python": 17287.558572602295
+      },
+      "C17": {
+        "before": null,
+        "after": 29.27256303191079,
+        "python": 29.27256303191079
+      },
+      "D17": {
+        "before": null,
+        "after": 0.25467472527150864,
+        "python": 0.2546747252715079
+      },
+      "E17": {
+        "before": null,
+        "after": 0.1783084506303252,
+        "python": 0.1783084506303252
+      },
+      "F17": {
+        "before": null,
+        "after": 248660.26686821255,
+        "python": 248660.26686821252
+      },
+      "G17": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H17": {
+        "before": null,
+        "after": 50473.229335912474,
+        "python": 50473.22933591243
+      },
+      "I17": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B18": {
+        "before": null,
+        "after": 59629.69086862303,
+        "python": 59629.690868623016
+      },
+      "C18": {
+        "before": null,
+        "after": 25.208236605867818,
+        "python": 25.208236605867818
+      },
+      "D18": {
+        "before": null,
+        "after": 0.5116562955078416,
+        "python": 0.5116562955078408
+      },
+      "E18": {
+        "before": null,
+        "after": 0.34717099867922396,
+        "python": 0.3471709986789544
+      },
+      "F18": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G18": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H18": {
+        "before": null,
+        "after": 101403.64544144999,
+        "python": 101403.64544144989
+      },
+      "I18": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B19": {
+        "before": null,
+        "after": 95993.18478722425,
+        "python": 95993.18478722416
+      },
+      "C19": {
+        "before": null,
+        "after": 22.256987785549587,
+        "python": 22.256987785549587
+      },
+      "D19": {
+        "before": null,
+        "after": 0.7277700624445768,
+        "python": 0.727770062444576
+      },
+      "E19": {
+        "before": null,
+        "after": 0.49373898559139295,
+        "python": 0.49373898559139207
+      },
+      "F19": {
+        "before": null,
+        "after": 342421.6302128875,
+        "python": 342421.6302128875
+      },
+      "G19": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H19": {
+        "before": null,
+        "after": 144234.59268058755,
+        "python": 144234.5926805875
+      },
+      "I19": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B20": {
+        "before": null,
+        "after": 368.51857260233373,
+        "python": 368.5185726022859
+      },
+      "C20": {
+        "before": null,
+        "after": 31.52765502142996,
+        "python": 31.52765502142996
+      },
+      "D20": {
+        "before": null,
+        "after": 0.1559890344375519,
+        "python": 0.1559890344375513
+      },
+      "E20": {
+        "before": null,
+        "after": 0.10789126982732222,
+        "python": 0.10789126982732578
+      },
+      "F20": {
+        "before": null,
+        "after": 248660.26686821255,
+        "python": 248660.26686821252
+      },
+      "G20": {
+        "before": null,
+        "after": 215106.0775322999,
+        "python": 215106.0775323
+      },
+      "H20": {
+        "before": null,
+        "after": 33554.18933591245,
+        "python": 33554.18933591244
+      },
+      "I20": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B21": {
+        "before": null,
+        "after": 42710.65086862302,
+        "python": 42710.65086862301
+      },
+      "C21": {
+        "before": null,
+        "after": 27.00882548747052,
+        "python": 27.00882548747052
+      },
+      "D21": {
+        "before": null,
+        "after": 0.39275787281632757,
+        "python": 0.39275787281632674
+      },
+      "E21": {
+        "before": null,
+        "after": 0.26306121909432867,
+        "python": 0.26306121909433244
+      },
+      "F21": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G21": {
+        "before": null,
+        "after": 215106.0775322999,
+        "python": 215106.0775323
+      },
+      "H21": {
+        "before": null,
+        "after": 84484.60544145005,
+        "python": 84484.60544144992
+      },
+      "I21": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B22": {
+        "before": null,
+        "after": 79074.14478722424,
+        "python": 79074.14478722416
+      },
+      "C22": {
+        "before": null,
+        "after": 24.00595829731147,
+        "python": 24.00595829731147
+      },
+      "D22": {
+        "before": null,
+        "after": 0.5918733405450626,
+        "python": 0.5918733405450619
+      },
+      "E22": {
+        "before": null,
+        "after": 0.39585318159045446,
+        "python": 0.39585318159045757
+      },
+      "F22": {
+        "before": null,
+        "after": 342421.6302128875,
+        "python": 342421.6302128875
+      },
+      "G22": {
+        "before": null,
+        "after": 215106.0775322999,
+        "python": 215106.0775323
+      },
+      "H22": {
+        "before": null,
+        "after": 127315.5526805875,
+        "python": 127315.55268058743
+      },
+      "I22": {
+        "before": null,
+        "after": true,
+        "python": true
+      }
+    },
+    "Plan flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -1956.6728974833168,
+        "python": -1956.6728974834182
+      },
+      "H28": {
+        "before": null,
+        "after": 7439.719678783349,
+        "python": 7439.719678783247
+      }
+    },
+    "Plan cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Low flows": {
+      "G8": {
+        "before": null,
+        "after": 2429.816483210416,
+        "python": 2429.816483210416
+      },
+      "H27": {
+        "before": null,
+        "after": -70691.75972393336,
+        "python": -70691.75972393336
+      },
+      "H28": {
+        "before": null,
+        "after": -64050.58063774794,
+        "python": -64050.58063774794
+      }
+    },
+    "Low cases": {
+      "G8": {
+        "before": null,
+        "after": 0.43,
+        "python": 0.43
+      },
+      "H27": {
+        "before": null,
+        "after": 759.51,
+        "python": 759.51
+      },
+      "H28": {
+        "before": null,
+        "after": 759.51,
+        "python": 759.51
+      }
+    },
+    "Stress flows": {
+      "G8": {
+        "before": null,
+        "after": 571.9894015166669,
+        "python": 571.9894015166669
+      },
+      "H27": {
+        "before": null,
+        "after": -138954.7225381334,
+        "python": -138954.72253813362
+      },
+      "H28": {
+        "before": null,
+        "after": -134937.24489151675,
+        "python": -134937.24489151695
+      }
+    },
+    "Stress cases": {
+      "G8": {
+        "before": null,
+        "after": 0.34,
+        "python": 0.34
+      },
+      "H27": {
+        "before": null,
+        "after": 680.94,
+        "python": 680.94
+      },
+      "H28": {
+        "before": null,
+        "after": 680.94,
+        "python": 680.94
+      }
+    },
+    "M25 Program ramp flows": {
+      "G8": {
+        "before": null,
+        "after": 837.0630448666668,
+        "python": 837.0630448666668
+      },
+      "H27": {
+        "before": null,
+        "after": -97201.96909353333,
+        "python": -97201.9690935333
+      },
+      "H28": {
+        "before": null,
+        "after": -87805.57651726667,
+        "python": -87805.57651726664
+      }
+    },
+    "M25 Program ramp cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "M25 Field ramp flows": {
+      "G8": {
+        "before": null,
+        "after": 837.0630448666668,
+        "python": 837.0630448666668
+      },
+      "H27": {
+        "before": null,
+        "after": -100088.19019038333,
+        "python": -100088.1901903833
+      },
+      "H28": {
+        "before": null,
+        "after": -93578.01871096667,
+        "python": -93578.01871096664
+      }
+    },
+    "M25 Field ramp cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Build lever flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -6186.4328974833115,
+        "python": -6186.432897483399
+      },
+      "H28": {
+        "before": null,
+        "after": 3209.9596787833543,
+        "python": 3209.9596787832675
+      }
+    },
+    "Build lever cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Run lever flows": {
+      "G8": {
+        "before": null,
+        "after": 4497.343740816667,
+        "python": 4497.343740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -3069.32289748328,
+        "python": -3069.3228974833246
+      },
+      "H28": {
+        "before": null,
+        "after": 6276.494678783387,
+        "python": 6276.494678783341
+      }
+    },
+    "Run lever cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Adoption lever flows": {
+      "G8": {
+        "before": null,
+        "after": 4734.931303041167,
+        "python": 4734.931303041167
+      },
+      "H27": {
+        "before": null,
+        "after": 3327.156759592166,
+        "python": 3327.156759592168
+      },
+      "H28": {
+        "before": null,
+        "after": 13056.016113146834,
+        "python": 13056.016113146838
+      }
+    },
+    "Adoption lever cases": {
+      "G8": {
+        "before": null,
+        "after": 0.5562,
+        "python": 0.5562
+      },
+      "H27": {
+        "before": null,
+        "after": 863.2224,
+        "python": 863.2224
+      },
+      "H28": {
+        "before": null,
+        "after": 863.2224,
+        "python": 863.2224
+      }
+    },
+    "Effectiveness lever flows": {
+      "G8": {
+        "before": null,
+        "after": 4735.906083204169,
+        "python": 4735.906083204169
+      },
+      "H27": {
+        "before": null,
+        "after": 3354.8506739292243,
+        "python": 3354.8506739291956
+      },
+      "H28": {
+        "before": null,
+        "after": 13085.442969995893,
+        "python": 13085.442969995864
+      }
+    },
+    "Effectiveness lever cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Field delay M9 flows": {
+      "G8": {
+        "before": null,
+        "after": 837.0630448666668,
+        "python": 837.0630448666668
+      },
+      "H27": {
+        "before": null,
+        "after": -13089.239985333308,
+        "python": -13089.23998533341
+      },
+      "H28": {
+        "before": null,
+        "after": -3692.8474090666423,
+        "python": -3692.8474090667437
+      }
+    },
+    "Field delay M9 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Field no permit flows": {
+      "G8": {
+        "before": null,
+        "after": 837.0630448666668,
+        "python": 837.0630448666668
+      },
+      "H27": {
+        "before": null,
+        "after": -103799.04588633333,
+        "python": -103799.0458863333
+      },
+      "H28": {
+        "before": null,
+        "after": -100999.73010286667,
+        "python": -100999.73010286663
+      }
+    },
+    "Field no permit cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Universe only flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -1956.6728974833168,
+        "python": -1956.6728974834182
+      },
+      "H28": {
+        "before": null,
+        "after": 7439.719678783349,
+        "python": 7439.719678783247
+      }
+    },
+    "Universe only cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 11 flows": {
+      "G8": {
+        "before": null,
+        "after": 3482.657133954168,
+        "python": 3482.657133954168
+      },
+      "H27": {
+        "before": null,
+        "after": -15136.266468820828,
+        "python": -15136.266468820868
+      },
+      "H28": {
+        "before": null,
+        "after": -7633.67230475416,
+        "python": -7633.6723047542
+      }
+    },
+    "Grid 11 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 12 flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": 14962.36710251667,
+        "python": 14962.367102516626
+      },
+      "H28": {
+        "before": null,
+        "after": 24358.759678783335,
+        "python": 24358.75967878329
+      }
+    },
+    "Grid 12 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 13 flows": {
+      "G8": {
+        "before": null,
+        "after": 5613.180347679167,
+        "python": 5613.180347679167
+      },
+      "H27": {
+        "before": null,
+        "after": 45061.000673854185,
+        "python": 45061.000673854156
+      },
+      "H28": {
+        "before": null,
+        "after": 56351.19166232085,
+        "python": 56351.19166232082
+      }
+    },
+    "Grid 13 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 21 flows": {
+      "G8": {
+        "before": null,
+        "after": 3482.657133954168,
+        "python": 3482.657133954168
+      },
+      "H27": {
+        "before": null,
+        "after": -32055.30646882088,
+        "python": -32055.306468820916
+      },
+      "H28": {
+        "before": null,
+        "after": -24552.71230475421,
+        "python": -24552.712304754248
+      }
+    },
+    "Grid 21 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 22 flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -1956.6728974833168,
+        "python": -1956.6728974834182
+      },
+      "H28": {
+        "before": null,
+        "after": 7439.719678783349,
+        "python": 7439.719678783247
+      }
+    },
+    "Grid 22 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 23 flows": {
+      "G8": {
+        "before": null,
+        "after": 5613.180347679167,
+        "python": 5613.180347679167
+      },
+      "H27": {
+        "before": null,
+        "after": 28141.960673854166,
+        "python": 28141.9606738541
+      },
+      "H28": {
+        "before": null,
+        "after": 39432.15166232083,
+        "python": 39432.151662320764
+      }
+    },
+    "Grid 23 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 31 flows": {
+      "G8": {
+        "before": null,
+        "after": 3482.657133954168,
+        "python": 3482.657133954168
+      },
+      "H27": {
+        "before": null,
+        "after": -48974.346468820906,
+        "python": -48974.34646882092
+      },
+      "H28": {
+        "before": null,
+        "after": -41471.752304754235,
+        "python": -41471.75230475425
+      }
+    },
+    "Grid 31 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 32 flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -18875.71289748326,
+        "python": -18875.71289748339
+      },
+      "H28": {
+        "before": null,
+        "after": -9479.320321216594,
+        "python": -9479.320321216725
+      }
+    },
+    "Grid 32 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Grid 33 flows": {
+      "G8": {
+        "before": null,
+        "after": 5613.180347679167,
+        "python": 5613.180347679167
+      },
+      "H27": {
+        "before": null,
+        "after": 11222.920673854122,
+        "python": 11222.920673854042
+      },
+      "H28": {
+        "before": null,
+        "after": 22513.111662320785,
+        "python": 22513.111662320705
+      }
+    },
+    "Grid 33 cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "One lever": {
+      "C2": {
+        "before": null,
+        "after": -4229.760000000009,
+        "python": -4229.760000000009
+      },
+      "C3": {
+        "before": null,
+        "after": -1414.480125473492,
+        "python": -1414.4801254735285
+      },
+      "C4": {
+        "before": null,
+        "after": 7433.249173445074,
+        "python": 7433.249173445089
+      },
+      "C5": {
+        "before": null,
+        "after": 7472.140993415465,
+        "python": 7472.140993415436
+      }
+    },
+    "NPV grid": {
+      "B2": {
+        "before": null,
+        "after": 34206.598572602335,
+        "python": 34206.598572602285
+      },
+      "C2": {
+        "before": null,
+        "after": 76548.73086862302,
+        "python": 76548.73086862301
+      },
+      "D2": {
+        "before": null,
+        "after": 112912.22478722424,
+        "python": 112912.22478722416
+      },
+      "B3": {
+        "before": null,
+        "after": 17287.558572602342,
+        "python": 17287.558572602295
+      },
+      "C3": {
+        "before": null,
+        "after": 59629.69086862303,
+        "python": 59629.690868623016
+      },
+      "D3": {
+        "before": null,
+        "after": 95993.18478722425,
+        "python": 95993.18478722416
+      },
+      "B4": {
+        "before": null,
+        "after": 368.51857260233373,
+        "python": 368.5185726022859
+      },
+      "C4": {
+        "before": null,
+        "after": 42710.65086862302,
+        "python": 42710.65086862301
+      },
+      "D4": {
+        "before": null,
+        "after": 79074.14478722424,
+        "python": 79074.14478722416
+      }
+    }
+  },
+  "visuals": {
+    "scenario-cash.png": {
+      "sha256": "400463012bf8ddc10973a0d0f5368e1d2840dbf57841ee98b4741083c680672b",
+      "width": 1363,
+      "height": 739
+    }
+  },
+  "tolerances": {
+    "money_usd": 0.01,
+    "fraction_and_months": 1e-06
+  }
+}

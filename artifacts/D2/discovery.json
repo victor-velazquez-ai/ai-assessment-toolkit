@@ -1,0 +1,60 @@
+{
+  "reconciliation": [
+    {
+      "stage": "branch_order_pairs",
+      "reason": "Branch-order pairs by lookup date",
+      "count": 16764,
+      "removed": 0
+    },
+    {
+      "stage": "distinct_order_keys",
+      "reason": "Remove transfers counted across branches",
+      "count": 14882,
+      "removed": 1882
+    },
+    {
+      "stage": "closed_in_window",
+      "reason": "Exclude open orders and closures outside the window",
+      "count": 14098,
+      "removed": 784
+    },
+    {
+      "stage": "closed_eligible",
+      "reason": "Exclude other event classes and training orders",
+      "count": 14004,
+      "removed": 94
+    }
+  ],
+  "unit": "distinct closed order",
+  "window": {
+    "start": "2025-11-01T00:00:00Z",
+    "end_exclusive": "2026-11-01T00:00:00Z",
+    "observation_cutoff": "2026-11-01T00:00:00Z"
+  },
+  "closed_orders": 31836,
+  "qualifying_events": 14006,
+  "interventions": 14005,
+  "eligible_orders": 14004,
+  "conditionally_covered_orders": 9756,
+  "live_permission_orders": 0,
+  "eligible_unlinked_orders": 115,
+  "interview_estimate": 16764,
+  "difference_orders": -2760,
+  "difference_fraction": -0.164638511095204,
+  "portal": [
+    {
+      "cohort": "single_site_accounts",
+      "valid_requests": 1717,
+      "resolved_without_ticket": 625,
+      "rate": 0.36400698893418754
+    },
+    {
+      "cohort": "multi_site_accounts",
+      "valid_requests": 1931,
+      "resolved_without_ticket": 914,
+      "rate": 0.4733298808907302
+    }
+  ],
+  "difference_points": 10.932289195654265,
+  "database_sha256": "69b42ba9d7bfe9800ff9828594a38a53f7598b38c64500a7e84fc43dc471ff4c"
+}

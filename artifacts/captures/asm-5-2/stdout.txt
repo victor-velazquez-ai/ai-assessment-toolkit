@@ -1,0 +1,4 @@
+control didáctico · boundary · 105/120 · 0 escapes · 54.00% · acepta
+control didáctico · first_output · 104/120 · 0 escapes · 54.00% · detiene
+control didáctico · escape · 105/120 · 1 escapes · 54.00% · detiene
+control didáctico · time · 105/120 · 0 escapes · 42.50% · detiene

@@ -1,0 +1,1 @@
+uv run --offline --locked --no-python-downloads python -m assessment_toolkit lesson asm-2-3

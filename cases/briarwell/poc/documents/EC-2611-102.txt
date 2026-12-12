@@ -1,0 +1,7 @@
+HEAT-CYCLE CERTIFICATE EC-2611-102                         Page 1 of 1
+Order WO-881102 / Branch 18 / Inspected 2026-11-07
+Serial         BRQ-422996
+Equipment      Hinge assembly
+Final reading  200 Fahrenheit
+Valid through  2028-01-06
+Service remarks: Latch returned evenly after the second cycle.

@@ -1,0 +1,10 @@
+{
+  "id": "OPS-ROLLUP-261101",
+  "owner": "Mateo Darvick",
+  "basis": "Distinct branch and order pairs by reported lookup date. Includes open work.",
+  "transfer_orders": 1882,
+  "open_at_cutoff": 500,
+  "closed_after_cutoff": 284,
+  "incorrect_event_class": 47,
+  "training_orders": 47
+}

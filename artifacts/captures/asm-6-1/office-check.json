@@ -1,0 +1,494 @@
+{
+  "passed": true,
+  "cells_checked": 20794,
+  "original": "736c2a448c0660fa483fe711498be6749af76a70a8808cfa33e9e6692fa5ca75",
+  "recalculated": "45a3070b1fe835262d7ad39c466f7cfad2b198037572782c0d45ba1d04e054f0",
+  "key_values_before_and_after": {
+    "Today and POC": {
+      "B7": {
+        "before": null,
+        "after": 246295.34999999998,
+        "python": 246295.34999999998
+      },
+      "B8": {
+        "before": null,
+        "after": 171583.65000000002,
+        "python": 171583.65000000002
+      },
+      "B10": {
+        "before": null,
+        "after": 120047.4,
+        "python": 120047.4
+      },
+      "B11": {
+        "before": null,
+        "after": null,
+        "python": null
+      },
+      "B14": {
+        "before": null,
+        "after": null,
+        "python": null
+      },
+      "B15": {
+        "before": 0,
+        "after": 0,
+        "python": 0
+      },
+      "B16": {
+        "before": null,
+        "after": 26287,
+        "python": 26287
+      },
+      "B17": {
+        "before": null,
+        "after": 3.9948,
+        "python": 3.9948
+      },
+      "B18": {
+        "before": null,
+        "after": 26291.65,
+        "python": 26291.65
+      },
+      "B19": {
+        "before": 0,
+        "after": 0,
+        "python": 0
+      },
+      "B22": {
+        "before": null,
+        "after": 939.25,
+        "python": 939.25
+      },
+      "B23": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      }
+    },
+    "Document mix": {
+      "D4": {
+        "before": null,
+        "after": 7.865120274914089,
+        "python": 7.865120274914089
+      }
+    },
+    "Build": {
+      "E5": {
+        "before": null,
+        "after": 140992,
+        "python": 140992
+      },
+      "E2": {
+        "before": null,
+        "after": 26287,
+        "python": 26287
+      },
+      "E3": {
+        "before": null,
+        "after": 47220,
+        "python": 47220
+      },
+      "E4": {
+        "before": null,
+        "after": 67485,
+        "python": 67485
+      }
+    },
+    "Portal cohort": {
+      "D2": {
+        "before": null,
+        "after": 0.36400698893418754,
+        "python": 0.36400698893418754
+      },
+      "D3": {
+        "before": null,
+        "after": 0.4733298808907302,
+        "python": 0.4733298808907302
+      }
+    },
+    "Metrics": {
+      "B2": {
+        "before": null,
+        "after": 59629.69086862303,
+        "python": 59629.690868623016
+      },
+      "C2": {
+        "before": null,
+        "after": 25.208236605867818,
+        "python": 25.208236605867818
+      },
+      "D2": {
+        "before": null,
+        "after": 0.5116562955078416,
+        "python": 0.5116562955078408
+      },
+      "E2": {
+        "before": null,
+        "after": 0.34717099867922396,
+        "python": 0.3471709986789544
+      },
+      "F2": {
+        "before": null,
+        "after": 299590.68297375005,
+        "python": 299590.68297375
+      },
+      "G2": {
+        "before": null,
+        "after": 198187.0375322999,
+        "python": 198187.0375323
+      },
+      "H2": {
+        "before": null,
+        "after": 101403.64544144999,
+        "python": 101403.64544144989
+      },
+      "I2": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "B3": {
+        "before": null,
+        "after": -26093.448605121754,
+        "python": -26093.44860512175
+      },
+      "C3": {
+        "before": null,
+        "after": 35.644459185114,
+        "python": 35.644459185114
+      },
+      "D3": {
+        "before": null,
+        "after": 0.010987026532798105,
+        "python": 0.010987026532796878
+      },
+      "E3": {
+        "before": null,
+        "after": 0.00762684779255185,
+        "python": 0.007626847792549185
+      },
+      "F3": {
+        "before": null,
+        "after": 217270.15005945635,
+        "python": 217270.15005945624
+      },
+      "G3": {
+        "before": null,
+        "after": 214908.93983534985,
+        "python": 214908.93983535
+      },
+      "H3": {
+        "before": null,
+        "after": 2361.2102241062294,
+        "python": 2361.2102241062294
+      },
+      "I3": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B4": {
+        "before": null,
+        "after": -110813.13380966839,
+        "python": -110813.13380966839
+      },
+      "C4": {
+        "before": null,
+        "after": "No crossing",
+        "python": "No crossing"
+      },
+      "D4": {
+        "before": null,
+        "after": -0.3802221606062138,
+        "python": -0.3802221606062134
+      },
+      "E4": {
+        "before": null,
+        "after": -0.29425480058126996,
+        "python": -0.29425480058126985
+      },
+      "F4": {
+        "before": null,
+        "after": 154466.74081975003,
+        "python": 154466.74081975003
+      },
+      "G4": {
+        "before": null,
+        "after": 249229.20924510018,
+        "python": 249229.2092451
+      },
+      "H4": {
+        "before": null,
+        "after": -94762.46842535009,
+        "python": -94762.4684253503
+      },
+      "I4": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B5": {
+        "before": null,
+        "after": -23739.025879283567,
+        "python": -23739.025879283556
+      },
+      "C5": {
+        "before": null,
+        "after": 35.34460494328912,
+        "python": 35.34460494328912
+      },
+      "D5": {
+        "before": null,
+        "after": 0.031141171877027845,
+        "python": 0.03114117187702664
+      },
+      "E5": {
+        "before": null,
+        "after": 0.019099273276415918,
+        "python": 0.019099273276415252
+      },
+      "F5": {
+        "before": null,
+        "after": 203914.20987000005,
+        "python": 203914.20987
+      },
+      "G5": {
+        "before": null,
+        "after": 197755.86062459982,
+        "python": 197755.8606246
+      },
+      "H5": {
+        "before": null,
+        "after": 6158.349245399968,
+        "python": 6158.349245399997
+      },
+      "I5": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "B6": {
+        "before": null,
+        "after": -50529.78485373789,
+        "python": -50529.78485373792
+      },
+      "C6": {
+        "before": null,
+        "after": "No crossing",
+        "python": "No crossing"
+      },
+      "D6": {
+        "before": null,
+        "after": -0.14411152875248828,
+        "python": -0.14411152875248795
+      },
+      "E6": {
+        "before": null,
+        "after": -0.09752397074125407,
+        "python": -0.09752397074125274
+      },
+      "F6": {
+        "before": null,
+        "after": 169122.7651050001,
+        "python": 169122.76510500003
+      },
+      "G6": {
+        "before": null,
+        "after": 197599.06902180015,
+        "python": 197599.0690218
+      },
+      "H6": {
+        "before": null,
+        "after": -28476.30391680001,
+        "python": -28476.30391679998
+      },
+      "I6": {
+        "before": null,
+        "after": false,
+        "python": false
+      }
+    },
+    "Plan flows": {
+      "G8": {
+        "before": null,
+        "after": 4547.918740816667,
+        "python": 4547.918740816667
+      },
+      "H27": {
+        "before": null,
+        "after": -1956.6728974833168,
+        "python": -1956.6728974834182
+      },
+      "H28": {
+        "before": null,
+        "after": 7439.719678783349,
+        "python": 7439.719678783247
+      }
+    },
+    "Plan cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "Low flows": {
+      "G8": {
+        "before": null,
+        "after": 2429.816483210416,
+        "python": 2429.816483210416
+      },
+      "H27": {
+        "before": null,
+        "after": -70691.75972393336,
+        "python": -70691.75972393336
+      },
+      "H28": {
+        "before": null,
+        "after": -64050.58063774794,
+        "python": -64050.58063774794
+      }
+    },
+    "Low cases": {
+      "G8": {
+        "before": null,
+        "after": 0.43,
+        "python": 0.43
+      },
+      "H27": {
+        "before": null,
+        "after": 759.51,
+        "python": 759.51
+      },
+      "H28": {
+        "before": null,
+        "after": 759.51,
+        "python": 759.51
+      }
+    },
+    "Stress flows": {
+      "G8": {
+        "before": null,
+        "after": 571.9894015166669,
+        "python": 571.9894015166669
+      },
+      "H27": {
+        "before": null,
+        "after": -138954.7225381334,
+        "python": -138954.72253813362
+      },
+      "H28": {
+        "before": null,
+        "after": -134937.24489151675,
+        "python": -134937.24489151695
+      }
+    },
+    "Stress cases": {
+      "G8": {
+        "before": null,
+        "after": 0.34,
+        "python": 0.34
+      },
+      "H27": {
+        "before": null,
+        "after": 680.94,
+        "python": 680.94
+      },
+      "H28": {
+        "before": null,
+        "after": 680.94,
+        "python": 680.94
+      }
+    },
+    "M25 Program ramp flows": {
+      "G8": {
+        "before": null,
+        "after": 837.0630448666668,
+        "python": 837.0630448666668
+      },
+      "H27": {
+        "before": null,
+        "after": -97201.96909353333,
+        "python": -97201.9690935333
+      },
+      "H28": {
+        "before": null,
+        "after": -87805.57651726667,
+        "python": -87805.57651726664
+      }
+    },
+    "M25 Program ramp cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    },
+    "M25 Field ramp flows": {
+      "G8": {
+        "before": null,
+        "after": 837.0630448666668,
+        "python": 837.0630448666668
+      },
+      "H27": {
+        "before": null,
+        "after": -100088.19019038333,
+        "python": -100088.1901903833
+      },
+      "H28": {
+        "before": null,
+        "after": -93578.01871096667,
+        "python": -93578.01871096664
+      }
+    },
+    "M25 Field ramp cases": {
+      "G8": {
+        "before": null,
+        "after": 0.54,
+        "python": 0.54
+      },
+      "H27": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      },
+      "H28": {
+        "before": null,
+        "after": 838.0799999999999,
+        "python": 838.0799999999999
+      }
+    }
+  },
+  "visuals": {
+    "plan-cash.png": {
+      "sha256": "1e33b0346e4711fc6ee2492983d0cfe7ba57fe457fb914b677d7224d5c633f4e",
+      "width": 1363,
+      "height": 739
+    }
+  },
+  "tolerances": {
+    "money_usd": 0.01,
+    "fraction_and_months": 1e-06
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "priorities": [
+    {
+      "case_id": "document_capture",
+      "value": 3,
+      "evidence": 3,
+      "feasibility": 2,
+      "decision": "First reversible investment",
+      "person": "Nora Vennick",
+      "reason": "Review process and planned sample documented; integration remains conditional.",
+      "queue": "document_poc",
+      "source": "ELT-261130 / AUTH-EAST-27",
+      "score": 17,
+      "rank": 1
+    },
+    {
+      "case_id": "field_diagnosis",
+      "value": 4,
+      "evidence": 2,
+      "feasibility": 1,
+      "decision": "Investigate strategically; no spend",
+      "person": "Nora Vennick",
+      "reason": "Order burden warrants attention. Bring rights and timed field evidence.",
+      "queue": "conditional_field",
+      "source": "OPS-CLOSE-261101 / IT-RIGHTS-27",
+      "score": 17,
+      "rank": 2
+    },
+    {
+      "case_id": "warranty_batches",
+      "value": 2,
+      "evidence": 3,
+      "feasibility": 4,
+      "decision": "Deliver to existing rules owner",
+      "person": "Imani Celwick",
+      "reason": "Item-level trace and owner confirmed.",
+      "queue": "existing_rules",
+      "source": "WR-2611",
+      "score": 16,
+      "rank": 3
+    },
+    {
+      "case_id": "order_status",
+      "value": 2,
+      "evidence": 2,
+      "feasibility": 3,
+      "decision": "Await marginal contract and comparable measurement",
+      "person": "Celia Orwick",
+      "reason": "Shared invoice cannot establish avoidable portal spend.",
+      "queue": "measure_marginal",
+      "source": "AP-2611-1842",
+      "score": 13,
+      "rank": 4
+    }
+  ],
+  "pending": [
+    {
+      "case_id": "compliance_review",
+      "universe": 13,
+      "period": "quarter",
+      "authorized": 0,
+      "conditional_monthly": 0,
+      "condition": "Sources, control owner and 6.35 active hours per review",
+      "owner": "Elisa Ternlow"
+    },
+    {
+      "case_id": "dispatch_support",
+      "universe": 1163,
+      "period": "month",
+      "authorized": 0,
+      "conditional_monthly": 0,
+      "condition": "Separate 187 exceptions from configuration errors",
+      "owner": "Mateo Darvick"
+    },
+    {
+      "case_id": "recertification_notice",
+      "universe": 2927,
+      "period": "year",
+      "authorized": 0,
+      "conditional_monthly": 0,
+      "condition": "Check delivery cohorts for 248 late notices",
+      "owner": "Elisa Ternlow"
+    },
+    {
+      "case_id": "parts_catalog",
+      "universe": 4263,
+      "period": "inventory",
+      "authorized": 0,
+      "conditional_monthly": 0,
+      "condition": "Map the 793 references without a shared key",
+      "owner": "Imani Celwick"
+    },
+    {
+      "case_id": "escalation_summary",
+      "universe": 827,
+      "period": "month",
+      "authorized": 0,
+      "conditional_monthly": 0,
+      "condition": "Authorize text and verify assumed 4.25 active minutes",
+      "owner": "Elisa Ternlow"
+    }
+  ],
+  "votes": [
+    {
+      "case_id": "field_diagnosis",
+      "person": "Mateo Darvick",
+      "value": 4,
+      "evidence": 2,
+      "feasibility": 2,
+      "reason": "Counted orders and time burden; identified a read path.",
+      "source": "OPS-CLOSE-261101 / S2-0202"
+    },
+    {
+      "case_id": "field_diagnosis",
+      "person": "Imani Celwick",
+      "value": 3,
+      "evidence": 2,
+      "feasibility": 1,
+      "reason": "Asset links and rights remain incomplete.",
+      "source": "IT-RIGHTS-27"
+    }
+  ],
+  "routes": [
+    {
+      "case_id": "field_diagnosis",
+      "variable_input": true,
+      "step_selection": false,
+      "permission": "pending",
+      "annual_cash_usd": 0,
+      "route": "Assistive AI"
+    },
+    {
+      "case_id": "document_capture",
+      "variable_input": true,
+      "step_selection": false,
+      "route": "Assistive AI"
+    },
+    {
+      "case_id": "warranty_batches",
+      "variable_input": false,
+      "step_selection": false,
+      "route": "Rules"
+    },
+    {
+      "case_id": "order_status",
+      "variable_input": false,
+      "step_selection": false,
+      "route": "Rules"
+    },
+    {
+      "case_id": "recertification_notice",
+      "variable_input": false,
+      "step_selection": false,
+      "route": "Rules"
+    }
+  ],
+  "routing_control": [
+    {
+      "variable_input": true,
+      "step_selection": false,
+      "permission": "pending",
+      "annual_cash_usd": 0,
+      "route": "Assistive AI",
+      "score": 17,
+      "rank": 2,
+      "eligible_orders": 14004
+    },
+    {
+      "variable_input": true,
+      "step_selection": true,
+      "permission": "pending",
+      "annual_cash_usd": 0,
+      "route": "Agent",
+      "score": 17,
+      "rank": 2,
+      "eligible_orders": 14004
+    }
+  ],
+  "warranty": {
+    "invalid_items": 223,
+    "unique_items": 2843,
+    "affected_batches": 177,
+    "received_batches": 731,
+    "invalid_item_rate": 0.0784382694336968,
+    "affected_batch_rate": 0.2421340629274966
+  },
+  "trace": [
+    {
+      "attempt_id": "WB-RAVEN-01-A",
+      "item_id": "WB-RAVEN-01",
+      "stamp": "2026-11-01T02:10:00+00:00",
+      "reason": "serial mismatch",
+      "outcome": "isolated_for_existing_approval"
+    },
+    {
+      "attempt_id": "WB-RAVEN-02-A",
+      "item_id": "WB-RAVEN-02",
+      "stamp": "2026-11-01T02:10:00+00:00",
+      "reason": "receipt missing",
+      "outcome": "isolated_for_existing_approval"
+    },
+    {
+      "attempt_id": "WB-RAVEN-03-A",
+      "item_id": "WB-RAVEN-03",
+      "stamp": "2026-11-01T02:10:00+00:00",
+      "reason": "",
+      "outcome": "released_to_existing_workflow"
+    },
+    {
+      "attempt_id": "WB-RAVEN-01-B",
+      "item_id": "WB-RAVEN-01",
+      "stamp": "2026-12-01T00:35:00+00:00",
+      "reason": "",
+      "outcome": "released_to_existing_workflow"
+    },
+    {
+      "attempt_id": "WB-RAVEN-01-B",
+      "item_id": "WB-RAVEN-01",
+      "stamp": "2026-12-01T00:35:00+00:00",
+      "reason": "",
+      "outcome": "duplicate_attempt_ignored"
+    }
+  ],
+  "date": "2026-11-25",
+  "discovery_sha256": "ac1b64a58d482e24280055b6bc769ee7ba72250bd160d621676d33c61d673cbb",
+  "reviewed_catalog": {
+    "version": "ad79531f93f2-a09883e8b9ba",
+    "sha256": "95cd928d15b14595038993e61d7e70434938a1dfc84257f6a314f77ef98a6c96",
+    "evidence": [
+      {
+        "candidate_id": "intake",
+        "quote": "We take in about 1,463 document packets a month.",
+        "start": 665,
+        "end": 713,
+        "value": 1463,
+        "unit": "document packets per month",
+        "kind": "approximate monthly intake",
+        "open_issue": "Stated as 'about'. Elisa says it is the intake list, not a count of second passes. Whether duplicate sends are fully excluded is not confirmed.",
+        "offsets_as_proposed_match": false,
+        "source": "transcripts/02-02.txt",
+        "verification": "comprobación automática",
+        "proposed_value": 1463,
+        "proposed_open_issue": "Stated as 'about'. Elisa says it is the intake list, not a count of second passes. Whether duplicate sends are fully excluded is not confirmed.",
+        "review": {
+          "candidate_id": "intake",
+          "disposition": "accept",
+          "corrected_value": null,
+          "reason": "The span supports 1,463 packets per month as Elisa's reading of the intake list. It is an intake count, not a count of second passes; the open issue on duplicate sends stays open.",
+          "author": "equipo del curso (lead)",
+          "date": "2026-12-12"
+        },
+        "review_label": "revisión del equipo del curso"
+      },
+      {
+        "candidate_id": "document_scope",
+        "quote": "it's closer to 873 packets a month",
+        "start": 847,
+        "end": 881,
+        "value": 873,
+        "unit": "packets per month",
+        "kind": "approximate monthly in-scope intake (certificate family, East intake queue)",
+        "open_issue": "Elisa still needs to pull the clean and handwritten/stamped groups before promising a time. The 120-certificate evaluation sample is a separate figure and was not used.",
+        "offsets_as_proposed_match": false,
+        "source": "transcripts/02-02.txt",
+        "verification": "comprobación automática",
+        "proposed_value": 873,
+        "proposed_open_issue": "Elisa still needs to pull the clean and handwritten/stamped groups before promising a time. The 120-certificate evaluation sample is a separate figure and was not used.",
+        "review": {
+          "candidate_id": "document_scope",
+          "disposition": "accept",
+          "corrected_value": null,
+          "reason": "The span supports 873 packets per month, and the proposal keeps the scope from the preceding sentence: certificate family, East intake queue. The 120-certificate sample is correctly left out.",
+          "author": "equipo del curso (lead)",
+          "date": "2026-12-12"
+        },
+        "review_label": "revisión del equipo del curso"
+      },
+      {
+        "candidate_id": "field_estimate",
+        "quote": "an estimate of 16,764 distinct orders a year",
+        "start": 1336,
+        "end": 1380,
+        "value": 16764,
+        "unit": "distinct orders per year",
+        "kind": "estimate of orders with at least one procedure lookup intervention",
+        "open_issue": "Taken from branch rollups. Mateo does not know whether the same order is counted in two branches. Imani proposed to check closed orders against the event key.",
+        "offsets_as_proposed_match": false,
+        "source": "transcripts/02-02.txt",
+        "verification": "comprobación automática",
+        "proposed_value": 16764,
+        "proposed_open_issue": "Taken from branch rollups. Mateo does not know whether the same order is counted in two branches. Imani proposed to check closed orders against the event key.",
+        "review": {
+          "candidate_id": "field_estimate",
+          "disposition": "accept",
+          "corrected_value": null,
+          "reason": "The span supports 16,764 distinct orders per year as Mateo's estimate from branch rollups. It stays an estimate: he says the same order may appear in two branches' numbers, so D2 must measure it against the order key.",
+          "author": "equipo del curso (lead)",
+          "date": "2026-12-12"
+        },
+        "review_label": "revisión del equipo del curso"
+      },
+      {
+        "candidate_id": "field_minutes",
+        "quote": "the 16.75 minutes is my working number for the total lookup work per order",
+        "start": 1559,
+        "end": 1633,
+        "value": 16.75,
+        "unit": "minutes per order",
+        "kind": "working estimate of total lookup time per order",
+        "open_issue": "Mateo's working number, not a measurement. No timing source for field lookups has been offered yet; the paired timings Elisa promises at 00:02:54 are for the certificate queue, not for field orders.",
+        "offsets_as_proposed_match": false,
+        "source": "transcripts/02-02.txt",
+        "verification": "comprobación automática",
+        "proposed_value": 16.75,
+        "proposed_open_issue": "It is a working number, not a measured one. Elisa will bring paired timings. It covers repeated lookups on the same order.",
+        "review": {
+          "candidate_id": "field_minutes",
+          "disposition": "correct",
+          "corrected_value": {
+            "value": 16.75,
+            "unit": "minutes per order",
+            "open_issue": "Mateo's working number, not a measurement. No timing source for field lookups has been offered yet; the paired timings Elisa promises at 00:02:54 are for the certificate queue, not for field orders."
+          },
+          "reason": "The value is supported, but the proposed open issue attributes Elisa's paired timings to the field minutes. In the transcript those timings belong to the document queue. Corrected the open issue; the value and unit stand.",
+          "author": "equipo del curso (lead)",
+          "date": "2026-12-12"
+        },
+        "review_label": "revisión del equipo del curso"
+      }
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+stage,reason,count,removed
+branch_order_pairs,Branch-order pairs by lookup date,16764,0
+distinct_order_keys,Remove transfers counted across branches,14882,1882
+closed_in_window,Exclude open orders and closures outside the window,14098,784
+closed_eligible,Exclude other event classes and training orders,14004,94

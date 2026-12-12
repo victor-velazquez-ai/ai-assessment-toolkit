@@ -1,0 +1,20 @@
+{
+  "D6": {
+    "sheet": "Plan chart",
+    "title": "Cumulative cash balance over 36 months (USD)",
+    "series": [
+      "Plan"
+    ],
+    "file": "plan-cash.png"
+  },
+  "D7": {
+    "sheet": "Scenario chart",
+    "title": "Cumulative cash balance by scenario (USD, months 0–36)",
+    "series": [
+      "Plan",
+      "Low",
+      "Stress"
+    ],
+    "file": "scenario-cash.png"
+  }
+}

@@ -1,0 +1,4082 @@
+[
+  {
+    "id": "EC-2611-001",
+    "first_normalized": {
+      "serial": "BRQ421683",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "C",
+      "expiry": null
+    },
+    "reference": {
+      "serial": "BRQ421683",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "C",
+      "expiry": "2027-11-02"
+    },
+    "reviewed": {
+      "serial": "BRQ421683",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "C",
+      "expiry": "2027-11-02"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.65,
+    "assisted_active": 5.819,
+    "correction": 1.275,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-002",
+    "first_normalized": {
+      "serial": null,
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reference": {
+      "serial": "BRQ421696",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reviewed": {
+      "serial": "BRQ421696",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.35,
+    "assisted_active": 5.681,
+    "correction": 1.225,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-003",
+    "first_normalized": {
+      "serial": "BRQ421709",
+      "type": null,
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reference": {
+      "serial": "BRQ421709",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reviewed": {
+      "serial": "BRQ421709",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.8,
+    "assisted_active": 5.888,
+    "correction": 1.3,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-004",
+    "first_normalized": {
+      "serial": "BRQ421722",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": null
+    },
+    "reference": {
+      "serial": "BRQ421722",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reviewed": {
+      "serial": "BRQ421722",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.2,
+    "assisted_active": 5.612,
+    "correction": 1.2,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-005",
+    "first_normalized": {
+      "serial": null,
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reference": {
+      "serial": "BRQ421735",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reviewed": {
+      "serial": "BRQ421735",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.963,
+    "assisted_active": 8.349,
+    "correction": 2.775,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-006",
+    "first_normalized": {
+      "serial": "BRQ421748",
+      "type": null,
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reference": {
+      "serial": "BRQ421748",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reviewed": {
+      "serial": "BRQ421748",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.95,
+    "assisted_active": 5.957,
+    "correction": 1.325,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-007",
+    "first_normalized": {
+      "serial": "BRQ421761",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": null
+    },
+    "reference": {
+      "serial": "BRQ421761",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reviewed": {
+      "serial": "BRQ421761",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.05,
+    "assisted_active": 5.543,
+    "correction": 1.175,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-008",
+    "first_normalized": {
+      "serial": null,
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reference": {
+      "serial": "BRQ421774",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reviewed": {
+      "serial": "BRQ421774",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.1,
+    "assisted_active": 6.026,
+    "correction": 1.35,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-009",
+    "first_normalized": {
+      "serial": "BRQ421787",
+      "type": null,
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reference": {
+      "serial": "BRQ421787",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reviewed": {
+      "serial": "BRQ421787",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.537,
+    "assisted_active": 8.151,
+    "correction": 2.725,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-010",
+    "first_normalized": {
+      "serial": "BRQ421800",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": null
+    },
+    "reference": {
+      "serial": "BRQ421800",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reviewed": {
+      "serial": "BRQ421800",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.176,
+    "assisted_active": 8.448,
+    "correction": 2.8,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-011",
+    "first_normalized": {
+      "serial": null,
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reference": {
+      "serial": "BRQ421813",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reviewed": {
+      "serial": "BRQ421813",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.324,
+    "assisted_active": 8.052,
+    "correction": 2.7,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-012",
+    "first_normalized": {
+      "serial": "BRQ421826",
+      "type": null,
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reference": {
+      "serial": "BRQ421826",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reviewed": {
+      "serial": "BRQ421826",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.9,
+    "assisted_active": 5.474,
+    "correction": 1.15,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-013",
+    "first_normalized": {
+      "serial": "BRQ421839",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": null
+    },
+    "reference": {
+      "serial": "BRQ421839",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reviewed": {
+      "serial": "BRQ421839",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.25,
+    "assisted_active": 6.095,
+    "correction": 1.375,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-014",
+    "first_normalized": {
+      "serial": null,
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-12-15"
+    },
+    "reference": {
+      "serial": "BRQ421852",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-12-15"
+    },
+    "reviewed": {
+      "serial": "BRQ421852",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-12-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.389,
+    "assisted_active": 8.547,
+    "correction": 2.825,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-015",
+    "first_normalized": {
+      "serial": "BRQ421865",
+      "type": null,
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reference": {
+      "serial": "BRQ421865",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reviewed": {
+      "serial": "BRQ421865",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.111,
+    "assisted_active": 7.953,
+    "correction": 2.675,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-016",
+    "first_normalized": {
+      "serial": "BRQ421878",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": null
+    },
+    "reference": {
+      "serial": "BRQ421878",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reviewed": {
+      "serial": "BRQ421878",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.75,
+    "assisted_active": 5.405,
+    "correction": 1.125,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-017",
+    "first_normalized": {
+      "serial": "BRQ421891",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reference": {
+      "serial": "BRQ421891",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reviewed": {
+      "serial": "BRQ421891",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.602,
+    "assisted_active": 8.646,
+    "correction": 2.85,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-018",
+    "first_normalized": {
+      "serial": "BRQ421904",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reference": {
+      "serial": "BRQ421904",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reviewed": {
+      "serial": "BRQ421904",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.898,
+    "assisted_active": 7.854,
+    "correction": 2.65,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-019",
+    "first_normalized": {
+      "serial": "BRQ421917",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reference": {
+      "serial": "BRQ421917",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reviewed": {
+      "serial": "BRQ421917",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.4,
+    "assisted_active": 6.164,
+    "correction": 1.4,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-020",
+    "first_normalized": {
+      "serial": "BRQ421930",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reference": {
+      "serial": "BRQ421930",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reviewed": {
+      "serial": "BRQ421930",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.815,
+    "assisted_active": 8.745,
+    "correction": 2.875,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-021",
+    "first_normalized": {
+      "serial": "BRQ421943",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reference": {
+      "serial": "BRQ421943",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reviewed": {
+      "serial": "BRQ421943",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.6,
+    "assisted_active": 5.336,
+    "correction": 1.1,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-022",
+    "first_normalized": {
+      "serial": "BRQ421956",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reference": {
+      "serial": "BRQ421956",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reviewed": {
+      "serial": "BRQ421956",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.55,
+    "assisted_active": 6.233,
+    "correction": 1.425,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-023",
+    "first_normalized": {
+      "serial": "BRQ421969",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reference": {
+      "serial": "BRQ421969",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reviewed": {
+      "serial": "BRQ421969",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.685,
+    "assisted_active": 7.755,
+    "correction": 2.625,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-024",
+    "first_normalized": {
+      "serial": "BRQ421982",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reference": {
+      "serial": "BRQ421982",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reviewed": {
+      "serial": "BRQ421982",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.45,
+    "assisted_active": 5.267,
+    "correction": 1.075,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-025",
+    "first_normalized": {
+      "serial": "BRQ421995",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reference": {
+      "serial": "BRQ421995",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reviewed": {
+      "serial": "BRQ421995",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.7,
+    "assisted_active": 6.302,
+    "correction": 1.45,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-026",
+    "first_normalized": {
+      "serial": "BRQ422008",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reference": {
+      "serial": "BRQ422008",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422008",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.3,
+    "assisted_active": 5.198,
+    "correction": 1.05,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-027",
+    "first_normalized": {
+      "serial": "BRQ422021",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-03"
+    },
+    "reference": {
+      "serial": "BRQ422021",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422021",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.028,
+    "assisted_active": 8.844,
+    "correction": 2.9,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-028",
+    "first_normalized": {
+      "serial": "BRQ422034",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reference": {
+      "serial": "BRQ422034",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reviewed": {
+      "serial": "BRQ422034",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.472,
+    "assisted_active": 7.656,
+    "correction": 2.6,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-029",
+    "first_normalized": {
+      "serial": "BRQ422047",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reference": {
+      "serial": "BRQ422047",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422047",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.85,
+    "assisted_active": 6.371,
+    "correction": 1.475,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-030",
+    "first_normalized": {
+      "serial": "BRQ422060",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reference": {
+      "serial": "BRQ422060",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422060",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.15,
+    "assisted_active": 5.129,
+    "correction": 1.025,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-031",
+    "first_normalized": {
+      "serial": "BRQ422073",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reference": {
+      "serial": "BRQ422073",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reviewed": {
+      "serial": "BRQ422073",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.65,
+    "assisted_active": 5.819,
+    "correction": 1.275,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-032",
+    "first_normalized": {
+      "serial": "BRQ422086",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reference": {
+      "serial": "BRQ422086",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reviewed": {
+      "serial": "BRQ422086",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.35,
+    "assisted_active": 5.681,
+    "correction": 1.225,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-033",
+    "first_normalized": {
+      "serial": "BRQ422099",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reference": {
+      "serial": "BRQ422099",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reviewed": {
+      "serial": "BRQ422099",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.241,
+    "assisted_active": 8.943,
+    "correction": 2.925,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-034",
+    "first_normalized": {
+      "serial": "BRQ422112",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reference": {
+      "serial": "BRQ422112",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reviewed": {
+      "serial": "BRQ422112",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.8,
+    "assisted_active": 5.888,
+    "correction": 1.3,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-035",
+    "first_normalized": {
+      "serial": "BRQ422125",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reference": {
+      "serial": "BRQ422125",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reviewed": {
+      "serial": "BRQ422125",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.259,
+    "assisted_active": 7.557,
+    "correction": 2.575,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-036",
+    "first_normalized": {
+      "serial": "BRQ422138",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reference": {
+      "serial": "BRQ422138",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reviewed": {
+      "serial": "BRQ422138",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.454,
+    "assisted_active": 9.042,
+    "correction": 2.95,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-037",
+    "first_normalized": {
+      "serial": "BRQ422151",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reference": {
+      "serial": "BRQ422151",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reviewed": {
+      "serial": "BRQ422151",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.046,
+    "assisted_active": 7.458,
+    "correction": 2.55,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-038",
+    "first_normalized": {
+      "serial": "BRQ422164",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reference": {
+      "serial": "BRQ422164",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reviewed": {
+      "serial": "BRQ422164",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.667,
+    "assisted_active": 9.141,
+    "correction": 2.975,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-039",
+    "first_normalized": {
+      "serial": "BRQ422177",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reference": {
+      "serial": "BRQ422177",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reviewed": {
+      "serial": "BRQ422177",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 15.833,
+    "assisted_active": 7.359,
+    "correction": 2.525,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-040",
+    "first_normalized": {
+      "serial": "BRQ422190",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-11-17"
+    },
+    "reference": {
+      "serial": "BRQ422190",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-11-17"
+    },
+    "reviewed": {
+      "serial": "BRQ422190",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-11-17"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.963,
+    "assisted_active": 8.349,
+    "correction": 2.775,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-041",
+    "first_normalized": {
+      "serial": "BRQ422203",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reference": {
+      "serial": "BRQ422203",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reviewed": {
+      "serial": "BRQ422203",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.2,
+    "assisted_active": 5.612,
+    "correction": 1.2,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-042",
+    "first_normalized": {
+      "serial": "BRQ422216",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reference": {
+      "serial": "BRQ422216",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reviewed": {
+      "serial": "BRQ422216",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.95,
+    "assisted_active": 5.957,
+    "correction": 1.325,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-043",
+    "first_normalized": {
+      "serial": "BRQ422229",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reference": {
+      "serial": "BRQ422229",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reviewed": {
+      "serial": "BRQ422229",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.05,
+    "assisted_active": 5.543,
+    "correction": 1.175,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-044",
+    "first_normalized": {
+      "serial": "BRQ422242",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reference": {
+      "serial": "BRQ422242",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reviewed": {
+      "serial": "BRQ422242",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.1,
+    "assisted_active": 6.026,
+    "correction": 1.35,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-045",
+    "first_normalized": {
+      "serial": "BRQ422255",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reference": {
+      "serial": "BRQ422255",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reviewed": {
+      "serial": "BRQ422255",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.9,
+    "assisted_active": 5.474,
+    "correction": 1.15,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-046",
+    "first_normalized": {
+      "serial": "BRQ422268",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reference": {
+      "serial": "BRQ422268",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reviewed": {
+      "serial": "BRQ422268",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.25,
+    "assisted_active": 6.095,
+    "correction": 1.375,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-047",
+    "first_normalized": {
+      "serial": "BRQ422281",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reference": {
+      "serial": "BRQ422281",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reviewed": {
+      "serial": "BRQ422281",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.537,
+    "assisted_active": 8.151,
+    "correction": 2.725,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-048",
+    "first_normalized": {
+      "serial": "BRQ422294",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reference": {
+      "serial": "BRQ422294",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reviewed": {
+      "serial": "BRQ422294",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.176,
+    "assisted_active": 8.448,
+    "correction": 2.8,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-049",
+    "first_normalized": {
+      "serial": "BRQ422307",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reference": {
+      "serial": "BRQ422307",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reviewed": {
+      "serial": "BRQ422307",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.324,
+    "assisted_active": 8.052,
+    "correction": 2.7,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-050",
+    "first_normalized": {
+      "serial": "BRQ422320",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reference": {
+      "serial": "BRQ422320",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422320",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.75,
+    "assisted_active": 5.405,
+    "correction": 1.125,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-051",
+    "first_normalized": {
+      "serial": "BRQ422333",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reference": {
+      "serial": "BRQ422333",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422333",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.4,
+    "assisted_active": 6.164,
+    "correction": 1.4,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-052",
+    "first_normalized": {
+      "serial": "BRQ422346",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reference": {
+      "serial": "BRQ422346",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reviewed": {
+      "serial": "BRQ422346",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.6,
+    "assisted_active": 5.336,
+    "correction": 1.1,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-053",
+    "first_normalized": {
+      "serial": "BRQ422359",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2027-12-06"
+    },
+    "reference": {
+      "serial": "BRQ422359",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2027-12-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422359",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2027-12-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.55,
+    "assisted_active": 6.233,
+    "correction": 1.425,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-054",
+    "first_normalized": {
+      "serial": "BRQ422372",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reference": {
+      "serial": "BRQ422372",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422372",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.45,
+    "assisted_active": 5.267,
+    "correction": 1.075,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-055",
+    "first_normalized": {
+      "serial": "BRQ422385",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reference": {
+      "serial": "BRQ422385",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reviewed": {
+      "serial": "BRQ422385",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.7,
+    "assisted_active": 6.302,
+    "correction": 1.45,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-056",
+    "first_normalized": {
+      "serial": "BRQ422398",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reference": {
+      "serial": "BRQ422398",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reviewed": {
+      "serial": "BRQ422398",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.389,
+    "assisted_active": 8.547,
+    "correction": 2.825,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-057",
+    "first_normalized": {
+      "serial": "BRQ422411",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reference": {
+      "serial": "BRQ422411",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reviewed": {
+      "serial": "BRQ422411",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.3,
+    "assisted_active": 5.198,
+    "correction": 1.05,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-058",
+    "first_normalized": {
+      "serial": "BRQ422424",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reference": {
+      "serial": "BRQ422424",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reviewed": {
+      "serial": "BRQ422424",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.111,
+    "assisted_active": 7.953,
+    "correction": 2.675,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-059",
+    "first_normalized": {
+      "serial": "BRQ422437",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reference": {
+      "serial": "BRQ422437",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reviewed": {
+      "serial": "BRQ422437",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.85,
+    "assisted_active": 6.371,
+    "correction": 1.475,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-060",
+    "first_normalized": {
+      "serial": "BRQ422450",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reference": {
+      "serial": "BRQ422450",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reviewed": {
+      "serial": "BRQ422450",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.15,
+    "assisted_active": 5.129,
+    "correction": 1.025,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-061",
+    "first_normalized": {
+      "serial": "BRQ422463",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reference": {
+      "serial": "BRQ422463",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reviewed": {
+      "serial": "BRQ422463",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.602,
+    "assisted_active": 8.646,
+    "correction": 2.85,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-062",
+    "first_normalized": {
+      "serial": "BRQ422476",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reference": {
+      "serial": "BRQ422476",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reviewed": {
+      "serial": "BRQ422476",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.65,
+    "assisted_active": 5.819,
+    "correction": 1.275,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-063",
+    "first_normalized": {
+      "serial": "BRQ422489",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reference": {
+      "serial": "BRQ422489",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reviewed": {
+      "serial": "BRQ422489",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.35,
+    "assisted_active": 5.681,
+    "correction": 1.225,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-064",
+    "first_normalized": {
+      "serial": "BRQ422502",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reference": {
+      "serial": "BRQ422502",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reviewed": {
+      "serial": "BRQ422502",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.898,
+    "assisted_active": 7.854,
+    "correction": 2.65,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-065",
+    "first_normalized": {
+      "serial": "BRQ422515",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reference": {
+      "serial": "BRQ422515",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reviewed": {
+      "serial": "BRQ422515",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.8,
+    "assisted_active": 5.888,
+    "correction": 1.3,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-066",
+    "first_normalized": {
+      "serial": "BRQ422528",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-18"
+    },
+    "reference": {
+      "serial": "BRQ422528",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-18"
+    },
+    "reviewed": {
+      "serial": "BRQ422528",
+      "type": "OVEN_SEAL",
+      "unit": "C",
+      "expiry": "2028-01-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.2,
+    "assisted_active": 5.612,
+    "correction": 1.2,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-067",
+    "first_normalized": {
+      "serial": "BRQ422541",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reference": {
+      "serial": "BRQ422541",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reviewed": {
+      "serial": "BRQ422541",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.815,
+    "assisted_active": 8.745,
+    "correction": 2.875,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-068",
+    "first_normalized": {
+      "serial": "BRQ422554",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reference": {
+      "serial": "BRQ422554",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reviewed": {
+      "serial": "BRQ422554",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.95,
+    "assisted_active": 5.957,
+    "correction": 1.325,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-069",
+    "first_normalized": {
+      "serial": "BRQ422567",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reference": {
+      "serial": "BRQ422567",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reviewed": {
+      "serial": "BRQ422567",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.05,
+    "assisted_active": 5.543,
+    "correction": 1.175,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-070",
+    "first_normalized": {
+      "serial": "BRQ422580",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reference": {
+      "serial": "BRQ422580",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reviewed": {
+      "serial": "BRQ422580",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.685,
+    "assisted_active": 7.755,
+    "correction": 2.625,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-071",
+    "first_normalized": {
+      "serial": "BRQ422593",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reference": {
+      "serial": "BRQ422593",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reviewed": {
+      "serial": "BRQ422593",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.1,
+    "assisted_active": 6.026,
+    "correction": 1.35,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-072",
+    "first_normalized": {
+      "serial": "BRQ422606",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reference": {
+      "serial": "BRQ422606",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reviewed": {
+      "serial": "BRQ422606",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.9,
+    "assisted_active": 5.474,
+    "correction": 1.15,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-073",
+    "first_normalized": {
+      "serial": "BRQ422619",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reference": {
+      "serial": "BRQ422619",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reviewed": {
+      "serial": "BRQ422619",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.25,
+    "assisted_active": 6.095,
+    "correction": 1.375,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-074",
+    "first_normalized": {
+      "serial": "BRQ422632",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reference": {
+      "serial": "BRQ422632",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422632",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.028,
+    "assisted_active": 8.844,
+    "correction": 2.9,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-075",
+    "first_normalized": {
+      "serial": "BRQ422645",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reference": {
+      "serial": "BRQ422645",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422645",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.472,
+    "assisted_active": 7.656,
+    "correction": 2.6,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-076",
+    "first_normalized": {
+      "serial": "BRQ422658",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reference": {
+      "serial": "BRQ422658",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reviewed": {
+      "serial": "BRQ422658",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.75,
+    "assisted_active": 5.405,
+    "correction": 1.125,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-077",
+    "first_normalized": {
+      "serial": "BRQ422671",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reference": {
+      "serial": "BRQ422671",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422671",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.4,
+    "assisted_active": 6.164,
+    "correction": 1.4,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-078",
+    "first_normalized": {
+      "serial": "BRQ422684",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reference": {
+      "serial": "BRQ422684",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422684",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.241,
+    "assisted_active": 8.943,
+    "correction": 2.925,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-079",
+    "first_normalized": {
+      "serial": "BRQ422697",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-11-08"
+    },
+    "reference": {
+      "serial": "BRQ422697",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-11-08"
+    },
+    "reviewed": {
+      "serial": "BRQ422697",
+      "type": "FAN_SWITCH",
+      "unit": "C",
+      "expiry": "2027-11-08"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.6,
+    "assisted_active": 5.336,
+    "correction": 1.1,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-080",
+    "first_normalized": {
+      "serial": "BRQ422710",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reference": {
+      "serial": "BRQ422710",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reviewed": {
+      "serial": "BRQ422710",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.55,
+    "assisted_active": 6.233,
+    "correction": 1.425,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-081",
+    "first_normalized": {
+      "serial": "BRQ422723",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reference": {
+      "serial": "BRQ422723",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "reviewed": {
+      "serial": "BRQ422723",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.45,
+    "assisted_active": 5.267,
+    "correction": 1.075,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-082",
+    "first_normalized": {
+      "serial": "BRQ422736",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reference": {
+      "serial": "BRQ422736",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reviewed": {
+      "serial": "BRQ422736",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.259,
+    "assisted_active": 7.557,
+    "correction": 2.575,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-083",
+    "first_normalized": {
+      "serial": "BRQ422749",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reference": {
+      "serial": "BRQ422749",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reviewed": {
+      "serial": "BRQ422749",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.7,
+    "assisted_active": 6.302,
+    "correction": 1.45,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-084",
+    "first_normalized": {
+      "serial": "BRQ422762",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reference": {
+      "serial": "BRQ422762",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reviewed": {
+      "serial": "BRQ422762",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.454,
+    "assisted_active": 9.042,
+    "correction": 2.95,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-085",
+    "first_normalized": {
+      "serial": "BRQ422775",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reference": {
+      "serial": "BRQ422775",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reviewed": {
+      "serial": "BRQ422775",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.3,
+    "assisted_active": 5.198,
+    "correction": 1.05,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-086",
+    "first_normalized": {
+      "serial": "BRQ422788",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reference": {
+      "serial": "BRQ422788",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reviewed": {
+      "serial": "BRQ422788",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.85,
+    "assisted_active": 6.371,
+    "correction": 1.475,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-087",
+    "first_normalized": {
+      "serial": "BRQ422801",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reference": {
+      "serial": "BRQ422801",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reviewed": {
+      "serial": "BRQ422801",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.046,
+    "assisted_active": 7.458,
+    "correction": 2.55,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-088",
+    "first_normalized": {
+      "serial": "BRQ422814",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reference": {
+      "serial": "BRQ422814",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reviewed": {
+      "serial": "BRQ422814",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.15,
+    "assisted_active": 5.129,
+    "correction": 1.025,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-089",
+    "first_normalized": {
+      "serial": "BRQ422827",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reference": {
+      "serial": "BRQ422827",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reviewed": {
+      "serial": "BRQ422827",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 19.667,
+    "assisted_active": 9.141,
+    "correction": 2.975,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-090",
+    "first_normalized": {
+      "serial": "BRQ422840",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reference": {
+      "serial": "BRQ422840",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reviewed": {
+      "serial": "BRQ422840",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.65,
+    "assisted_active": 5.819,
+    "correction": 1.275,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-091",
+    "first_normalized": {
+      "serial": "BRQ422853",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reference": {
+      "serial": "BRQ422853",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reviewed": {
+      "serial": "BRQ422853",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.35,
+    "assisted_active": 5.681,
+    "correction": 1.225,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-092",
+    "first_normalized": {
+      "serial": "BRQ422866",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-12-21"
+    },
+    "reference": {
+      "serial": "BRQ422866",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-12-21"
+    },
+    "reviewed": {
+      "serial": "BRQ422866",
+      "type": "PAN_LATCH",
+      "unit": "C",
+      "expiry": "2027-12-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 15.833,
+    "assisted_active": 7.359,
+    "correction": 2.525,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-093",
+    "first_normalized": {
+      "serial": "BRQ422879",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reference": {
+      "serial": "BRQ422879",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reviewed": {
+      "serial": "BRQ422879",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.8,
+    "assisted_active": 5.888,
+    "correction": 1.3,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-094",
+    "first_normalized": {
+      "serial": "BRQ422892",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reference": {
+      "serial": "BRQ422892",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "reviewed": {
+      "serial": "BRQ422892",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-23"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.963,
+    "assisted_active": 8.349,
+    "correction": 2.775,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-095",
+    "first_normalized": {
+      "serial": "BRQ422905",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reference": {
+      "serial": "BRQ422905",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reviewed": {
+      "serial": "BRQ422905",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.537,
+    "assisted_active": 8.151,
+    "correction": 2.725,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-096",
+    "first_normalized": {
+      "serial": "BRQ422918",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reference": {
+      "serial": "BRQ422918",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reviewed": {
+      "serial": "BRQ422918",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.176,
+    "assisted_active": 8.448,
+    "correction": 2.8,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-097",
+    "first_normalized": {
+      "serial": "BRQ422931",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reference": {
+      "serial": "BRQ422931",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "reviewed": {
+      "serial": "BRQ422931",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-02"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.2,
+    "assisted_active": 5.612,
+    "correction": 1.2,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-098",
+    "first_normalized": {
+      "serial": "BRQ422944",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reference": {
+      "serial": "BRQ422944",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422944",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2027-12-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.324,
+    "assisted_active": 8.052,
+    "correction": 2.7,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-099",
+    "first_normalized": {
+      "serial": "BRQ422957",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reference": {
+      "serial": "BRQ422957",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "reviewed": {
+      "serial": "BRQ422957",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-03"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.389,
+    "assisted_active": 8.547,
+    "correction": 2.825,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-100",
+    "first_normalized": {
+      "serial": "BRQ422970",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reference": {
+      "serial": "BRQ422970",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "reviewed": {
+      "serial": "BRQ422970",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-05"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.111,
+    "assisted_active": 7.953,
+    "correction": 2.675,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-101",
+    "first_normalized": {
+      "serial": "BRQ422983",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reference": {
+      "serial": "BRQ422983",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422983",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.95,
+    "assisted_active": 5.957,
+    "correction": 1.325,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-102",
+    "first_normalized": {
+      "serial": "BRQ422996",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reference": {
+      "serial": "BRQ422996",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "reviewed": {
+      "serial": "BRQ422996",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-06"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.05,
+    "assisted_active": 5.543,
+    "correction": 1.175,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-103",
+    "first_normalized": {
+      "serial": "BRQ423009",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reference": {
+      "serial": "BRQ423009",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "reviewed": {
+      "serial": "BRQ423009",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-11-08"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.602,
+    "assisted_active": 8.646,
+    "correction": 2.85,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-104",
+    "first_normalized": {
+      "serial": "BRQ423022",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reference": {
+      "serial": "BRQ423022",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "reviewed": {
+      "serial": "BRQ423022",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-12-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.1,
+    "assisted_active": 6.026,
+    "correction": 1.35,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-105",
+    "first_normalized": {
+      "serial": "BRQ423035",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2028-01-09"
+    },
+    "reference": {
+      "serial": "BRQ423035",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2028-01-09"
+    },
+    "reviewed": {
+      "serial": "BRQ423035",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "C",
+      "expiry": "2028-01-09"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.898,
+    "assisted_active": 7.854,
+    "correction": 2.65,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-106",
+    "first_normalized": {
+      "serial": "BRQ423048",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reference": {
+      "serial": "BRQ423048",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "reviewed": {
+      "serial": "BRQ423048",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2027-11-11"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.9,
+    "assisted_active": 5.474,
+    "correction": 1.15,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-107",
+    "first_normalized": {
+      "serial": "BRQ423061",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reference": {
+      "serial": "BRQ423061",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "reviewed": {
+      "serial": "BRQ423061",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 18.815,
+    "assisted_active": 8.745,
+    "correction": 2.875,
+    "mode_first": "manual",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-108",
+    "first_normalized": {
+      "serial": "BRQ423074",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reference": {
+      "serial": "BRQ423074",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "reviewed": {
+      "serial": "BRQ423074",
+      "type": "OVEN_SEAL",
+      "unit": "F",
+      "expiry": "2028-01-12"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.25,
+    "assisted_active": 6.095,
+    "correction": 1.375,
+    "mode_first": "assisted",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-109",
+    "first_normalized": {
+      "serial": "BRQ423087",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reference": {
+      "serial": "BRQ423087",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "reviewed": {
+      "serial": "BRQ423087",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-14"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.75,
+    "assisted_active": 5.405,
+    "correction": 1.125,
+    "mode_first": "manual",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-110",
+    "first_normalized": {
+      "serial": "BRQ423100",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reference": {
+      "serial": "BRQ423100",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "reviewed": {
+      "serial": "BRQ423100",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-12-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.4,
+    "assisted_active": 6.164,
+    "correction": 1.4,
+    "mode_first": "assisted",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-111",
+    "first_normalized": {
+      "serial": "BRQ423113",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reference": {
+      "serial": "BRQ423113",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "reviewed": {
+      "serial": "BRQ423113",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-15"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.6,
+    "assisted_active": 5.336,
+    "correction": 1.1,
+    "mode_first": "manual",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-112",
+    "first_normalized": {
+      "serial": "BRQ423126",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reference": {
+      "serial": "BRQ423126",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "reviewed": {
+      "serial": "BRQ423126",
+      "type": "IGNITION_MODULE",
+      "unit": "F",
+      "expiry": "2027-11-17"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 16.685,
+    "assisted_active": 7.755,
+    "correction": 2.625,
+    "mode_first": "assisted",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-113",
+    "first_normalized": {
+      "serial": "BRQ423139",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reference": {
+      "serial": "BRQ423139",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "reviewed": {
+      "serial": "BRQ423139",
+      "type": "DRAIN_THERMOSTAT",
+      "unit": "F",
+      "expiry": "2027-12-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.55,
+    "assisted_active": 6.233,
+    "correction": 1.425,
+    "mode_first": "manual",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-114",
+    "first_normalized": {
+      "serial": "BRQ423152",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reference": {
+      "serial": "BRQ423152",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "reviewed": {
+      "serial": "BRQ423152",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2028-01-18"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.45,
+    "assisted_active": 5.267,
+    "correction": 1.075,
+    "mode_first": "assisted",
+    "wait_separate": 0.25,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-115",
+    "first_normalized": {
+      "serial": "BRQ423165",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reference": {
+      "serial": "BRQ423165",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "reviewed": {
+      "serial": "BRQ423165",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-11-20"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.7,
+    "assisted_active": 6.302,
+    "correction": 1.45,
+    "mode_first": "manual",
+    "wait_separate": 0.30000000000000004,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-116",
+    "first_normalized": {
+      "serial": "BRQ423178",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reference": {
+      "serial": "BRQ423178",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "reviewed": {
+      "serial": "BRQ423178",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2027-12-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.3,
+    "assisted_active": 5.198,
+    "correction": 1.05,
+    "mode_first": "assisted",
+    "wait_separate": 0.35000000000000003,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-117",
+    "first_normalized": {
+      "serial": "BRQ423191",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reference": {
+      "serial": "BRQ423191",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "reviewed": {
+      "serial": "BRQ423191",
+      "type": "FAN_SWITCH",
+      "unit": "F",
+      "expiry": "2028-01-21"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 17.75,
+    "assisted_active": 8.25,
+    "correction": 2.75,
+    "mode_first": "manual",
+    "wait_separate": 0.4,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-118",
+    "first_normalized": {
+      "serial": "BRQ423204",
+      "type": "IGNITION_MODULE",
+      "unit": "C",
+      "expiry": "2027-11-23"
+    },
+    "reference": {
+      "serial": "BRQ423204",
+      "type": "IGNITION_MODULE",
+      "unit": "C",
+      "expiry": "2027-11-23"
+    },
+    "reviewed": {
+      "serial": "BRQ423204",
+      "type": "IGNITION_MODULE",
+      "unit": "C",
+      "expiry": "2027-11-23"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 13.85,
+    "assisted_active": 6.371,
+    "correction": 1.475,
+    "mode_first": "assisted",
+    "wait_separate": 0.45,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-119",
+    "first_normalized": {
+      "serial": "BRQ423217",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reference": {
+      "serial": "BRQ423217",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "reviewed": {
+      "serial": "BRQ423217",
+      "type": "HINGE_ASSEMBLY",
+      "unit": "F",
+      "expiry": "2027-12-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 11.15,
+    "assisted_active": 5.129,
+    "correction": 1.025,
+    "mode_first": "manual",
+    "wait_separate": 0.5,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  },
+  {
+    "id": "EC-2611-120",
+    "first_normalized": {
+      "serial": "BRQ423230",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reference": {
+      "serial": "BRQ423230",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "reviewed": {
+      "serial": "BRQ423230",
+      "type": "PAN_LATCH",
+      "unit": "F",
+      "expiry": "2028-01-24"
+    },
+    "release": "release",
+    "hold_reason": "",
+    "manual_active": 12.5,
+    "assisted_active": 5.75,
+    "correction": 1.25,
+    "mode_first": "assisted",
+    "wait_separate": 0.2,
+    "page": {
+      "serial": 1,
+      "type": 1,
+      "unit": 1,
+      "expiry": 1
+    }
+  }
+]

@@ -1,0 +1,54 @@
+[
+  {
+    "candidate_id": "intake",
+    "quote": "We take in about 1,463 document packets a month.",
+    "start": 665,
+    "end": 713,
+    "value": 1463,
+    "unit": "document packets per month",
+    "kind": "approximate monthly intake",
+    "open_issue": "Stated as 'about'. Elisa says it is the intake list, not a count of second passes. Whether duplicate sends are fully excluded is not confirmed.",
+    "offsets_as_proposed_match": false,
+    "source": "transcripts/02-02.txt",
+    "verification": "comprobación automática"
+  },
+  {
+    "candidate_id": "document_scope",
+    "quote": "it's closer to 873 packets a month",
+    "start": 847,
+    "end": 881,
+    "value": 873,
+    "unit": "packets per month",
+    "kind": "approximate monthly in-scope intake (certificate family, East intake queue)",
+    "open_issue": "Elisa still needs to pull the clean and handwritten/stamped groups before promising a time. The 120-certificate evaluation sample is a separate figure and was not used.",
+    "offsets_as_proposed_match": false,
+    "source": "transcripts/02-02.txt",
+    "verification": "comprobación automática"
+  },
+  {
+    "candidate_id": "field_estimate",
+    "quote": "an estimate of 16,764 distinct orders a year",
+    "start": 1336,
+    "end": 1380,
+    "value": 16764,
+    "unit": "distinct orders per year",
+    "kind": "estimate of orders with at least one procedure lookup intervention",
+    "open_issue": "Taken from branch rollups. Mateo does not know whether the same order is counted in two branches. Imani proposed to check closed orders against the event key.",
+    "offsets_as_proposed_match": false,
+    "source": "transcripts/02-02.txt",
+    "verification": "comprobación automática"
+  },
+  {
+    "candidate_id": "field_minutes",
+    "quote": "the 16.75 minutes is my working number for the total lookup work per order",
+    "start": 1559,
+    "end": 1633,
+    "value": 16.75,
+    "unit": "minutes per order",
+    "kind": "working estimate of total lookup time per order",
+    "open_issue": "It is a working number, not a measured one. Elisa will bring paired timings. It covers repeated lookups on the same order.",
+    "offsets_as_proposed_match": false,
+    "source": "transcripts/02-02.txt",
+    "verification": "comprobación automática"
+  }
+]

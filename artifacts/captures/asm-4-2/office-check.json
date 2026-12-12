@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "cells_checked": 16,
+  "original": "040760f49a0f6d91a157fe8daf104678d8e361ee03e19f39bc8bf2e536e399a4",
+  "recalculated": "51ef45bbb962242bbd2b96d1a02857e48e231c7fffee12f18b2b7eb00a7c4789",
+  "key_values_before_and_after": {
+    "Observed readiness": {
+      "F2": {
+        "before": null,
+        "after": 3.75,
+        "python": 3.75
+      },
+      "G2": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "H2": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "I2": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "F3": {
+        "before": null,
+        "after": 3.75,
+        "python": 3.75
+      },
+      "G3": {
+        "before": null,
+        "after": true,
+        "python": true
+      },
+      "H3": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "I3": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "F4": {
+        "before": null,
+        "after": 1.6666666666666667,
+        "python": 1.6666666666666667
+      },
+      "G4": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "H4": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "I4": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "F5": {
+        "before": null,
+        "after": 2.5,
+        "python": 2.5
+      },
+      "G5": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "H5": {
+        "before": null,
+        "after": false,
+        "python": false
+      },
+      "I5": {
+        "before": null,
+        "after": false,
+        "python": false
+      }
+    }
+  },
+  "visuals": {},
+  "tolerances": {
+    "money_usd": 0.01,
+    "fraction_and_months": 1e-06
+  }
+}

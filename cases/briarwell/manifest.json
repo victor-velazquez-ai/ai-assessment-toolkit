@@ -1,0 +1,26 @@
+{
+  "case": "Briarwell Equipment Services",
+  "version": "briarwell-2026.12-v2",
+  "window": {
+    "start": "2025-11-01T00:00:00Z",
+    "end_exclusive": "2026-11-01T00:00:00Z",
+    "observation_cutoff": "2026-11-01T00:00:00Z"
+  },
+  "employees": 563,
+  "branches": 23,
+  "closed_orders": 31836,
+  "seed": 261101,
+  "cast": {
+    "Nora": "Nora Vennick, Executive sponsor",
+    "Mateo": "Mateo Darvick, Operations",
+    "Imani": "Imani Celwick, IT, data and security",
+    "Celia": "Celia Orwick, Finance",
+    "Elisa": "Elisa Ternlow, Service"
+  },
+  "assessment": {
+    "start": "2026-11-23",
+    "session_5": "2026-12-03",
+    "ratification": "2026-12-04"
+  },
+  "classification": "Fictional case"
+}

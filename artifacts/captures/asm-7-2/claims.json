@@ -1,0 +1,81 @@
+[
+  {
+    "id": "POC_CAP",
+    "value": 26291.65,
+    "screen": "$26,291.65",
+    "source": "inversion.xlsx / Today and POC!B18",
+    "period": "Six weeks",
+    "population": "120 documents in one family and one queue, six weeks in parallel, without order writeback.",
+    "decision": "Document POC spending authorized. Program investment pending.",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen"
+  },
+  {
+    "id": "PLAN_NPV",
+    "value": 59629.690868623016,
+    "screen": "$59,629.69",
+    "source": "inversion.xlsx / Metrics!B2",
+    "period": "36 months",
+    "population": "Conditional program coverage",
+    "decision": "Document POC spending authorized. Program investment pending.",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen",
+    "criterion_passed": true
+  },
+  {
+    "id": "LOW_NPV",
+    "value": -26093.44860512175,
+    "screen": "-$26,093.45",
+    "source": "sensibilidad.xlsx / Metrics!B3",
+    "period": "36 months",
+    "population": "Baseline Low scope",
+    "decision": "Document POC spending authorized. Program investment pending.",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen",
+    "criterion_passed": false
+  },
+  {
+    "id": "LOW_PAYBACK",
+    "value": 35.644459185114,
+    "screen": "35.64 months",
+    "source": "sensibilidad.xlsx / Metrics!C3",
+    "period": "36 months",
+    "population": "Baseline Low scope",
+    "decision": "Document POC spending authorized. Program investment pending.",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen"
+  },
+  {
+    "id": "FIELD_ORDERS",
+    "value": 14004,
+    "screen": "14,004",
+    "source": "D2/discovery.json / eligible_orders",
+    "period": "2025-11-01 to 2026-11-01 UTC",
+    "population": "Distinct closed orders with eligible lookup",
+    "decision": "Investigate",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen"
+  },
+  {
+    "id": "PORTAL_SINGLE",
+    "value": 0.36400698893418754,
+    "screen": "36.40%",
+    "source": "inversion.xlsx / Portal cohort!D2",
+    "period": "2025-11-01 to 2026-11-01 UTC",
+    "population": "Single-site authenticated status requests",
+    "decision": "Await marginal terms",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen"
+  },
+  {
+    "id": "PORTAL_MULTI",
+    "value": 0.4733298808907302,
+    "screen": "47.33%",
+    "source": "inversion.xlsx / Portal cohort!D3",
+    "period": "2025-11-01 to 2026-11-01 UTC",
+    "population": "Multi-site authenticated status requests",
+    "decision": "Await marginal terms",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen"
+  }
+]

@@ -1,0 +1,163 @@
+{
+  "label": "simulación",
+  "contract": "POC-EAST-261130-v1",
+  "controls": [
+    {
+      "control": "boundary",
+      "label": "control didáctico",
+      "rule": "first completion boundary",
+      "expected": true,
+      "documents": 120,
+      "first_complete": 105,
+      "critical_escapes": 0,
+      "median_reduction": 0.54,
+      "held": 1,
+      "checks": {
+        "first_output": true,
+        "critical_escapes": true,
+        "paired_time": true
+      },
+      "accepted": true
+    },
+    {
+      "control": "first_output",
+      "label": "control didáctico",
+      "rule": "first output despite correction",
+      "expected": false,
+      "documents": 120,
+      "first_complete": 104,
+      "critical_escapes": 0,
+      "median_reduction": 0.54,
+      "held": 0,
+      "checks": {
+        "first_output": false,
+        "critical_escapes": true,
+        "paired_time": true
+      },
+      "accepted": false
+    },
+    {
+      "control": "escape",
+      "label": "control didáctico",
+      "rule": "critical escape after review",
+      "expected": false,
+      "documents": 120,
+      "first_complete": 105,
+      "critical_escapes": 1,
+      "median_reduction": 0.54,
+      "held": 1,
+      "checks": {
+        "first_output": true,
+        "critical_escapes": false,
+        "paired_time": true
+      },
+      "accepted": false
+    },
+    {
+      "control": "time",
+      "label": "control didáctico",
+      "rule": "paired active time",
+      "expected": false,
+      "documents": 120,
+      "first_complete": 105,
+      "critical_escapes": 0,
+      "median_reduction": 0.42499999999999993,
+      "held": 1,
+      "checks": {
+        "first_output": true,
+        "critical_escapes": true,
+        "paired_time": false
+      },
+      "accepted": false
+    }
+  ],
+  "valid_sample": 120,
+  "frozen_sha256": "26a16cab5b099b655b450678cfd5930176cc1bd93f4c8d28548d09b505552355",
+  "authorization": {
+    "scope": {
+      "family": "Heat-cycle certificates",
+      "queue": "East intake",
+      "mode": "parallel",
+      "size": 120,
+      "duration_weeks": 6,
+      "writeback": false,
+      "people": [
+        "East intake reviewers"
+      ],
+      "expires": "2027-01-19",
+      "handling": "Read-only isolated copies; revoke access and delete working copies when scope ends."
+    },
+    "spending_status": "Document POC spending authorized. Program investment pending.",
+    "spending_authority": "Nora Vennick"
+  },
+  "results_acceptance": "Separate Service decision at the close of week six.",
+  "traces": {
+    "permitted": {
+      "order": "WO-FINCH",
+      "actor": "TECH-062",
+      "asset": "ASSET-FINCH-LATCH",
+      "version": "2026.08-r3",
+      "purpose": "service_read",
+      "simulation": true,
+      "entitlement": "allow",
+      "steps": [
+        "authenticate technician",
+        "resolve assigned order and asset",
+        "check entitlement before retrieval",
+        "retrieve authorized revision",
+        "show cited procedure in read-only mode"
+      ],
+      "retrievals": 1,
+      "destination": "technician",
+      "procedure": "Run the two-cycle latch return check and log the clearance in the existing service app.",
+      "citations": [
+        {
+          "manual_id": "BR-MN-140",
+          "version": "2026.08-r3",
+          "section": "4.2"
+        }
+      ]
+    },
+    "revoked": {
+      "order": "WO-FINCH",
+      "actor": "TECH-062",
+      "asset": "ASSET-FINCH-LATCH",
+      "version": "2026.08-r3",
+      "purpose": "service_read",
+      "simulation": true,
+      "entitlement": "deny",
+      "steps": [
+        "authenticate technician",
+        "resolve assigned order and asset",
+        "check entitlement before retrieval",
+        "abstain",
+        "route manual to supervisor"
+      ],
+      "retrievals": 0,
+      "destination": "supervisor",
+      "cause": "asset access revoked",
+      "citations": []
+    },
+    "contradiction": {
+      "order": "WO-FINCH",
+      "actor": "TECH-062",
+      "asset": "ASSET-FINCH-LATCH",
+      "version": "2026.08-r3",
+      "purpose": "service_read",
+      "simulation": true,
+      "entitlement": "allow",
+      "steps": [
+        "authenticate technician",
+        "resolve assigned order and asset",
+        "check entitlement before retrieval",
+        "retrieve authorized revision",
+        "abstain on conflicting source",
+        "route manual to supervisor"
+      ],
+      "retrievals": 1,
+      "destination": "supervisor",
+      "cause": "conflicting procedures",
+      "citations": []
+    }
+  }
+}

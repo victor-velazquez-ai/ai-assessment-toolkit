@@ -1,0 +1,14 @@
+Briarwell Equipment Services | Working session S2 | 2026-11-25
+Classification: transcripción ficticia
+Scope: certificate intake and field orders; elapsed time from the start of the discussion.
+
+[00:00:06] Elisa Ternlow: The one I pulled this morning was the Finch closeout. The certificate came back with grease across the bottom. We could read the serial from the photo, but the inspector had written the expiration over the old one.
+[00:00:25] Mateo Darvick: Was that the one the branch sent twice?
+[00:00:31] Elisa Ternlow: Yeah. The second attachment was clearer. We still had to enter the corrected value by hand, and Shipping called before she had closed it. We take in about 1,463 document packets a month. That's the intake list, not a count of second passes.
+[00:00:56] Elisa Ternlow: For the certificate family on the East intake queue, it's closer to 873 packets a month. Some are clean; the rest come in with handwriting or stamps over the box. I need to pull those two groups before I can promise a time.
+[00:01:19] Imani Celwick: Hold on, I can give you 120 certificates from that family and queue for side-by-side evaluation. That covers those documents, with the intake reviewers only. It doesn't clear the other queue or let anybody write back to the order.
+[00:01:43] Mateo Darvick: On the repair side, I was carrying an estimate of 16,764 distinct orders a year with at least one procedure lookup intervention. That's from the branch rollups. I don't know if the same order made it into two branches' numbers.
+[00:02:02] Mateo Darvick: And the 16.75 minutes is my working number for the total lookup work per order. If the technician opens the book twice, those minutes both belong to the same order.
+[00:02:16] Imani Celwick: I can pull closed orders against the event key. The manuals are a separate question. Putting the order in the app doesn't give the technician the right to open every manual we keep.
+[00:02:39] Celia Orwick: Bring me the count and the minutes separately. I can see the combined spend for the portal and service desk, but I can't tell you the avoidable spend for status calls from that invoice. The contract custodian has the channel schedule.
+[00:02:54] Elisa Ternlow: Fine. I'll bring the paired timings and the corrected Finch certificate. Keep the expiry visible to the reviewer. I don't want that flowing back into the order from this queue.

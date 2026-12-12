@@ -1,0 +1,74 @@
+{
+  "id": "POC-EAST-261130-v1",
+  "authorized_by": "Imani Celwick",
+  "service_reviewer": "Elisa Ternlow",
+  "scope": {
+    "family": "Heat-cycle certificates",
+    "queue": "East intake",
+    "mode": "parallel",
+    "size": 120,
+    "duration_weeks": 6,
+    "writeback": false,
+    "people": [
+      "East intake reviewers"
+    ],
+    "expires": "2027-01-19",
+    "handling": "Read-only isolated copies; revoke access and delete working copies when scope ends."
+  },
+  "adjustment": "Provider-owned material prepared offline, no customer documents or variants.",
+  "offer_comparison": "Paper review of purchased and in-house extraction offers; one execution population.",
+  "thresholds": {
+    "first_complete": 105,
+    "critical_escapes": 0,
+    "median_reduction": 0.45
+  },
+  "required": [
+    "serial",
+    "type",
+    "unit",
+    "expiry"
+  ],
+  "critical": [
+    "serial",
+    "unit",
+    "expiry"
+  ],
+  "normalization": {
+    "serial": "Uppercase, remove spaces and hyphens",
+    "type": "Uppercase, spaces to underscore",
+    "unit": "Fahrenheit aliases to F; Celsius aliases to C; preserve original measurement scale",
+    "expiry": "ISO 8601 calendar date; no inferred day"
+  },
+  "page_evidence": "Each mandatory field cites a page of the retained document.",
+  "changes": "A second candidate or customer adjustment requires a new permission, distinct populations, summed calls and a new cap signed by Nora.",
+  "controls": {
+    "boundary": {
+      "wrong_first": 15,
+      "escape": false,
+      "time_factor": 1,
+      "expected": true,
+      "rule": "first completion boundary"
+    },
+    "first_output": {
+      "wrong_first": 16,
+      "escape": false,
+      "time_factor": 1,
+      "expected": false,
+      "rule": "first output despite correction"
+    },
+    "escape": {
+      "wrong_first": 15,
+      "escape": true,
+      "time_factor": 1,
+      "expected": false,
+      "rule": "critical escape after review"
+    },
+    "time": {
+      "wrong_first": 15,
+      "escape": false,
+      "time_factor": 1.25,
+      "expected": false,
+      "rule": "paired active time"
+    }
+  }
+}

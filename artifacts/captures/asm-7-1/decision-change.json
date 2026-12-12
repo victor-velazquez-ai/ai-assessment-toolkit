@@ -1,0 +1,27 @@
+{
+  "plan_npv_baseline": {
+    "id": "PLAN_NPV",
+    "value": 59629.690868623016,
+    "screen": "$59,629.69",
+    "source": "inversion.xlsx / Metrics!B2",
+    "period": "36 months",
+    "population": "Conditional program coverage",
+    "decision": "Document POC spending authorized. Program investment pending.",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen",
+    "criterion_passed": true
+  },
+  "plan_npv_month25": {
+    "id": "PLAN_NPV",
+    "value": -50529.78485373792,
+    "screen": "-$50,529.78",
+    "source": "inversion.xlsx / Metrics!B6",
+    "period": "36 months",
+    "population": "Conditional program coverage",
+    "decision": "Document POC spending authorized. Program investment pending.",
+    "as_of": "2026-12-04",
+    "format": "display as shown in screen",
+    "criterion_passed": false
+  },
+  "decision": "Document POC spending authorized. Program investment pending. Cap $26,291.65."
+}

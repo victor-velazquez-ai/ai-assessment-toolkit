@@ -1,0 +1,6 @@
+attempt_id,item_id,stamp,reason,outcome
+WB-RAVEN-01-A,WB-RAVEN-01,2026-11-01T02:10:00+00:00,serial mismatch,isolated_for_existing_approval
+WB-RAVEN-02-A,WB-RAVEN-02,2026-11-01T02:10:00+00:00,receipt missing,isolated_for_existing_approval
+WB-RAVEN-03-A,WB-RAVEN-03,2026-11-01T02:10:00+00:00,,released_to_existing_workflow
+WB-RAVEN-01-B,WB-RAVEN-01,2026-12-01T00:35:00+00:00,,released_to_existing_workflow
+WB-RAVEN-01-B,WB-RAVEN-01,2026-12-01T00:35:00+00:00,,duplicate_attempt_ignored

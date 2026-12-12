@@ -1,0 +1,3 @@
+Segunda familia · madurez 4/4/3/4 · lectura en sombra denegada
+Primera familia · autorización limitada a 120 documentos de evaluación
+Controles · madurez no concede acceso · sin reversión no se escribe · sin guardia no se opera

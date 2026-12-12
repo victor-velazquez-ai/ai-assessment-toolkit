@@ -1,0 +1,7 @@
+HEAT-CYCLE CERTIFICATE EC-2611-083                         Page 1 of 1
+Order WO-880931 / Branch 23 / Inspected 2026-11-12
+Serial         BRQ-422749
+Equipment      Fan switch
+Final reading  238 Fahrenheit
+Valid through  2027-12-12
+Service remarks: Switch opened on release; wiring was dry.

@@ -1,0 +1,16 @@
+{
+  "month": "2026-11",
+  "batches": 731,
+  "items": 2843,
+  "first_invalid": 223,
+  "affected_batches": 177,
+  "showcase": "WB-RAVEN",
+  "reasons": [
+    "serial mismatch",
+    "receipt missing",
+    "contract end precedes repair",
+    "claim line lacks labor code"
+  ],
+  "close": "2026-12-01T00:00:00Z",
+  "receiving_owner": "Imani Celwick"
+}

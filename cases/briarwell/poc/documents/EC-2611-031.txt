@@ -1,0 +1,7 @@
+HEAT-CYCLE CERTIFICATE EC-2611-031                         Page 1 of 1
+Order WO-880463 / Branch 04 / Inspected 2026-11-08
+Serial         BRQ-422073
+Equipment      Ignition module
+Final reading  170 Fahrenheit
+Valid through  2027-11-08
+Service remarks: Pilot stayed on through restart; branch retained old insulator.

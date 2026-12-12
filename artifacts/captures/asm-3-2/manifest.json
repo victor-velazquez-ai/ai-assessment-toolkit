@@ -1,0 +1,20 @@
+{
+  "lesson": "asm-3-2",
+  "sha256": "434c5d4a0bfdb63744c6714023ba420313142119d7544f070c85dba7947dcfa4",
+  "files": {
+    "command.txt": "c0ed534e2cf15e39760af720fe96b3ac2720f58d291038063201911b7d50a954",
+    "office-check.json": "4385db8c1d4ac4a7bcf26633de012149a2958980aed67235b261b302429dad2d",
+    "prioridades-recalculated.xlsx": "1f67a1d6e0de9433cd3705c0a0fdc9f58d14562b75a54242a4de918d6a871d8c",
+    "prioridades.xlsx": "6098d5612376e594d4c4955abb80ad81aa84c14e74cd71545a00f5e85b1ca6e9",
+    "priorities.json": "08d5fe55ca652419e27b00528f0acafaf9354788472d10491203164026a9344a",
+    "priority_ranking.csv": "4addb1d06c130a0bf235007e0c57e180777ea2064bb88ca8a97f4ee8b43bd960",
+    "run.json": "f1f4dc0fb9b6e8c72aecf2f7a0a9ed45bd0c640bba71794c607cbb762ae65887",
+    "stderr.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout.ansi": "c3acbbd231365131605b7d8e9d7ee1eb2e73f9e4df3fc487fb08decccfd849db",
+    "stdout.txt": "c3acbbd231365131605b7d8e9d7ee1eb2e73f9e4df3fc487fb08decccfd849db",
+    "warranty_attempts.csv": "9370c974cb92e5a176584dd6d6d9ff04e6f9f695917f7733db6e88444408fa2f",
+    "warranty_batches.csv": "020d7f06938dc1391f6ade4546ad05980be65741e61e5037b9ccc3c090ce3573",
+    "warranty_items.csv": "537e785fb1a9c98590351252c9952893b5ec8b7f890b7faa5852035ecbf47ee1",
+    "warranty_trace.csv": "a29a61d4827beb175b19d9f55eb012112953e2fcd9c7cbbdfcd1f8284ecc9b29"
+  }
+}

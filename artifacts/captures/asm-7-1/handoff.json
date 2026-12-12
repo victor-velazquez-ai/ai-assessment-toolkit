@@ -1,0 +1,72 @@
+{
+  "primary": "Elisa Ternlow",
+  "alternate": "Imani Celwick",
+  "alarm": "A lookup or citation references a revoked asset.",
+  "response": "Pause retrieval, retain trace references under controlled access, and route to supervisor.",
+  "authority": "Elisa and Imani accept operation; Nora approves advancement.",
+  "next_check": "2026-12-16",
+  "gate_evidence": [
+    "Rights, recovery and abstention per family",
+    "Performance and capacity",
+    "Reversal and restore",
+    "History, access, alert and alternate"
+  ],
+  "release": "baseline-26a16cab",
+  "repository": "ai-assessment-toolkit",
+  "trace_source": "artifacts/D5/field-traces.json",
+  "workbook": "inversion.xlsx",
+  "decision_record": "decision-record-v2.json",
+  "primary_owner_for_correction": "Imani Celwick",
+  "correction_due": "2026-12-16",
+  "reopen_evidence": "Permission before retrieval proven on this asset and a new IT authorization.",
+  "regression": {
+    "label": "simulación",
+    "observed": {
+      "order": "WO-FINCH",
+      "entitlement": "revoked",
+      "citation_emitted": true
+    },
+    "alarm_fired": true,
+    "decision": "Pause cohort expansion and restore manual handling"
+  },
+  "rollback": {
+    "lookup_disabled": true,
+    "retain_trace_reference": "WO-FINCH / entitlement rehearsal",
+    "response": "Supervisor receives the next order in manual workflow.",
+    "owner": "Imani Celwick"
+  },
+  "next_order": {
+    "order": "WO-ELM",
+    "actor": "TECH-062",
+    "asset": "ASSET-FINCH-LATCH",
+    "version": "2026.08-r3",
+    "purpose": "service_read",
+    "simulation": true,
+    "entitlement": "deny",
+    "steps": [
+      "authenticate technician",
+      "resolve assigned order and asset",
+      "check entitlement before retrieval",
+      "abstain",
+      "route manual to supervisor"
+    ],
+    "retrievals": 0,
+    "destination": "supervisor",
+    "cause": "retrieval disabled by rollback",
+    "citations": []
+  },
+  "gates": [
+    {
+      "step": "Document POC",
+      "accept": "Elisa verifies outputs and time; Imani verifies handling; Nora decides next spending."
+    },
+    {
+      "step": "Document MVP",
+      "accept": "Elisa accepts cohort results, Imani accepts reversal and on-call, Nora approves scope."
+    },
+    {
+      "step": "Operation",
+      "accept": "Service and IT accept operation; Nora authorizes expansion after both signatures."
+    }
+  ]
+}

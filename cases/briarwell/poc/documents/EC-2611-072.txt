@@ -1,0 +1,7 @@
+HEAT-CYCLE CERTIFICATE EC-2611-072                         Page 1 of 1
+Order WO-880832 / Branch 15 / Inspected 2026-11-25
+Serial         BRQ-422606
+Equipment      Drain thermostat
+Final reading  250 Fahrenheit
+Valid through  2028-01-24
+Service remarks: Joint dried after replacement and cool-down.

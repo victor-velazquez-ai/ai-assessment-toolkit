@@ -1,0 +1,724 @@
+{
+  "version": "month25-field-ramp-26a16cab",
+  "date": "2026-12-04",
+  "decision": "Document POC spending authorized. Program investment pending. Cap $26,291.65.",
+  "claims": [
+    {
+      "id": "POC_CAP",
+      "value": 26291.65,
+      "screen": "$26,291.65",
+      "source": "inversion.xlsx / Today and POC!B18",
+      "period": "Six weeks",
+      "population": "120 documents in one family and one queue, six weeks in parallel, without order writeback.",
+      "decision": "Document POC spending authorized. Program investment pending.",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen"
+    },
+    {
+      "id": "PLAN_NPV",
+      "value": -50529.78485373792,
+      "screen": "-$50,529.78",
+      "source": "inversion.xlsx / Metrics!B6",
+      "period": "36 months",
+      "population": "Conditional program coverage",
+      "decision": "Document POC spending authorized. Program investment pending.",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen",
+      "criterion_passed": false
+    },
+    {
+      "id": "LOW_NPV",
+      "value": -26093.44860512175,
+      "screen": "-$26,093.45",
+      "source": "sensibilidad.xlsx / Metrics!B3",
+      "period": "36 months",
+      "population": "Baseline Low scope",
+      "decision": "Document POC spending authorized. Program investment pending.",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen",
+      "criterion_passed": false
+    },
+    {
+      "id": "LOW_PAYBACK",
+      "value": 35.644459185114,
+      "screen": "35.64 months",
+      "source": "sensibilidad.xlsx / Metrics!C3",
+      "period": "36 months",
+      "population": "Baseline Low scope",
+      "decision": "Document POC spending authorized. Program investment pending.",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen"
+    },
+    {
+      "id": "FIELD_ORDERS",
+      "value": 14004,
+      "screen": "14,004",
+      "source": "D2/discovery.json / eligible_orders",
+      "period": "2025-11-01 to 2026-11-01 UTC",
+      "population": "Distinct closed orders with eligible lookup",
+      "decision": "Investigate",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen"
+    },
+    {
+      "id": "PORTAL_SINGLE",
+      "value": 0.36400698893418754,
+      "screen": "36.40%",
+      "source": "inversion.xlsx / Portal cohort!D2",
+      "period": "2025-11-01 to 2026-11-01 UTC",
+      "population": "Single-site authenticated status requests",
+      "decision": "Await marginal terms",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen"
+    },
+    {
+      "id": "PORTAL_MULTI",
+      "value": 0.4733298808907302,
+      "screen": "47.33%",
+      "source": "inversion.xlsx / Portal cohort!D3",
+      "period": "2025-11-01 to 2026-11-01 UTC",
+      "population": "Multi-site authenticated status requests",
+      "decision": "Await marginal terms",
+      "as_of": "2026-12-04",
+      "format": "display as shown in screen"
+    }
+  ],
+  "slides": [
+    {
+      "section": "Decision briefing",
+      "title": "Document evaluation and the program decision",
+      "body": "Capital request and evidence for the next committee",
+      "notes": "Document POC spending authorized. Program investment pending. Cap $26,291.65."
+    },
+    {
+      "section": "Decision at this meeting",
+      "title": "Authorize the bounded document evaluation",
+      "body": "Six weeks of parallel evaluation under the East intake permission.",
+      "notes": "Document POC spending authorized. Program investment pending. Cap $26,291.65. Scope: 120 documents in one family and one queue, six weeks in parallel, without order writeback.\nWith field access in month 25, Plan also fails. Plan NPV -$50,529.78; Low NPV -$26,093.45; Low payback 35.64 months.\nNominal USD, 36 months. Working effective annual discount 10.65%. Low must have nonnegative NPV and simple payback within 30 months.\nCelia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria.\nSource: inversion.xlsx / Metrics!B6; sensibilidad.xlsx / Metrics!B3:C3; IT-RIGHTS-27. Celia and Imani return with the evidence on 2026-12-16.",
+      "visual": {
+        "kind": "cards",
+        "items": [
+          [
+            "Spending cap",
+            "$26,291.65",
+            "Ratified in writing"
+          ],
+          [
+            "Evaluation scope",
+            "120 documents",
+            "One family · one queue · parallel"
+          ],
+          [
+            "Program",
+            "Pending",
+            "Low fails the finance screen"
+          ]
+        ]
+      }
+    },
+    {
+      "section": "Work and evidence",
+      "title": "Field is the strategic question",
+      "body": "14,004 eligible closed orders.\nPortal resolved 36.40% / 47.33% without a ticket.\nPortal cash recognized: $0.",
+      "notes": "Field has 14,004 eligible closed orders. The portal resolved 36.40% of single-site and 47.33% of multi-site requests without tickets. Shared channel spend leaves portal cash at $0. Sources: D2/discovery.json; AP-2611-1842. The two account groups have different populations."
+    },
+    {
+      "section": "Business priority and next action",
+      "title": "Investigate field and authorize the document sample",
+      "body": "Tied priority scores preserve different investment decisions.",
+      "notes": "Sources: D3/priorities.json and D2/discovery.json. Nora preserves the field investigation. Documents win the tie on evidence. Warranty stays with Imani's existing rules.",
+      "visual": {
+        "kind": "table",
+        "headers": [
+          "Opportunity",
+          "Priority",
+          "Route",
+          "Next evidence"
+        ],
+        "rows": [
+          [
+            "Document intake",
+            "1 / 17",
+            "Assistive AI",
+            "POC acceptance and next-family authorization"
+          ],
+          [
+            "Field diagnosis",
+            "2 / 17",
+            "Assistive AI",
+            "Field rights by asset, measured time and signed contract reduction"
+          ],
+          [
+            "Warranty",
+            "3 / 16",
+            "Rules",
+            "Reopen when intake needs documented judgment"
+          ],
+          [
+            "Order status",
+            "4 / 13",
+            "Rules",
+            "Channel schedule, comparable cohorts and avoidable cost"
+          ]
+        ],
+        "widths": [
+          2.14,
+          1.22,
+          2.05,
+          6.24
+        ]
+      }
+    },
+    {
+      "section": "Execution order",
+      "title": "Keep authorization tied to the action",
+      "body": "Documents: bounded parallel evaluation.\nWarranty: existing rules workflow.\nField: authorization per asset before lookup.",
+      "notes": "D3 records both votes and Nora's reason. D4 ties permissions to purpose and family. Proposed architecture; see IT-RIGHTS-27."
+    },
+    {
+      "section": "Acceptance at six weeks",
+      "title": "Measure the first output and the release",
+      "body": "Spending approval and acceptance of results are separate decisions.",
+      "notes": "The spending decision opens six parallel weeks. Acceptance at week six requires at least 105 first outputs complete, zero critical escapes after review, and at least 45% median paired reduction. Elisa verifies outputs and active time; Imani verifies treatment. Imani's authorization covers only the frozen sample. Source: POC-EAST-261130-v1.",
+      "visual": {
+        "kind": "table",
+        "headers": [
+          "Criterion",
+          "Measurement",
+          "Threshold",
+          "Owner"
+        ],
+        "rows": [
+          [
+            "Complete documents",
+            "Correct mandatory fields on first normalized output",
+            "105/120 or more",
+            "Elisa Ternlow"
+          ],
+          [
+            "Critical escapes",
+            "Compare release candidate to the adjudicated reference",
+            "0",
+            "Elisa Ternlow"
+          ],
+          [
+            "Active minutes",
+            "Pair the same documents; include correction and held work",
+            "Median reduction ≥ 45%",
+            "Elisa Ternlow"
+          ]
+        ],
+        "widths": [
+          2.18,
+          4.7,
+          2.6,
+          2.17
+        ]
+      }
+    },
+    {
+      "section": "Nominal USD over 36 months",
+      "title": "A weak Low case keeps the program pending",
+      "body": "Plan NPV -$50,529.78 · Low NPV -$26,093.45 · Low payback 35.64 months.",
+      "notes": "Plan NPV is -$50,529.78. Baseline Low NPV is -$26,093.45 with payback of 35.64 months. Baseline Stress NPV is -$110,813.13 with no crossing in 36 months. The delayed access case makes Plan fail as well. Field starts at 54% in its first year of use. Nominal USD, 36 months. Working effective annual discount 10.65%. Low must have nonnegative NPV and simple payback within 30 months. Source: inversion.xlsx / Metrics!B6; sensibilidad.xlsx / Metrics!B3:C4.",
+      "visual": {
+        "kind": "line",
+        "categories": [
+          "0",
+          "3",
+          "6",
+          "9",
+          "12",
+          "15",
+          "18",
+          "21",
+          "24",
+          "27",
+          "30",
+          "33",
+          "36"
+        ],
+        "series": [
+          [
+            "Plan",
+            [
+              -140992,
+              -140995.99480000001,
+              -138484.80566540002,
+              -135973.61653080003,
+              -133462.42739620004,
+              -126746.41096460001,
+              -120030.394533,
+              -113314.37810139998,
+              -106598.36166979997,
+              -87067.84723154998,
+              -67537.3327933,
+              -48006.81835504999,
+              -28476.30391679998
+            ]
+          ],
+          [
+            "Low",
+            [
+              -157911.04,
+              -157915.03480000002,
+              -155526.23862315627,
+              -148236.789173525,
+              -140947.33972389373,
+              -125043.73949544999,
+              -109140.13926700625,
+              -93236.5390385625,
+              -77332.93881011877,
+              -57409.40155156252,
+              -37485.86429300627,
+              -17562.32703445002,
+              2361.2102241062294
+            ]
+          ],
+          [
+            "Stress",
+            [
+              -179059.84,
+              -179063.8348,
+              -180518.68916875005,
+              -178802.7209642001,
+              -177086.75275965015,
+              -168558.11461592518,
+              -160029.47647220021,
+              -151500.83832847525,
+              -142972.20018475028,
+              -130919.76724490029,
+              -118867.33430505029,
+              -106814.90136520029,
+              -94762.4684253503
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "section": "Key sensitivities",
+      "title": "Effectiveness and adoption move Plan NPV most",
+      "body": "Relative +3% per lever · other inputs held fixed.",
+      "notes": "See sensibilidad.xlsx / One lever. Explain one isolated change first. The scenario comparison combines changes. Values originate in Python and the reconciled workbook.",
+      "visual": {
+        "kind": "bar",
+        "categories": [
+          "Construction",
+          "Fixed operations",
+          "Adoption",
+          "Effectiveness"
+        ],
+        "series": [
+          [
+            "Plan NPV change",
+            [
+              -4229.760000000009,
+              -1414.4801254735285,
+              7433.249173445089,
+              7472.140993415436
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "section": "Next committee",
+      "title": "Return with rights and reducible hours",
+      "body": "Service brings quality and paired timing.\nIT brings rights, rollback and coverage.\nFinance confirms which payment can change.",
+      "notes": "Celia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria. Return date 2026-12-16."
+    },
+    {
+      "section": "Decision record and handoff",
+      "title": "Technical concurrence preceded ratification",
+      "body": "Dec 3 · Service and IT concurred.\nDec 4 · Nora signed the bounded evaluation cap.\nA revoked-asset citation triggers fallback to manual.",
+      "notes": "Sources: decision-record-v1.json, decision-record-v2.json, and handoff.json. Service receives the next order through the supervisor after rollback."
+    }
+  ],
+  "scenario": {
+    "Plan": {
+      "npv_usd": -50529.78485373792,
+      "payback_months": null,
+      "net_roi": -0.14411152875248795,
+      "annual_irr": -0.09752397074125274,
+      "benefit": 169122.76510500003,
+      "cost": 197599.0690218,
+      "end_cash": -28476.30391679998,
+      "passes": false
+    },
+    "Low": {
+      "npv_usd": -26093.44860512175,
+      "payback_months": 35.644459185114,
+      "net_roi": 0.010987026532796878,
+      "annual_irr": 0.007626847792549185,
+      "benefit": 217270.15005945624,
+      "cost": 214908.93983535,
+      "end_cash": 2361.2102241062294,
+      "passes": false
+    },
+    "Stress": {
+      "npv_usd": -110813.13380966839,
+      "payback_months": null,
+      "net_roi": -0.3802221606062134,
+      "annual_irr": -0.29425480058126985,
+      "benefit": 154466.74081975003,
+      "cost": 249229.2092451,
+      "end_cash": -94762.4684253503,
+      "passes": false
+    }
+  },
+  "scope": "120 documents in one family and one queue, six weeks in parallel, without order writeback.",
+  "governance": {
+    "ticket": "We need an agent",
+    "ticket_owner": "Nora Vennick",
+    "sessions": [
+      {
+        "session": "S1",
+        "date": "2026-11-23",
+        "owner": "Nora Vennick",
+        "question": "Walk me through the last repair from intake to certification. Where did someone have to step in a second time?",
+        "evidence": "WO-FINCH or a dated account identified as an estimate",
+        "fallback": "Record the hypothesis; ask Imani to verify the order and join S2.",
+        "decision": "Find procedure lookup and certificate rekeying in the actual work. Determine when the warranty rules should remain, shrink or retire."
+      },
+      {
+        "session": "S2",
+        "date": "2026-11-25",
+        "owner": "Mateo Darvick",
+        "question": "Which order key and window give one count per order? What hours are purchased by channel?",
+        "evidence": "Signed read-only export and contract schedule",
+        "fallback": "Leave counts unconfirmed or recognize zero cash for the missing channel.",
+        "decision": "Preserve the strategic field question, test documents first and assign warranty to rules."
+      },
+      {
+        "session": "S3",
+        "date": "2026-11-27",
+        "owner": "Imani Celwick",
+        "question": "What use does the license allow, who covers the queue and what discount does Finance use?",
+        "evidence": "Written decision by family, roster and discount rate",
+        "fallback": "Keep the unapproved action manual and label the rate provisional.",
+        "decision": "Permit East intake sample only; field rights pending."
+      },
+      {
+        "session": "S4",
+        "date": "2026-11-30",
+        "owner": "Elisa Ternlow",
+        "question": "What output stops the trial and how do we return to manual?",
+        "evidence": "Acceptance contract and reversal evidence",
+        "fallback": "Maintain authorized parallel work only.",
+        "decision": "Review the six-week document contract and keep write access outside it."
+      },
+      {
+        "session": "S5",
+        "date": "2026-12-03",
+        "owner": "Celia Orwick",
+        "question": "Who signs the spending cap, by when, and what could change the recommendation?",
+        "evidence": "Signed scope, conditions, cap and date",
+        "fallback": "Record technical concurrence and leave spending pending.",
+        "decision": "Request Nora's written ratification."
+      }
+    ],
+    "records": [
+      {
+        "version": "v1",
+        "date": "2026-12-03",
+        "status": "Technical concurrence; spending pending ratification.",
+        "present": [
+          "Elisa Ternlow",
+          "Imani Celwick",
+          "Celia Orwick"
+        ],
+        "absent": [
+          "Nora Vennick"
+        ],
+        "authority": "Service and IT concur with the technical scope."
+      },
+      {
+        "version": "v2",
+        "date": "2026-12-04",
+        "status": "Document POC spending authorized. Program investment pending.",
+        "signed_by": "Nora Vennick",
+        "authority": "Written ratification BW-RAT-261204",
+        "scope": "120 documents, one family, one queue, parallel mode",
+        "conditions": [
+          "Six weeks",
+          "No writeback to orders",
+          "Review by Service",
+          "A new signing decision before scope expansion"
+        ]
+      }
+    ],
+    "handoff": {
+      "primary": "Elisa Ternlow",
+      "alternate": "Imani Celwick",
+      "alarm": "A lookup or citation references a revoked asset.",
+      "response": "Pause retrieval, retain trace references under controlled access, and route to supervisor.",
+      "authority": "Elisa and Imani accept operation; Nora approves advancement.",
+      "next_check": "2026-12-16",
+      "gate_evidence": [
+        "Rights, recovery and abstention per family",
+        "Performance and capacity",
+        "Reversal and restore",
+        "History, access, alert and alternate"
+      ]
+    }
+  },
+  "reviewed_catalog": "ad79531f93f2-a09883e8b9ba",
+  "dependency_hashes": {
+    "D2/discovery.json": "ac1b64a58d482e24280055b6bc769ee7ba72250bd160d621676d33c61d673cbb",
+    "D3/priorities.json": "08d5fe55ca652419e27b00528f0acafaf9354788472d10491203164026a9344a",
+    "D6/model.json": "d02deaefa2a9556d992688077a00c2db5867e4b9e86607ea7a7baf992074b9dd",
+    "D7/sensitivity.json": "0233386546e9a79beb59db939b0b1b40bfb2325601ffde08c8dab56e25b820b7"
+  },
+  "pages": [
+    [
+      [
+        "Action today",
+        "Document POC spending authorized. Program investment pending. Cap $26,291.65. 120 documents in one family and one queue, six weeks in parallel, without order writeback. The initial evaluation has zero cash benefit."
+      ],
+      [
+        "Evidence and priority",
+        "Field has 14,004 eligible closed orders. The portal resolved 36.40% of single-site and 47.33% of multi-site requests without tickets. Shared channel spend leaves portal cash at $0."
+      ],
+      [
+        "Permissions and architecture",
+        "Approve access by actor, asset, version and purpose before retrieval. Use the service app in read mode. Route conflicts and revoked assets to the supervisor."
+      ]
+    ],
+    [
+      [
+        "Evaluation contract",
+        "The spending decision opens six parallel weeks. Acceptance at week six requires at least 105 first outputs complete, zero critical escapes after review, and at least 45% median paired reduction. Elisa verifies outputs and active time; Imani verifies treatment. Imani's authorization covers only the frozen sample. Source: POC-EAST-261130-v1."
+      ],
+      [
+        "Economics",
+        "Plan NPV is -$50,529.78. Baseline Low NPV is -$26,093.45 with payback of 35.64 months. Baseline Stress NPV is -$110,813.13 with no crossing in 36 months. The delayed access case makes Plan fail as well. Field starts at 54% in its first year of use."
+      ],
+      [
+        "Finance criterion",
+        "Nominal USD, 36 months. Working effective annual discount 10.65%. Low must have nonnegative NPV and simple payback within 30 months."
+      ]
+    ],
+    [
+      [
+        "The next decision",
+        "Celia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria."
+      ],
+      [
+        "Commitments and handoff",
+        "Elisa Ternlow takes intake. Imani Celwick covers the alternate route. Exercise the permission alert and manual path by 2026-12-16."
+      ]
+    ]
+  ],
+  "brief": {
+    "objection": "Celia Orwick asks why the program is pending when Plan is positive. Review the Low row in the scenario workbook and Imani Celwick's rights register. Bring signed document results, field rights by asset, field quality and timing, and reducible contract hours to Nora Vennick at the next committee. Finance must confirm the Low case meets both criteria.",
+    "scope_text": "Field has 14,004 eligible closed orders. The portal resolved 36.40% of single-site and 47.33% of multi-site requests without tickets. Shared channel spend leaves portal cash at $0.",
+    "scenario_text": "Plan NPV is -$50,529.78. Baseline Low NPV is -$26,093.45 with payback of 35.64 months. Baseline Stress NPV is -$110,813.13 with no crossing in 36 months. The delayed access case makes Plan fail as well. Field starts at 54% in its first year of use.",
+    "finance_rule": "Nominal USD, 36 months. Working effective annual discount 10.65%. Low must have nonnegative NPV and simple payback within 30 months.",
+    "queue": [
+      [
+        "Document intake",
+        "Rekeying certificates and expiration dates",
+        "1 / 17",
+        "Assistive AI",
+        "POC acceptance and next-family authorization",
+        "Elisa Ternlow"
+      ],
+      [
+        "Field diagnosis",
+        "Procedure lookup delays closeout",
+        "2 / 17",
+        "Assistive AI",
+        "Field rights by asset, measured time and signed contract reduction",
+        "Mateo Darvick"
+      ],
+      [
+        "Warranty",
+        "One bad item can hold a batch",
+        "3 / 16",
+        "Rules",
+        "Reopen when intake needs documented judgment",
+        "Imani Celwick"
+      ],
+      [
+        "Order status",
+        "Shared spend across portal and desk",
+        "4 / 13",
+        "Rules",
+        "Channel schedule, comparable cohorts and avoidable cost",
+        "Celia Orwick"
+      ],
+      [
+        "Compliance review",
+        "Active review time still provisional",
+        "Pending",
+        "Defer",
+        "Sources, control owner and 6.35 active hours per review",
+        "Elisa Ternlow"
+      ],
+      [
+        "Dispatch",
+        "Reassign/route exceptions",
+        "Pending",
+        "Defer",
+        "Separate 187 exceptions from configuration errors",
+        "Mateo Darvick"
+      ],
+      [
+        "Recertification",
+        "Late reminders",
+        "Pending",
+        "Rules",
+        "Check delivery cohorts for 248 late notices",
+        "Elisa Ternlow"
+      ],
+      [
+        "Parts catalog",
+        "Missing shared reference keys",
+        "Pending",
+        "Data task",
+        "Map the 793 references without a shared key",
+        "Imani Celwick"
+      ],
+      [
+        "Escalation notes",
+        "Active note time unverified",
+        "Pending",
+        "Defer",
+        "Authorize text and verify assumed 4.25 active minutes",
+        "Elisa Ternlow"
+      ]
+    ],
+    "ratification": "Nora Vennick signed written ratification BW-RAT-261204 on 2026-12-04.",
+    "volume": [
+      [
+        "Field procedure lookups",
+        "16,764 → 14,004",
+        "Branch-reported lookup dated in the window → distinct eligible closed orders."
+      ],
+      [
+        "Single Site Accounts",
+        "625/1,717 (36.40%)",
+        "Authenticated requests resolving without a ticket within the attribution window."
+      ],
+      [
+        "Multi Site Accounts",
+        "914/1,931 (47.33%)",
+        "Authenticated requests resolving without a ticket within the attribution window."
+      ]
+    ],
+    "readiness": [
+      [
+        "East intake / second certificate family",
+        "4 / 4 / 3 / 4",
+        "Manual only",
+        "Imani Celwick · 2026-11-30 · supply second-family permission or keep manual"
+      ],
+      [
+        "East intake / POC family",
+        "4 / 4 / 3 / 4",
+        "Parallel evaluation only",
+        "Imani Celwick · 2026-12-08 · demonstrate reversal before considering draft write"
+      ],
+      [
+        "Field / Hinge assemblies",
+        "2 / 2 / 1 / Pending",
+        "Manual only",
+        "Imani Celwick · 2026-12-10 · reconcile entitlement, manual revision and asset"
+      ],
+      [
+        "Account portal",
+        "3 / 3 / 2 / 2",
+        "Manual only",
+        "Imani Celwick · 2026-12-09 · demonstrate isolation by account and incident routing"
+      ]
+    ],
+    "poc": [
+      [
+        "Complete documents",
+        "Correct mandatory fields on first normalized output",
+        "105/120 or more",
+        "Elisa Ternlow"
+      ],
+      [
+        "Critical escapes",
+        "Compare release candidate to the adjudicated reference",
+        "0",
+        "Elisa Ternlow"
+      ],
+      [
+        "Active minutes",
+        "Pair the same documents; include correction and held work",
+        "Median reduction ≥ 45%",
+        "Elisa Ternlow"
+      ]
+    ],
+    "poc_scope": "Imani verifies family, queue, people and retention. Adjustment, if proposed, uses separate provider material. The purchased and in-house offers are reviewed on paper. Service signs the evaluation results after six weeks.",
+    "scenarios": [
+      [
+        "Plan at M25",
+        "-$50,529.78",
+        "No crossing",
+        "-14.41%",
+        "-9.75%",
+        "No"
+      ],
+      [
+        "Low",
+        "-$26,093.45",
+        "35.64 mo",
+        "1.10%",
+        "0.76%",
+        "No"
+      ],
+      [
+        "Stress",
+        "-$110,813.13",
+        "No crossing",
+        "-38.02%",
+        "-29.43%",
+        "No"
+      ]
+    ],
+    "sensitivity": [
+      [
+        "Construction",
+        "-$4,229.76"
+      ],
+      [
+        "Fixed operations",
+        "-$1,414.48"
+      ],
+      [
+        "Adoption",
+        "$7,433.25"
+      ],
+      [
+        "Effectiveness",
+        "$7,472.14"
+      ]
+    ],
+    "commitments": [
+      [
+        "Confirm matched documentary results and review process",
+        "Elisa Ternlow",
+        "End of week six"
+      ],
+      [
+        "Provide entitlement and rollback evidence per field family",
+        "Imani Celwick",
+        "2026-12-16"
+      ],
+      [
+        "Find removable contracted hours and confirm the discount basis",
+        "Celia Orwick",
+        "2026-12-16"
+      ],
+      [
+        "Decide any new spending request after evidence review",
+        "Nora Vennick",
+        "Next committee"
+      ]
+    ]
+  }
+}
